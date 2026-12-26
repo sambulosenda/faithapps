@@ -2,6 +2,7 @@
   "name": "Glorify",
   "maker": "Tupoe LTD",
   "needs": [
+    "devotion",
     "pray"
   ],
   "verdict": "A daily devotional with a large following, an unclear free tier and tracking for ads.",

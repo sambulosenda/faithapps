@@ -1,0 +1,82 @@
+{
+  "name": "Planning Center",
+  "maker": "Planning Center",
+  "topic": "management",
+  "price": "Free to start",
+  "verdict": "Separate products for people, giving, scheduling and events, each with a small free level. You pay only for the ones you outgrow.",
+  "goodFor": "You want to start with one problem, such as volunteer schedules, and add more later.",
+  "skipIf": "You want one flat bill. Each product has its own price, which climbs with use.",
+  "cost": "The people database is free with no limit. Giving is free up to 10 donations a month, then $15 a month for 75 and up to $239 for unlimited. Other products have their own tiers.",
+  "warn": null,
+  "facts": [
+    [
+      "Free member database",
+      "Yes, unlimited"
+    ],
+    [
+      "Card fee",
+      "2.15% + $0.30"
+    ],
+    [
+      "Bank transfer fee",
+      "$0.30"
+    ],
+    [
+      "Contract",
+      "None"
+    ]
+  ],
+  "url": "https://www.planningcenter.com",
+  "sources": [
+    {
+      "label": "Pricing",
+      "url": "https://www.planningcenter.com/pricing",
+      "checked": "2026-12-26"
+    },
+    {
+      "label": "Giving prices",
+      "url": "https://www.planningcenter.com/giving",
+      "checked": "2026-12-26"
+    }
+  ],
+  "fees": {
+    "card": [
+      2.15,
+      0.3
+    ],
+    "bank": [
+      0,
+      0.3
+    ],
+    "tiers": [
+      [
+        10,
+        0
+      ],
+      [
+        75,
+        15
+      ],
+      [
+        200,
+        32
+      ],
+      [
+        500,
+        69
+      ],
+      [
+        1000,
+        115
+      ],
+      [
+        1500,
+        179
+      ],
+      [
+        null,
+        239
+      ]
+    ]
+  }
+}

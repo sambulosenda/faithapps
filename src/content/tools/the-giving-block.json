@@ -1,0 +1,33 @@
+{
+  "name": "The Giving Block",
+  "maker": "The Giving Block",
+  "topic": "crypto",
+  "price": "Price not stated",
+  "verdict": "One donation page for crypto, shares and donor-advised funds, used by charities of many faiths.",
+  "goodFor": "You are a larger ministry that wants tax receipts and wallets handled for you.",
+  "skipIf": "You want to know the price before talking to sales. The page we read gives none.",
+  "cost": "The page for faith groups lists no prices and points to a demo.",
+  "warn": null,
+  "facts": [
+    [
+      "You hold crypto",
+      "Can be converted to cash automatically"
+    ],
+    [
+      "Accepts",
+      "Crypto, shares and donor-advised funds"
+    ],
+    [
+      "Christian company",
+      "Not stated. It serves all faiths"
+    ]
+  ],
+  "url": "https://thegivingblock.com",
+  "sources": [
+    {
+      "label": "Faith-based fundraising",
+      "url": "https://thegivingblock.com/faith-based-fundraising/",
+      "checked": "2026-12-26"
+    }
+  ]
+}

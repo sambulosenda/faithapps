@@ -1,0 +1,64 @@
+{
+  "name": "Unlocked",
+  "maker": "Keys for Kids Ministries",
+  "needs": [
+    "teens",
+    "devotion"
+  ],
+  "verdict": "Daily devotions for teens to read or hear, with a Bible and podcasts in the same app. Free.",
+  "goodFor": "You are a teenager, or are choosing for one, and want something to read or listen to each day.",
+  "skipIf": "You look at data first. Google Play says it may share personal info, messages and 4 other types.",
+  "cost": {
+    "model": "free",
+    "free": "all",
+    "yearly": 0,
+    "summary": "Free. Neither store page lists a purchase."
+  },
+  "offline": {
+    "status": "yes",
+    "note": "Devotions, podcasts and videos can be downloaded."
+  },
+  "account": null,
+  "tradition": null,
+  "adsClaim": null,
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Android",
+    "Apple Vision"
+  ],
+  "languages": [
+    "English",
+    "French",
+    "Portuguese",
+    "Simplified Chinese",
+    "Spanish"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/unlocked-teen-devotional/id1476589789",
+    "checked": "2026-12-26",
+    "rating": 4.4,
+    "ratings": 44,
+    "age": "4+",
+    "minIos": 15.1,
+    "sizeMb": 55.1,
+    "tracks": [],
+    "linked": [],
+    "marketing": false,
+    "ads": false
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.subsplashconsulting.s_3S254M",
+    "checked": "2026-12-26",
+    "rating": 4.4,
+    "ratings": 91,
+    "installs": "10K+",
+    "updated": "2026-09-27",
+    "shares": "Personal info, messages and 4 others",
+    "collects": "Personal info, messages and 6 others",
+    "encrypted": true,
+    "deletable": true,
+    "ads": false
+  }
+}

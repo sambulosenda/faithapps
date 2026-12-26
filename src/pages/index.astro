@@ -4,6 +4,7 @@ import Base from '../layouts/Base.astro';
 import Card from '../components/Card.astro';
 import { ALSO, NEEDS, WORDS } from '../lib/site';
 import { GUIDES } from '../lib/guides';
+import { sectionOf, TOOL_WORDS, type Tool } from '../lib/tools';
 import { byRatings } from '../lib/format';
 
 const apps = (await getCollection('apps')).sort(byRatings);
@@ -23,6 +24,7 @@ const index = apps.map(({ id, data: d }) => ({
   tracks: d.apple.tracks.length, linked: d.apple.linked.length, offline: d.offline.status,
   ios: [d.apple.rating, d.apple.ratings], play: [d.play.rating, d.play.ratings],
 }));
+const tools = (await getCollection('tools')).map(({ id, data: d }) => ({ id, name: d.name, words: [d.name, d.maker, d.verdict, d.goodFor, d.topic, sectionOf({ id, data: d } as Tool) === 'churches' ? 'church churches' : 'developer developers api code', ...(TOOL_WORDS[d.topic] ?? [])].join(' ') }));
 const guides = Object.fromEntries(Object.entries(GUIDES).map(([k, g]) => [k, g.title]));
 ---
 <Base>
@@ -56,7 +58,14 @@ const guides = Object.fromEntries(Object.entries(GUIDES).map(([k, g]) => [k, g.t
     <ul class="cards" id="list" data-choosing="false">{apps.map((app, i) => <Card app={app} compare lazy={i > 5} />)}</ul>
     <p class="none" id="none" hidden><span id="why"></span> <span id="hint"></span></p>
 
+    <p class="also" id="also" hidden></p>
+
     <div class="tray" id="tray" hidden><div class="in"><p id="picked"></p><div><button class="plain" type="button" id="clear">Clear</button><a class="btn" id="go" href="/compare">Compare</a></div></div></div>
+
+    <section class="section doors">
+      <a href="/churches"><h2>For churches</h2><p>Giving, member records and projection, with every fee written out.</p></a>
+      <a href="/app-makers"><h2>For app makers</h2><p>Bible APIs, open text and data, and what each license lets you do.</p></a>
+    </section>
 
     <section class="section">
       <h2>Our picks</h2>
@@ -64,6 +73,7 @@ const guides = Object.fromEntries(Object.entries(GUIDES).map(([k, g]) => [k, g.t
     </section>
   </div>
   <script type="application/json" id="index" is:inline set:html={JSON.stringify(index)} />
+  <script type="application/json" id="tools" is:inline set:html={JSON.stringify(tools)} />
   <script type="application/json" id="guides" is:inline set:html={JSON.stringify(guides)} />
   <script src="../scripts/finder.ts"></script>
 </Base>

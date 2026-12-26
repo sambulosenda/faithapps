@@ -12,11 +12,11 @@ const data = Object.fromEntries(apps.map(({ id, data: d }) => [id, {
     d.verdict, d.cost.summary,
     d.apple.tracks.length ? cap(lower(d.apple.tracks)) : 'None declared',
     d.apple.linked.length ? cap(lower(d.apple.linked)) : 'None declared',
-    d.play.shares ?? 'None declared', d.play.encrypted ? 'Yes' : 'No', d.offline.note, languages(d),
+    d.play.shares ?? 'None declared', d.play.encrypted === null ? 'Collects nothing' : d.play.encrypted ? 'Yes' : 'No', d.offline.note, languages(d),
     `${d.apple.rating} from ${count(d.apple.ratings)}`, `${d.play.rating} from ${count(d.play.ratings)}`,
     list(d.devices), `App Store ${day(d.apple.checked)}, Google Play ${day(d.play.checked)}`,
   ],
-  bad: [2, 5].filter((i) => (i === 2 ? d.apple.tracks.length : !d.play.encrypted)),
+  bad: [2, 5].filter((i) => (i === 2 ? d.apple.tracks.length : d.play.encrypted === false)),
 }]));
 ---
 <Base title="Compare apps" description="Put two or three Christian apps side by side on cost, privacy and languages." noindex>

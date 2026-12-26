@@ -1,0 +1,62 @@
+{
+  "name": "Bible Daily from Alpha",
+  "maker": "Alpha International",
+  "needs": [
+    "devotion",
+    "listen",
+    "study"
+  ],
+  "verdict": "The whole Bible in a year with commentary from Nicky and Pippa Gumbel, in 12, 15 or 25 minutes a day. Free.",
+  "goodFor": "You want to read the whole Bible with someone explaining it as you go.",
+  "skipIf": "You want to choose your own reading order. This is one fixed plan for the year.",
+  "cost": {
+    "model": "free",
+    "free": "all",
+    "yearly": 0,
+    "summary": "Free. Neither store page lists a purchase."
+  },
+  "offline": {
+    "status": "yes",
+    "note": "Readings can be synced for offline use."
+  },
+  "account": null,
+  "tradition": null,
+  "adsClaim": null,
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Android",
+    "Mac",
+    "Apple Vision"
+  ],
+  "languages": [
+    "English"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/bible-daily-from-alpha/id504133402",
+    "checked": "2026-11-20",
+    "rating": 4.9,
+    "ratings": 14000,
+    "age": "13+",
+    "minIos": 15,
+    "sizeMb": 90,
+    "tracks": [],
+    "linked": [],
+    "marketing": false,
+    "ads": false
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.multipie.bibleinoneyear",
+    "checked": "2026-12-26",
+    "rating": 4.8,
+    "ratings": 16000,
+    "installs": "500K+",
+    "updated": "2026-12-22",
+    "shares": "Financial info",
+    "collects": "Personal info, app activity and 2 others",
+    "encrypted": true,
+    "deletable": true,
+    "ads": false
+  }
+}

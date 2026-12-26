@@ -7,7 +7,7 @@ const { title, description = SITE.description, schema, noindex } = Astro.props;
 const full = title ? `${title} | ${SITE.name}` : `${SITE.name}: compare Christian apps`;
 const canonical = Astro.site && new URL(Astro.url.pathname.replace(/\.html$/, '').replace(/^\/index$/, '/'), Astro.site).href;
 const here = Astro.url.pathname.replace(/\.html$/, '');
-const nav = [['/', 'Apps'], ['/privacy-report', 'Privacy report'], ['/how-we-check', 'How we check']];
+const nav = [['/', 'Apps'], ['/churches', 'Churches'], ['/app-makers', 'App makers'], ['/privacy-report', 'Privacy']];
 ---
 <!doctype html>
 <html lang="en">
@@ -39,7 +39,7 @@ const nav = [['/', 'Apps'], ['/privacy-report', 'Privacy report'], ['/how-we-che
     <main id="main"><slot /></main>
     <footer class="site">
       <div class="wrap">
-        <p>{SITE.name} is named for the Bereans, who checked what they were told (Acts 17:11).</p>
+        <p>{SITE.name} is named for the Bereans, who checked what they were told (Acts 17:11). <a href="/how-we-check">How we check</a></p>
         <p>No app maker can pay for a listing, a verdict or a higher place. App names belong to their owners, who have not endorsed this site.</p>
       </div>
     </footer>

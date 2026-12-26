@@ -1,0 +1,42 @@
+{
+  "name": "Scripture App Builder",
+  "maker": "SIL International",
+  "topic": "builder",
+  "price": "Free",
+  "verdict": "Turns Scripture files and audio into an Android or iPhone app, without writing code.",
+  "goodFor": "You have a translation, perhaps in a small language, and want it on phones.",
+  "skipIf": "You want your own design. You choose fonts, colors and icons, not the layout.",
+  "cost": "Free. SIL says there is no charge for the software.",
+  "warn": null,
+  "facts": [
+    [
+      "Coding needed",
+      "No"
+    ],
+    [
+      "Makes",
+      "Android and iPhone apps"
+    ],
+    [
+      "Works offline",
+      "Yes, and can be shared phone to phone"
+    ],
+    [
+      "Latest version",
+      "14.9, December 18, 2026"
+    ]
+  ],
+  "url": "https://software.sil.org/scriptureappbuilder/",
+  "sources": [
+    {
+      "label": "SIL",
+      "url": "https://software.sil.org/scriptureappbuilder/",
+      "checked": "2026-12-26"
+    },
+    {
+      "label": "Scripture Engagement",
+      "url": "https://scripture-engagement.org/content/scripture-app-builder/",
+      "checked": "2026-12-26"
+    }
+  ]
+}

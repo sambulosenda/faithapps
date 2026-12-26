@@ -1,0 +1,78 @@
+{
+  "name": "Our Daily Bread",
+  "maker": "Our Daily Bread Ministries",
+  "needs": [
+    "devotion",
+    "listen"
+  ],
+  "verdict": "A short reading, a question and a prayer each day, free and in 20 languages. Apple users rate it lower than Android users.",
+  "goodFor": "You want a few minutes a day from a long-running ministry, or need it in a language other than English.",
+  "skipIf": "You use an iPhone and want a polished app. It rates 3.9 on the App Store against 4.5 on Google Play.",
+  "cost": {
+    "model": "free",
+    "free": "all",
+    "yearly": 0,
+    "summary": "Free. Neither store page lists a purchase."
+  },
+  "offline": {
+    "status": "unknown",
+    "note": "The store pages do not say."
+  },
+  "account": null,
+  "tradition": null,
+  "adsClaim": null,
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Android"
+  ],
+  "languages": [
+    "Afrikaans",
+    "Dutch",
+    "English",
+    "French",
+    "German",
+    "Hindi",
+    "Indonesian",
+    "Italian",
+    "Japanese",
+    "Malay",
+    "Polish",
+    "Russian",
+    "Simplified Chinese",
+    "Sinhala",
+    "Spanish",
+    "Tamil",
+    "Thai",
+    "Traditional Chinese",
+    "Ukrainian",
+    "Vietnamese"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/our-daily-bread/id437496538",
+    "checked": "2026-10-31",
+    "rating": 3.9,
+    "ratings": 2600,
+    "age": "4+",
+    "minIos": 15.1,
+    "sizeMb": 55.6,
+    "tracks": [],
+    "linked": [],
+    "marketing": false,
+    "ads": false
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=org.rbc.odb",
+    "checked": "2026-12-26",
+    "rating": 4.5,
+    "ratings": 54100,
+    "installs": "5M+",
+    "updated": "2026-11-04",
+    "shares": null,
+    "collects": "Personal info, app activity, and device or other IDs",
+    "encrypted": true,
+    "deletable": true,
+    "ads": false
+  }
+}

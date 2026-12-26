@@ -59,6 +59,40 @@ export const GUIDES: Record<Need | 'new-believers' | 'catholics' | 'spanish', Gu
       { when: 'You want shows on the TV', app: 'minno', why: 'It runs on Apple TV and downloads for trips. It is the only one that costs money.' },
     ],
   },
+  devotion: {
+    title: 'Daily devotional apps',
+    intro: 'Most of the good ones are free. The real choice is whether you want a short thought, a book of the Bible or the whole Bible.',
+    picks: [
+      { when: 'You have five minutes', app: 'our-daily-bread', why: 'One reading, one question and one prayer, free and in 20 languages.' },
+      { when: 'You want the whole Bible in a year', app: 'bible-daily', why: 'Commentary comes with every reading, and the shortest version takes 12 minutes.' },
+      { when: 'You want one book at a time', app: 'first-5', why: 'It teaches through whole books in short daily pieces. It declares tracking and shows ads.' },
+    ],
+  },
+  teens: {
+    title: 'Devotional apps for teens',
+    intro: 'All three are free. They differ most in how much they do and how much they collect.',
+    picks: [
+      { when: 'They would rather listen', app: 'unlocked', why: 'Every devotion can be read or heard, and downloaded. Google Play lists six types of shared data.' },
+      { when: 'You want nothing collected', app: 'devotions4teens', why: 'It tells both stores it collects no data.' },
+      { when: 'They are students who like music', app: 'd365', why: 'Original music comes with each devotional. It has not been updated since February 2025.' },
+    ],
+  },
+  marriage: {
+    title: 'Apps for married couples',
+    intro: 'Both of these are mainly about sex and are rated 18+. We have not yet found a general marriage app we could check fully.',
+    picks: [
+      { when: 'You want daily prompts', app: 'intimately-us', why: 'It mixes conversation starters and date ideas with games. It links your location to you.' },
+      { when: 'You want to keep it private', app: 'ultimate-intimacy', why: 'It has a passcode, and tells Apple it links no data to you.' },
+    ],
+  },
+  recover: {
+    title: 'Apps for quitting porn',
+    intro: 'Both work by letting someone you trust see what you look at. Choose that person before you choose the app.',
+    picks: [
+      { when: 'You want blocking and screenshots', app: 'victory-shield', why: 'One plan covers up to 10 people. Sign up on the website, because Apple’s price is $65.99 a year higher.' },
+      { when: 'Your trouble is inside other apps', app: 'ever-accountable', why: 'It looks inside social apps as well as the browser. It needs iOS 18.' },
+    ],
+  },
   office: {
     title: 'Daily office apps',
     intro: 'Pick by prayer book. Both are free and Anglican, and both are made by very small teams.',

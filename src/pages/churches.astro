@@ -1,0 +1,48 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Section from '../components/Section.astro';
+import { SECTIONS } from '../lib/tools';
+const s = SECTIONS.churches;
+const priced = (await getCollection('tools', (t) => !!t.data.fees)).map((t) => ({ id: t.id, name: t.data.name, ...t.data.fees! }));
+---
+<Base title={s.title} description={s.intro}>
+  <div class="wrap page">
+    <Section name="churches">
+      <section class="section" id="cost" slot="top">
+        <h2>What would online giving cost you?</h2>
+        <form class="calc" id="calc">
+          <label>Gifts a month<input type="number" id="gifts" value="80" min="1" max="20000" inputmode="numeric" /></label>
+          <label>Average gift, $<input type="number" id="size" value="100" min="1" max="100000" inputmode="decimal" /></label>
+          <fieldset class="tabs"><legend hidden>How people pay</legend><label><input type="radio" name="by" value="card" checked /><span>By card</span></label><label><input type="radio" name="by" value="bank" /><span>By bank transfer</span></label></fieldset>
+        </form>
+        <table class="costs"><thead><tr><th>Service</th><th>Monthly plan</th><th>Fees</th><th>You pay in total</th></tr></thead><tbody id="costs" aria-live="polite"></tbody></table>
+        <p class="soft small">US prices, for giving only. American Express and foreign cards can cost more. B1 Church adds no fee of its own but uses your card processor’s rate, so it is not in the table.</p>
+      </section>
+    </Section>
+  </div>
+  <script type="application/json" id="priced" is:inline set:html={JSON.stringify(priced)} />
+  <script>
+    import { monthly } from '../lib/giving';
+    const services = JSON.parse(document.getElementById('priced')!.textContent!) as ({ id: string; name: string } & Parameters<typeof monthly>[0])[];
+    const input = (id: string) => document.getElementById(id) as HTMLInputElement;
+    const usd = (n: number) => n.toLocaleString('en-US', { style: 'currency', currency: 'USD' });
+    function draw() {
+      const by = document.querySelector<HTMLInputElement>('[name=by]:checked')!.value as 'card' | 'bank';
+      const gifts = Math.floor(+input('gifts').value), size = +input('size').value;
+      if (!(gifts > 0 && size > 0)) return;
+      const rows = services.map((s) => ({ s, c: monthly(s, by, gifts, size) })).sort((a, b) => (a.c?.total ?? Infinity) - (b.c?.total ?? Infinity));
+      document.getElementById('costs')!.replaceChildren(...rows.map(({ s, c }) => {
+        const tr = document.createElement('tr');
+        const th = document.createElement('th');
+        th.append(Object.assign(document.createElement('a'), { href: `/tools/${s.id}`, textContent: s.name }));
+        const cells = c ? [c.plan ? usd(c.plan) : 'None', usd(c.fees), usd(c.total)] : ['', '', 'Rate not stated'];
+        tr.append(th, ...cells.map((textContent, i) => { const td = Object.assign(document.createElement('td'), { textContent }); td.dataset.l = ['Monthly plan', 'Fees', 'Total'][i]; return td; }));
+        return tr;
+      }));
+    }
+    document.getElementById('calc')!.addEventListener('input', draw);
+    document.getElementById('calc')!.addEventListener('submit', (e) => e.preventDefault());
+    draw();
+  </script>
+</Base>

@@ -1,0 +1,89 @@
+{
+  "name": "Ever Accountable",
+  "maker": "Ever Accountable",
+  "needs": [
+    "recover"
+  ],
+  "verdict": "Watches for explicit content inside other apps as well as the browser, and reports to a partner you choose.",
+  "goodFor": "Your trouble is inside social apps, not only on websites.",
+  "skipIf": "You have an older iPhone, or do not want browsing history tied to your name. It needs iOS 18 and links both.",
+  "cost": {
+    "model": "subscription",
+    "free": "trial",
+    "yearly": 88.99,
+    "summary": "A 14-day trial, then a subscription. The App Store lists yearly plans for one person from $88.99 to $128.99 without saying who gets which. The maker’s website charges $129 for the first year and $179 after that."
+  },
+  "offline": {
+    "status": "unknown",
+    "note": "The store pages do not say."
+  },
+  "account": null,
+  "tradition": "Says it promotes no denomination",
+  "adsClaim": null,
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Android",
+    "Apple Vision"
+  ],
+  "languages": [
+    "Arabic",
+    "Dutch",
+    "English",
+    "French",
+    "German",
+    "Hebrew",
+    "Hindi",
+    "Indonesian",
+    "Italian",
+    "Japanese",
+    "Korean",
+    "Persian",
+    "Polish",
+    "Portuguese",
+    "Romanian",
+    "Russian",
+    "Simplified Chinese",
+    "Spanish",
+    "Tagalog",
+    "Thai",
+    "Turkish",
+    "Ukrainian",
+    "Vietnamese"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/ever-accountable-full-safety/id1074047778",
+    "checked": "2026-12-02",
+    "rating": 4.1,
+    "ratings": 1000,
+    "age": "9+",
+    "minIos": 18,
+    "sizeMb": 132.5,
+    "tracks": [],
+    "linked": [
+      "Contact info",
+      "Browsing history",
+      "Diagnostics"
+    ],
+    "marketing": true,
+    "ads": false
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.everaccountable.android",
+    "checked": "2026-10-05",
+    "rating": 4.6,
+    "ratings": 5600,
+    "installs": "100K+",
+    "updated": "2026-10-02",
+    "shares": null,
+    "collects": "Location, personal info and 6 others",
+    "encrypted": true,
+    "deletable": true,
+    "ads": false
+  },
+  "site": {
+    "url": "https://everaccountable.com/plans/",
+    "checked": "2026-12-26"
+  }
+}

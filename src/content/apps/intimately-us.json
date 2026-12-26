@@ -1,0 +1,66 @@
+{
+  "name": "Intimately Us",
+  "maker": "Get Your Marriage On LLC",
+  "needs": [
+    "marriage"
+  ],
+  "verdict": "Daily ideas, games and a shared calendar for married couples, mostly about intimacy. Rated 18+.",
+  "goodFor": "You are married and want small daily prompts, from conversation starters to date ideas.",
+  "skipIf": "You would rather not have an app about your marriage log where you are. It links your location and purchases to you.",
+  "cost": {
+    "model": "subscription",
+    "free": "some",
+    "yearly": 39.99,
+    "summary": "Free to start, with ads. Premium is $39.99 a year. The App Store lists monthly plans at $4.99 and $6.99, and one-time prices from $49.99 to $99.99."
+  },
+  "offline": {
+    "status": "unknown",
+    "note": "The store pages do not say."
+  },
+  "account": null,
+  "tradition": null,
+  "adsClaim": null,
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Android",
+    "Mac",
+    "Apple Vision"
+  ],
+  "languages": [
+    "English"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/intimately-us-couples-games/id1498275746",
+    "checked": "2026-12-23",
+    "rating": 4.9,
+    "ratings": 3600,
+    "age": "18+",
+    "minIos": 15,
+    "sizeMb": 45.2,
+    "tracks": [],
+    "linked": [
+      "Purchases",
+      "Location",
+      "Identifiers",
+      "Usage data",
+      "Contact info"
+    ],
+    "marketing": false,
+    "ads": true
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.getyourmarriageon.iu2",
+    "checked": "2026-12-26",
+    "rating": 4.6,
+    "ratings": 697,
+    "installs": "100K+",
+    "updated": "2026-11-23",
+    "shares": null,
+    "collects": "Location, personal info and 3 others",
+    "encrypted": true,
+    "deletable": true,
+    "ads": true
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "name": "YouVersion Platform",
+  "maker": "YouVersion",
+  "topic": "api",
+  "price": "Free",
+  "verdict": "Bible text, a ready-made reader and a verse of the day from the makers of the Bible App, for web and mobile apps.",
+  "goodFor": "You want a finished Bible reader inside your app instead of building one.",
+  "skipIf": "You need the rules on commercial use before you start. We could not read the terms page.",
+  "cost": "The site says the APIs are free. It gives no further pricing.",
+  "warn": null,
+  "facts": [
+    [
+      "Key needed",
+      "Yes"
+    ],
+    [
+      "Works with",
+      "TypeScript, React, React Native, Swift and Kotlin"
+    ],
+    [
+      "Commercial use",
+      "Not stated on the pages we read"
+    ],
+    [
+      "License",
+      "Apache 2.0 for the React SDK"
+    ]
+  ],
+  "url": "https://platform.youversion.com",
+  "sources": [
+    {
+      "label": "Platform site",
+      "url": "https://platform.youversion.com/",
+      "checked": "2026-12-26"
+    },
+    {
+      "label": "React SDK",
+      "url": "https://github.com/youversion/platform-sdk-react",
+      "checked": "2026-10-02"
+    }
+  ]
+}

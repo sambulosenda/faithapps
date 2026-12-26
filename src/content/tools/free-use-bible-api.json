@@ -1,0 +1,41 @@
+{
+  "name": "Free Use Bible API",
+  "maker": "AO Lab",
+  "topic": "api",
+  "price": "Free",
+  "verdict": "More than 1,500 translations as plain JSON files, with no key, no account and no limits.",
+  "goodFor": "You want Bible text in your app in the next ten minutes, including a commercial one.",
+  "skipIf": "You need the NIV, ESV or another major copyrighted translation.",
+  "cost": "Free, from a nonprofit.",
+  "warn": null,
+  "facts": [
+    [
+      "Key needed",
+      "No"
+    ],
+    [
+      "Limits",
+      "None"
+    ],
+    [
+      "Commercial use",
+      "Yes for public domain texts. Check each of the others"
+    ],
+    [
+      "Also has",
+      "26 commentaries, cross-references and a lexicon"
+    ],
+    [
+      "License",
+      "MIT for the code"
+    ]
+  ],
+  "url": "https://bible.helloao.org",
+  "sources": [
+    {
+      "label": "Source code",
+      "url": "https://github.com/HelloAOLab/bible-api",
+      "checked": "2026-12-05"
+    }
+  ]
+}

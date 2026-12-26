@@ -1,0 +1,44 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { SITE } from '../lib/site';
+const apps = (await getCollection('apps')).map((a) => ({ name: a.data.name, path: `/apps/${a.id}` }));
+const tools = (await getCollection('tools')).map((t) => ({ name: t.data.name, path: `/tools/${t.id}` }));
+const all = [...apps, ...tools].sort((a, b) => a.name.localeCompare(b.name));
+const origin = Astro.site?.origin ?? 'https://your-domain.example';
+---
+<Base title={`Featured on ${SITE.name} badge`} description="A small badge for app makers whose app is listed here.">
+  <div class="wrap page">
+    <h1>Show you’re listed</h1>
+    <p class="lead">If your app is in the directory, you can put this badge on your site. It links to your listing, so people can read the facts for themselves.</p>
+    <div class="badges">
+      <div><img src="/badge-light.svg" width="188" height="48" alt={`Featured on ${SITE.name}, light`} /></div>
+      <div class="dark"><img src="/badge-dark.svg" width="188" height="48" alt={`Featured on ${SITE.name}, dark`} /></div>
+    </div>
+    <form class="calc" id="make">
+      <select class="pickone" id="which" aria-label="Your app">{all.map((x) => <option value={x.path}>{x.name}</option>)}</select>
+      <fieldset class="tabs"><legend hidden>Badge style</legend><label><input type="radio" name="style" value="light" checked /><span>Light</span></label><label><input type="radio" name="style" value="dark" /><span>Dark</span></label></fieldset>
+    </form>
+    <pre class="code" tabindex="0"><code id="code"></code></pre>
+    <p style="margin-top:14px"><button class="btn" type="button" id="copy">Copy code</button></p>
+    {!Astro.site && <p class="soft small">The address in this code is a stand-in until {SITE.name} has a domain.</p>}
+    <div class="prose section">
+      <h2>What the badge means</h2>
+      <p>We read the facts about your app and listed it. It is not an award, and it does not mean we agree with everything in the app. Showing it won’t move your listing up, and leaving it off won’t move it down.</p>
+    </div>
+  </div>
+  <script define:vars={{ origin, site: SITE.name }}>
+    const $ = (id) => document.getElementById(id);
+    const draw = () => {
+      const style = document.querySelector('[name=style]:checked').value;
+      $('code').textContent = `<a href="${origin}${$('which').value}"><img src="${origin}/badge-${style}.svg" alt="Featured on ${site}" width="188" height="48"></a>`;
+      $('copy').textContent = 'Copy code';
+    };
+    $('make').addEventListener('input', draw);
+    $('copy').addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText($('code').textContent); $('copy').textContent = 'Copied'; }
+      catch { getSelection().selectAllChildren($('code')); $('copy').textContent = 'Selected, now press copy'; }
+    });
+    draw();
+  </script>
+</Base>

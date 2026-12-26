@@ -1,0 +1,61 @@
+{
+  "name": "Devotions4Teens",
+  "maker": "John Rouda",
+  "needs": [
+    "teens",
+    "devotion"
+  ],
+  "verdict": "A small, free devotional app for teens that tells both stores it collects no data at all.",
+  "goodFor": "You want a daily devotion on a teen’s phone with nothing collected.",
+  "skipIf": "You want frequent updates on iPhone. The App Store last showed one in May 2025.",
+  "cost": {
+    "model": "free",
+    "free": "all",
+    "yearly": 0,
+    "summary": "Free. Neither store page lists a purchase."
+  },
+  "offline": {
+    "status": "unknown",
+    "note": "The store pages do not say."
+  },
+  "account": null,
+  "tradition": null,
+  "adsClaim": null,
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Android",
+    "Mac",
+    "Apple Vision"
+  ],
+  "languages": [
+    "English"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/devotions4teens/id1536615676",
+    "checked": "2026-12-26",
+    "rating": 4.8,
+    "ratings": 350,
+    "age": "4+",
+    "minIos": 15,
+    "sizeMb": 2.8,
+    "tracks": [],
+    "linked": [],
+    "marketing": false,
+    "ads": false
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.johnrouda.devo",
+    "checked": "2026-12-26",
+    "rating": 4.4,
+    "ratings": 59,
+    "installs": "10K+",
+    "updated": "2026-07-24",
+    "shares": null,
+    "collects": null,
+    "encrypted": null,
+    "deletable": null,
+    "ads": false
+  }
+}

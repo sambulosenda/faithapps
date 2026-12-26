@@ -1,0 +1,53 @@
+{
+  "name": "Tithely",
+  "maker": "Tithely",
+  "topic": "giving",
+  "price": "Free, plus fees",
+  "verdict": "Online giving with no monthly charge, and paid add-ons for church management, an app and a website.",
+  "goodFor": "You want to take gifts online this week without a monthly bill.",
+  "skipIf": "Most of your gifts are by card and you want the lowest fee. Planning Center takes 2.15% where this takes 2.9%.",
+  "cost": "Giving has no monthly charge. Church management is $72 a month, the mobile app $89, a website $19, and everything together $119.",
+  "warn": null,
+  "facts": [
+    [
+      "Card fee",
+      "2.9% + $0.30"
+    ],
+    [
+      "Amex fee",
+      "3.5% + $0.30"
+    ],
+    [
+      "Bank transfer fee",
+      "1% + $0.30"
+    ],
+    [
+      "Contract",
+      "None"
+    ]
+  ],
+  "url": "https://get.tithe.ly",
+  "sources": [
+    {
+      "label": "Pricing",
+      "url": "https://get.tithe.ly/prices",
+      "checked": "2026-12-26"
+    }
+  ],
+  "fees": {
+    "card": [
+      2.9,
+      0.3
+    ],
+    "bank": [
+      1,
+      0.3
+    ],
+    "tiers": [
+      [
+        null,
+        0
+      ]
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Gospel Onchain",
+  "maker": "nathan-websculpt on GitHub",
+  "topic": "web3",
+  "price": "Not stated",
+  "verdict": "An experiment that stores the Gospel of John on the Optimism blockchain, verse by verse. Code to learn from, not a product.",
+  "goodFor": "You want a working example of Scripture stored on a public blockchain.",
+  "skipIf": "You want something to build a real app on. The author calls it a proof of concept.",
+  "cost": "The code is public. Storing anything on a blockchain costs network fees.",
+  "warn": "An experiment. It has no stated license, so ask before reusing the code.",
+  "facts": [
+    [
+      "Status",
+      "Proof of concept"
+    ],
+    [
+      "Blockchain",
+      "Optimism"
+    ],
+    [
+      "License",
+      "Not stated"
+    ]
+  ],
+  "url": "https://github.com/nathan-websculpt/gospel",
+  "sources": [
+    {
+      "label": "Source code",
+      "url": "https://github.com/nathan-websculpt/gospel",
+      "checked": "2026-12-26"
+    }
+  ]
+}

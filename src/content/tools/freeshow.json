@@ -1,0 +1,47 @@
+{
+  "name": "FreeShow",
+  "maker": "ChurchApps",
+  "topic": "presentation",
+  "price": "Free",
+  "verdict": "Puts lyrics, Scripture and video on your screens, with a separate stage view. Free and open source.",
+  "goodFor": "You want to stop paying for projection software.",
+  "skipIf": "Your volunteers know another program well and Sunday is not the day to retrain them.",
+  "cost": "Free. The project lives on gifts.",
+  "warn": null,
+  "facts": [
+    [
+      "License",
+      "GPL-3.0, open source"
+    ],
+    [
+      "Runs on",
+      "Windows, macOS and Linux"
+    ],
+    [
+      "Works offline",
+      "Yes"
+    ],
+    [
+      "Imports PowerPoint",
+      "Yes"
+    ]
+  ],
+  "url": "https://github.com/ChurchApps/FreeShow",
+  "sources": [
+    {
+      "label": "ChurchApps",
+      "url": "https://churchapps.org",
+      "checked": "2026-12-26"
+    },
+    {
+      "label": "Source code",
+      "url": "https://github.com/ChurchApps/FreeShow",
+      "checked": "2026-11-07"
+    },
+    {
+      "label": "Release dates, SourceForge mirror",
+      "url": "https://sourceforge.net/projects/freeshow.mirror/",
+      "checked": "2026-12-26"
+    }
+  ]
+}

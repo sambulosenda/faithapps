@@ -1,0 +1,37 @@
+{
+  "name": "API.Bible",
+  "maker": "American Bible Society",
+  "topic": "api",
+  "price": "Free to start",
+  "verdict": "The usual route to copyrighted translations, with a free plan for non-commercial apps and paid plans for the rest.",
+  "goodFor": "You need a well-known modern translation and want the license handled for you.",
+  "skipIf": "Your app makes money and the budget is tight. Commercial use starts at $29 a month, plus a fee for each copyrighted Bible.",
+  "cost": "Starter is free with 5,000 calls a month. Pro starts at $29 a month with 150,000 calls.",
+  "warn": null,
+  "facts": [
+    [
+      "Key needed",
+      "Yes"
+    ],
+    [
+      "Free limit",
+      "5,000 calls a month"
+    ],
+    [
+      "Commercial use",
+      "Paid plans only"
+    ],
+    [
+      "Copyrighted Bibles",
+      "Up to 3 on the free plan"
+    ]
+  ],
+  "url": "https://api.bible",
+  "sources": [
+    {
+      "label": "Plans",
+      "url": "https://docs.api.bible/your-account/plans-pricing",
+      "checked": "2026-12-26"
+    }
+  ]
+}

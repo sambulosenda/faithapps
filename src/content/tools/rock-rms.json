@@ -1,0 +1,33 @@
+{
+  "name": "Rock RMS",
+  "maker": "Spark Development Network",
+  "topic": "management",
+  "price": "Free, donation asked",
+  "verdict": "A full church database you can shape to fit, with no license fee and no limits. It asks for an honest yearly gift.",
+  "goodFor": "You have someone technical, or a partner, and have outgrown simpler systems.",
+  "skipIf": "You want to sign up and be running today. You host it yourself or pay a hosting partner.",
+  "cost": "No license fee. Churches are asked to give $4.45 a year for each person at an average weekend, so $890 for 200 people. Hosting costs extra.",
+  "warn": null,
+  "facts": [
+    [
+      "Limits on people or staff",
+      "None"
+    ],
+    [
+      "Hosting",
+      "Your own, or a partner"
+    ],
+    [
+      "Made by",
+      "A nonprofit"
+    ]
+  ],
+  "url": "https://www.rockrms.com",
+  "sources": [
+    {
+      "label": "New to Rock",
+      "url": "https://www.rockrms.com/NewToRock",
+      "checked": "2026-12-26"
+    }
+  ]
+}

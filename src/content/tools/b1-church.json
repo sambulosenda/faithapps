@@ -1,0 +1,33 @@
+{
+  "name": "B1 Church",
+  "maker": "ChurchApps",
+  "topic": "management",
+  "price": "Free",
+  "verdict": "People, groups, giving, check-in, a website and a member app, all free from a nonprofit.",
+  "goodFor": "You are a small team with no budget and no one in IT.",
+  "skipIf": "You need a company to call. The site describes free tools from a nonprofit, not a paid support plan.",
+  "cost": "Free, and ChurchApps takes no share of gifts. You still pay your own card processor, and for extras such as text messages or a custom domain.",
+  "warn": null,
+  "facts": [
+    [
+      "Platform fee on gifts",
+      "None"
+    ],
+    [
+      "Card fee",
+      "Set by your processor"
+    ],
+    [
+      "Made by",
+      "A nonprofit"
+    ]
+  ],
+  "url": "https://churchapps.org",
+  "sources": [
+    {
+      "label": "ChurchApps",
+      "url": "https://churchapps.org",
+      "checked": "2026-12-26"
+    }
+  ]
+}

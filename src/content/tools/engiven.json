@@ -1,0 +1,34 @@
+{
+  "name": "Engiven",
+  "maker": "Engiven, Inc.",
+  "topic": "crypto",
+  "price": "5% per gift",
+  "verdict": "Takes gifts of cryptocurrency, shares and property for churches, and plugs into Tithely, Pushpay and Subsplash.",
+  "goodFor": "A member wants to give crypto or shares and you have no way to accept them.",
+  "skipIf": "You expect one small gift. The fee is higher than a card fee.",
+  "cost": "The standard plan has no yearly fee and takes 5% of crypto and share gifts. The premium plan is $1,500 a year and takes 3%. Through Tithely the crypto fee is 4%.",
+  "warn": null,
+  "facts": [
+    [
+      "You hold crypto",
+      "No, through Tithely it is sold at once"
+    ],
+    [
+      "Accepts",
+      "Crypto, shares, property and donor-advised funds"
+    ]
+  ],
+  "url": "https://www.engiven.com",
+  "sources": [
+    {
+      "label": "Engiven",
+      "url": "https://www.engiven.com/",
+      "checked": "2026-12-26"
+    },
+    {
+      "label": "Tithely help article",
+      "url": "https://help.tithe.ly/hc/en-us/articles/37461909047191-Introducing-Crypto-Giving-Through-Engiven",
+      "checked": "2026-12-26"
+    }
+  ]
+}

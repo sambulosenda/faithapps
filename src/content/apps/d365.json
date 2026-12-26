@@ -1,0 +1,64 @@
+{
+  "name": "d365",
+  "maker": "Passport, Inc.",
+  "needs": [
+    "teens",
+    "devotion"
+  ],
+  "verdict": "Daily devotionals written for students, with original music and a searchable archive. Free, but not updated since early 2025.",
+  "goodFor": "You are a student in a mainline church, or want devotions with music to sit with.",
+  "skipIf": "You want an app that is still being improved. Both stores last showed an update in February 2025.",
+  "cost": {
+    "model": "free",
+    "free": "all",
+    "yearly": 0,
+    "summary": "Free. The maker asks for gifts."
+  },
+  "offline": {
+    "status": "unknown",
+    "note": "The store pages do not say."
+  },
+  "account": null,
+  "tradition": "Sponsored by the Cooperative Baptist Fellowship, the Presbyterian Church (USA) and the Episcopal Church",
+  "adsClaim": null,
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Android",
+    "Mac",
+    "Apple Vision"
+  ],
+  "languages": [
+    "English"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/d365-daily-devotionals/id875088782",
+    "checked": "2026-10-17",
+    "rating": 4.8,
+    "ratings": 3900,
+    "age": "4+",
+    "minIos": 9,
+    "sizeMb": 23.1,
+    "tracks": [],
+    "linked": [
+      "Location",
+      "Search history"
+    ],
+    "marketing": false,
+    "ads": false
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.passport.d365",
+    "checked": "2026-12-26",
+    "rating": 4.4,
+    "ratings": 167,
+    "installs": "50K+",
+    "updated": "2025-02-25",
+    "shares": null,
+    "collects": null,
+    "encrypted": null,
+    "deletable": null,
+    "ads": false
+  }
+}

@@ -1,14 +1,18 @@
 export const SITE = {
   name: 'Berea',
-  description: 'What Christian apps cost, what they collect and who they suit, with a source and date for every fact.',
+  description: 'What Christian apps and church software cost, what they collect and who they suit, with a source and date for every fact.',
 };
 
 export const NEEDS = {
   study: { short: 'Study', verb: 'study the Bible' },
   listen: { short: 'Listen', verb: 'listen to Scripture' },
   pray: { short: 'Pray', verb: 'pray' },
+  devotion: { short: 'Devotionals', verb: 'read a daily devotional' },
   memorize: { short: 'Memorize', verb: 'memorize verses' },
   kids: { short: 'Kids', verb: 'find something for my kids' },
+  teens: { short: 'Teens', verb: 'find something for a teenager' },
+  marriage: { short: 'Marriage', verb: 'strengthen a marriage' },
+  recover: { short: 'Recovery', verb: 'quit porn' },
   office: { short: 'Daily office', verb: 'pray the daily office' },
 } as const;
 
@@ -16,9 +20,13 @@ export const NEEDS = {
 export const WORDS: Record<keyof typeof NEEDS, string> = {
   study: 'study bible reading commentary translation',
   listen: 'listen audio bible spoken podcast',
-  pray: 'prayer praying quiet time',
+  pray: 'prayer praying',
   memorize: 'memorize memorise memory verses scripture',
   kids: 'kids children child family parents toddler sunday school',
+  devotion: 'devotional devotion daily reading quiet time',
+  teens: 'teens teenager youth students young people',
+  marriage: 'marriage married couples husband wife intimacy',
+  recover: 'recovery porn pornography accountability addiction filter blocker lust purity',
   office: 'daily office liturgy anglican episcopal prayer book bcp',
 };
 /** What people type, and the word our own text uses for it. */

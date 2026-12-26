@@ -1,0 +1,16 @@
+---
+import { getCollection } from 'astro:content';
+import ToolCard from './ToolCard.astro';
+import { SECTIONS } from '../lib/tools';
+interface Props { name: keyof typeof SECTIONS }
+const s = SECTIONS[Astro.props.name];
+const tools = await getCollection('tools');
+const topics = Object.entries(s.topics).map(([key, t]) => ({ key, ...t!, tools: tools.filter((x) => x.data.topic === key).sort((a, b) => a.data.name.localeCompare(b.data.name)) }));
+---
+<h1>{s.title}</h1>
+<p class="lead">{s.intro}</p>
+<p class="links" style="margin-top:28px">{topics.map((t) => <a class="btn quiet" href={`#${t.key}`}>{t.title}</a>)}</p>
+<slot name="top" />
+{topics.map((t) => (
+  <section class="section" id={t.key}><h2>{t.title}</h2><p class="soft">{t.intro}</p><ul class="cards" style="margin-top:10px">{t.tools.map((tool) => <ToolCard tool={tool} />)}</ul></section>
+))}

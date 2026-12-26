@@ -1,0 +1,45 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import ToolCard from '../../components/ToolCard.astro';
+import { SECTIONS, sectionOf, type Tool } from '../../lib/tools';
+import { day } from '../../lib/format';
+
+export async function getStaticPaths() {
+  const tools = await getCollection('tools');
+  return tools.map((tool) => {
+    const same = tools.filter((t) => t.id !== tool.id && t.data.topic === tool.data.topic);
+    const near = tools.filter((t) => t.id !== tool.id && t.data.topic !== tool.data.topic && sectionOf(t) === sectionOf(tool));
+    return { params: { slug: tool.id }, props: { tool, others: (same.length ? same : near).slice(0, 4), alike: same.length > 0 } };
+  });
+}
+const { tool, others, alike } = Astro.props as { tool: Tool; others: Tool[]; alike: boolean };
+const d = tool.data;
+const section = sectionOf(tool);
+const topic = SECTIONS[section].topics[d.topic]!;
+---
+<Base title={`${d.name}: cost and who it suits`} description={d.verdict}>
+  <div class="wrap page">
+    <p class="crumb"><a href={`/${section}`}>{SECTIONS[section].title}</a></p>
+    <h1>{d.name}</h1>
+    {d.maker !== d.name && <p class="soft" style="margin-top:6px">{d.maker}</p>}
+    <p class="verdict-big">{d.verdict}</p>
+    <p class="stores"><a class="btn" href={d.url} rel="noopener">Visit website</a></p>
+    <div class="app">
+      <div>
+        <div class="fit">
+          <section><h2>Choose it if</h2><p>{d.goodFor}</p></section>
+          <section><h2>Skip it if</h2><p>{d.skipIf}</p></section>
+        </div>
+        <div class="detail">
+          <section><h2>What you pay</h2><p>{d.cost}</p></section>
+          {d.warn && <section><h2>Watch out for</h2><p class="warn">{d.warn}</p></section>}
+          <section><h2>Our testing</h2><p>We have not used this ourselves yet. Everything here comes from the pages below.</p></section>
+          <section><h2>Where we read it</h2><ul class="sources">{d.sources.map((s) => <li><a href={s.url} rel="noopener">{s.label}</a> <span class="soft">{day(s.checked)}</span></li>)}</ul></section>
+        </div>
+      </div>
+      <aside class="facts" aria-label="Facts"><h2>Facts</h2><dl>{d.facts.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl></aside>
+    </div>
+  </div>
+  {others.length > 0 && <section class="wrap section"><h2>{alike ? `More in ${topic.title}` : `More ${SECTIONS[section].title.toLowerCase()}`}</h2><ul class="cards">{others.map((t) => <ToolCard tool={t} />)}</ul></section>}
+</Base>

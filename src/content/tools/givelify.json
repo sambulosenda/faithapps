@@ -1,0 +1,50 @@
+{
+  "name": "Givelify",
+  "maker": "Givelify",
+  "topic": "giving",
+  "price": "Free, plus fees",
+  "verdict": "A giving app that donors install once and use for any church on it. The church pays only a fee on each gift.",
+  "goodFor": "Your members give from their phones and you want nothing else to run.",
+  "skipIf": "You want bank transfers at a lower rate. The pricing page lists card fees only.",
+  "cost": "No signup, monthly or cancellation fee. Donors pay nothing to use the app.",
+  "warn": null,
+  "facts": [
+    [
+      "Card fee",
+      "2.9% + $0.30"
+    ],
+    [
+      "Amex fee",
+      "3.5% + $0.30"
+    ],
+    [
+      "Bank transfer fee",
+      "Not stated"
+    ],
+    [
+      "Contract",
+      "None"
+    ]
+  ],
+  "url": "https://www.givelify.com",
+  "sources": [
+    {
+      "label": "Cost for your organization, last updated June 2022",
+      "url": "https://support.givelify.com/hc/en-us/articles/360061642154-The-cost-for-your-organization-to-use-Givelify",
+      "checked": "2026-12-26"
+    }
+  ],
+  "fees": {
+    "card": [
+      2.9,
+      0.3
+    ],
+    "bank": null,
+    "tiers": [
+      [
+        null,
+        0
+      ]
+    ]
+  }
+}

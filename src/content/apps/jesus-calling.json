@@ -1,0 +1,61 @@
+{
+  "name": "Jesus Calling",
+  "maker": "HarperCollins Christian Publishing",
+  "needs": [
+    "devotion"
+  ],
+  "verdict": "Sarah Young’s devotional as an app, with one entry a day written as if Jesus were speaking. Most of it is paid.",
+  "goodFor": "You already love the book and want it with audio and reminders.",
+  "skipIf": "You are uneasy with words written in Jesus’ voice, or want it free. Release notes say only the first seven days of each devotional are.",
+  "cost": {
+    "model": "subscription",
+    "free": "some",
+    "yearly": 39.99,
+    "summary": "Release notes say the first seven days of each devotional are free. The App Store lists Premium at both $39.99 and $49.99 a year, and at $4.99 a month. Single titles start at $2.99."
+  },
+  "offline": {
+    "status": "unknown",
+    "note": "The store pages do not say."
+  },
+  "account": null,
+  "tradition": null,
+  "adsClaim": null,
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Android",
+    "Apple Vision"
+  ],
+  "languages": [
+    "English"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/jesus-calling-devotional/id444553118",
+    "checked": "2026-11-20",
+    "rating": 4.9,
+    "ratings": 57000,
+    "age": "4+",
+    "minIos": 16.4,
+    "sizeMb": 91.1,
+    "tracks": [
+      "Usage data"
+    ],
+    "linked": [],
+    "marketing": false,
+    "ads": false
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.thomasnelson.jesuscalling",
+    "checked": "2026-12-26",
+    "rating": 4.7,
+    "ratings": 3140,
+    "installs": "100K+",
+    "updated": "2026-11-23",
+    "shares": null,
+    "collects": "Personal info, app info and performance, and device or other IDs",
+    "encrypted": true,
+    "deletable": true,
+    "ads": false
+  }
+}

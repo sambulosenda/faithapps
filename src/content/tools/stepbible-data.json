@@ -1,0 +1,37 @@
+{
+  "name": "STEPBible Data",
+  "maker": "STEPBible",
+  "topic": "text",
+  "price": "Free, with credit",
+  "verdict": "Hebrew and Greek texts tagged word by word, with lexicons and proper names, as plain text files.",
+  "goodFor": "You are building word study, search or original-language tools.",
+  "skipIf": "You want an API. These are large tab-separated files you load yourself.",
+  "cost": "Free. You must credit STEP Bible and link to it.",
+  "warn": null,
+  "facts": [
+    [
+      "Commercial use",
+      "Yes, with credit"
+    ],
+    [
+      "License",
+      "CC BY 4.0"
+    ],
+    [
+      "Format",
+      "Tab-separated text"
+    ],
+    [
+      "Worth knowing",
+      "Some descriptions were written by AI"
+    ]
+  ],
+  "url": "https://github.com/STEPBible/STEPBible-Data",
+  "sources": [
+    {
+      "label": "Source",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "checked": "2026-10-25"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "ESV API",
+  "maker": "Crossway",
+  "topic": "api",
+  "price": "Free, non-commercial",
+  "verdict": "The ESV text as HTML or plain text, free for non-commercial sites. Its terms rule out any use by AI.",
+  "goodFor": "You run a free ministry site that quotes the ESV.",
+  "skipIf": "Your site takes donations, shows ads, sells anything or uses AI. The terms do not allow it.",
+  "cost": "Free for non-commercial use. A commercial license is granted to organizations, not solo developers.",
+  "warn": "The terms bar any AI system from using the text.",
+  "facts": [
+    [
+      "Key needed",
+      "Not stated"
+    ],
+    [
+      "Limits",
+      "5,000 calls a day, 60 a minute"
+    ],
+    [
+      "Longest passage",
+      "500 verses or half a book"
+    ],
+    [
+      "AI use",
+      "Not allowed"
+    ]
+  ],
+  "url": "https://www.esv.org/api/",
+  "sources": [
+    {
+      "label": "ESV API terms",
+      "url": "https://www.esv.org/api/",
+      "checked": "2026-12-26"
+    }
+  ]
+}

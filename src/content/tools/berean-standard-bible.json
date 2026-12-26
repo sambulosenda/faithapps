@@ -1,0 +1,29 @@
+{
+  "name": "Berean Standard Bible",
+  "maker": "Berean Bible",
+  "topic": "text",
+  "price": "Free, public domain",
+  "verdict": "A modern English translation in the public domain. Print it, sell it or build on it without asking.",
+  "goodFor": "You want readable modern English with no license to manage.",
+  "skipIf": "Your readers expect the NIV or ESV by name.",
+  "cost": "Free. No license is needed for any use.",
+  "warn": null,
+  "facts": [
+    [
+      "Commercial use",
+      "Yes"
+    ],
+    [
+      "License",
+      "Public domain since April 30, 2023"
+    ]
+  ],
+  "url": "https://berean.bible",
+  "sources": [
+    {
+      "label": "Licensing",
+      "url": "https://berean.bible/licensing.htm",
+      "checked": "2026-12-26"
+    }
+  ]
+}

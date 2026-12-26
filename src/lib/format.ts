@@ -17,7 +17,7 @@ export const lower = (xs: string[]) => list(xs.map((x) => x.toLowerCase()));
 export function price({ cost: c }: Data): string {
   if (c.model !== 'subscription') return 'Free';
   if (c.yearly === null) return 'Price not stated';
-  const year = `$${c.yearly.toFixed(2)} a year`;
+  const year = `$${c.yearly.toFixed(2)} ${c.once ? 'once' : 'a year'}`;
   return { some: `Free, or ${year} for more`, trial: `${year} after a trial`, unclear: `${year}`, all: 'Free' }[c.free];
 }
 

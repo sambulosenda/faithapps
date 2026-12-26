@@ -1,0 +1,61 @@
+{
+  "name": "Ultimate Intimacy",
+  "maker": "Adding Strength to Marriages LLC",
+  "needs": [
+    "marriage"
+  ],
+  "verdict": "Games, questions and advice about sex for married couples. The maker calls it Christian-friendly, and it is rated 18+.",
+  "goodFor": "You are married and want to talk about sex more openly, with a passcode on the app.",
+  "skipIf": "You want general marriage help or devotions for two. This is about sex, and includes illustrated instructions.",
+  "cost": {
+    "model": "subscription",
+    "free": "some",
+    "yearly": 49.99,
+    "once": true,
+    "summary": "Free to start. The App Store lists the full app at $49.99 and a monthly plan at $14.99. Google Play describes a one-time purchase or a monthly subscription."
+  },
+  "offline": {
+    "status": "unknown",
+    "note": "The store pages do not say."
+  },
+  "account": null,
+  "tradition": null,
+  "adsClaim": null,
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Android",
+    "Mac",
+    "Apple Vision"
+  ],
+  "languages": [
+    "English"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/ultimate-intimacy/id1267596828",
+    "checked": "2026-11-07",
+    "rating": 4.8,
+    "ratings": 2400,
+    "age": "18+",
+    "minIos": 15.1,
+    "sizeMb": 58.5,
+    "tracks": [],
+    "linked": [],
+    "marketing": false,
+    "ads": false
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=org.addingstrengthtomarriages.ultimateintimacy4",
+    "checked": "2026-12-26",
+    "rating": 4.4,
+    "ratings": 36,
+    "installs": "10K+",
+    "updated": "2026-12-24",
+    "shares": null,
+    "collects": "Personal info, photos and videos, and device or other IDs",
+    "encrypted": true,
+    "deletable": true,
+    "ads": false
+  }
+}

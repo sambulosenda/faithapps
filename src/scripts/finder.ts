@@ -5,6 +5,7 @@ type Item = {
 const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
 const items: Item[] = JSON.parse($('index').textContent!);
 const guides: Record<string, string> = JSON.parse($('guides').textContent!);
+const tools: { id: string; name: string; words: string }[] = JSON.parse($('tools').textContent!);
 const rows = new Map([...document.querySelectorAll<HTMLElement>('.card')].map((r) => [r.dataset.app!, r]));
 const needs = [...document.querySelectorAll<HTMLInputElement>('input[name=need]')];
 const selects = ['need', 'device', 'lang', 'pay', 'sort'];
@@ -18,6 +19,7 @@ const stem = (w: string) => (w.length > 3 ? w.replace(/s$/, '') : w);
 const filler = new Set(['a', 'an', 'and', 'app', 'apps', 'for', 'i', 'in', 'my', 'of', 'the', 'to', 'with']);
 const bag = new Map(items.map((a) => [a.id, split(a.words)]));
 const asked = () => { const all = split($<HTMLInputElement>('q').value); const kept = all.filter((w) => !filler.has(w)); return (kept.length ? kept : all).map(stem); };
+const toolBag = tools.map((t) => ({ ...t, bag: split(t.words) }));
 const named = (a: Item) => { const n = split(a.name); return asked().every((w) => n.some((x) => x.startsWith(w))); };
 
 const tests: Record<string, (a: Item) => boolean> = {
@@ -58,7 +60,10 @@ function draw() {
   guide.hidden = !val('need');
   if (val('need')) guide.href = `/for/${val('need')}`;
   guide.textContent = val('need') ? `See our ${/^(Bible|Scripture)/.test(guides[val('need')]) ? guides[val('need')] : guides[val('need')].toLowerCase().replace('bible', 'Bible')} guide` : '';
-  $('none').hidden = found.length > 0;
+  const also = asked().length ? toolBag.filter((t) => asked().every((w) => t.bag.some((x) => x.startsWith(w)))) : [];
+  $('also').hidden = !also.length;
+  $('also').replaceChildren('For churches and app makers: ', ...also.flatMap((t, i) => [i ? ', ' : '', Object.assign(document.createElement('a'), { href: `/tools/${t.id}`, textContent: t.name })]));
+  $('none').hidden = found.length > 0 || also.length > 0;
   $('reset').hidden = !($<HTMLInputElement>('q').value || val('need') || val('device') || val('lang') || val('pay') || on('notrack') || on('offline'));
   if (!found.length) {
     const typed = $<HTMLInputElement>('q').value.trim();

@@ -1,0 +1,37 @@
+{
+  "name": "ChurchTrac",
+  "maker": "ChurchTrac",
+  "topic": "management",
+  "price": "From $29 a month",
+  "verdict": "Members, accounts, check-in, worship planning and a website in one plan, priced by how many people you keep on file.",
+  "goodFor": "You are a smaller church that wants everything, including fund accounting, on one bill.",
+  "skipIf": "You want a free plan. There is only a 30-day trial.",
+  "cost": "$29 a month for 75 names, $59 for 250, $99 for 1,000 and $119 for the largest plan. Paying yearly takes 10% off. The trial is 30 days, with no card needed.",
+  "warn": null,
+  "facts": [
+    [
+      "Fund accounting",
+      "Included"
+    ],
+    [
+      "Setup fee",
+      "None"
+    ],
+    [
+      "Card fee",
+      "Not stated"
+    ],
+    [
+      "Support",
+      "From people, in every plan"
+    ]
+  ],
+  "url": "https://churchtrac.com",
+  "sources": [
+    {
+      "label": "Pricing",
+      "url": "https://churchtrac.com/pricing",
+      "checked": "2026-12-26"
+    }
+  ]
+}

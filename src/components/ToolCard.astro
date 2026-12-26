@@ -1,0 +1,12 @@
+---
+import type { Tool } from '../lib/tools';
+interface Props { tool: Tool }
+const { id, data: d } = Astro.props.tool;
+---
+<li class="card tool">
+  <div>
+    <h3><a href={`/tools/${id}`}>{d.name}</a></h3>
+    <p class="verdict">{d.verdict}</p>
+    <p class="meta"><span>{d.price}</span></p>
+  </div>
+</li>

@@ -28,11 +28,11 @@ const apple = [
   linked.length ? `It links ${lower(linked)} to your identity${d.apple.marketing ? ', and uses some of that for its own marketing' : ''}.` : 'It declares no data linked to your identity.',
 ].join(' ');
 const google = [
-  d.play.shares ? `On Google Play the maker says it shares ${d.play.shares[0].toLowerCase() + d.play.shares.slice(1)} with third parties.` : 'On Google Play the maker says it shares nothing with third parties.',
-  !d.play.encrypted && 'It also says data is not encrypted in transit.',
-  !d.play.deletable && 'It also says data cannot be deleted.',
+  d.play.encrypted === null ? 'On Google Play the maker says it collects no data.' : d.play.shares ? `On Google Play the maker says it shares ${d.play.shares[0].toLowerCase() + d.play.shares.slice(1)} with third parties.` : 'On Google Play the maker says it shares nothing with third parties.',
+  d.play.encrypted === false && 'It also says data is not encrypted in transit.',
+  d.play.deletable === false && 'It also says data cannot be deleted.',
 ].filter(Boolean).join(' ');
-const split = (!tracks.length && d.play.shares) || (tracks.length && !d.play.shares);
+const split = !!tracks.length !== !!d.play.shares;
 const schema = {
   '@context': 'https://schema.org', '@type': 'MobileApplication', name: d.name, description: d.verdict,
   operatingSystem: `iOS ${d.apple.minIos} or later, Android`, applicationCategory: 'LifestyleApplication',
@@ -61,7 +61,7 @@ const schema = {
         {d.tradition && <section><h2>Tradition</h2><p>{d.tradition}.</p></section>}
         <section><h2>Where it runs</h2><p>{list(d.devices)}. On iPhone it needs iOS {d.apple.minIos} or later and takes {Math.round(d.apple.sizeMb)} MB. Apple rates it {d.apple.age}.</p></section>
         <section><h2>App languages</h2><p>{list(d.languages)}. Bible texts inside the app may cover more.</p></section>
-        <section><h2>Our testing</h2><p>{d.handsOn ? `${d.handsOn.notes} (${day(d.handsOn.date)})` : 'We have not used this app ourselves yet. Everything here comes from its two store pages.'}</p></section>
+        <section><h2>Our testing</h2><p>{d.handsOn ? `${d.handsOn.notes} (${day(d.handsOn.date)})` : 'We have not used this app ourselves yet. Everything here comes from its two store pages'}{!d.handsOn && (d.site ? <> and <a href={d.site.url} rel="noopener">its own website</a>, read {day(d.site.checked)}.</> : '.')}</p></section>
       </div>
     </div>
     <Facts app={app} />

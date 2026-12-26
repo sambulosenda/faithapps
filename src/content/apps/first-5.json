@@ -1,0 +1,67 @@
+{
+  "name": "First 5",
+  "maker": "Proverbs 31 Ministries",
+  "needs": [
+    "devotion",
+    "study"
+  ],
+  "verdict": "A short daily teaching that works through one book of the Bible at a time, free but with ads and tracking.",
+  "goodFor": "You want to study whole books in small daily pieces, with a community alongside.",
+  "skipIf": "You use Android and care about privacy. Google Play says its data is not encrypted.",
+  "cost": {
+    "model": "free",
+    "free": "all",
+    "yearly": 0,
+    "summary": "Free. Neither store page lists a purchase. The App Store says it contains ads."
+  },
+  "offline": {
+    "status": "unknown",
+    "note": "The store pages do not say."
+  },
+  "account": null,
+  "tradition": null,
+  "adsClaim": null,
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Android",
+    "Mac",
+    "Apple Vision"
+  ],
+  "languages": [
+    "English"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/first-5/id997457664",
+    "checked": "2026-11-20",
+    "rating": 4.5,
+    "ratings": 894,
+    "age": "4+",
+    "minIos": 14,
+    "sizeMb": 42,
+    "tracks": [
+      "Identifiers",
+      "Usage data"
+    ],
+    "linked": [
+      "Identifiers",
+      "Usage data"
+    ],
+    "marketing": false,
+    "ads": true
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.crowdhub.first5",
+    "checked": "2026-12-26",
+    "rating": 4.3,
+    "ratings": 3680,
+    "installs": "500K+",
+    "updated": "2026-04-22",
+    "shares": null,
+    "collects": "Location, personal info and 2 others",
+    "encrypted": false,
+    "deletable": true,
+    "ads": false
+  }
+}

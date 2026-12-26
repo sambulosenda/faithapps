@@ -28,4 +28,6 @@ Each app is one JSON file in `src/content/apps`. The file name is its address. `
 
 `tracks` is Apple's "Data Used to Track You". `linked` is "Data Linked to You". `play.shares` is Google's "Data shared with third parties", or `null` for none.
 
+Church software and tools for app makers live in `src/content/tools`, one JSON file each, with the pages you read listed in `sources`. Topics and section text are in `src/lib/tools.ts`. Add `fees` to put a giving service in the cost table.
+
 Picks for each need, and for groups such as new believers, are written by hand in `src/lib/guides.ts`. Extra search words for each need are in `src/lib/site.ts`.

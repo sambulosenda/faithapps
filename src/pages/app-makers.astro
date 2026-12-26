@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+import Section from '../components/Section.astro';
+import { SECTIONS } from '../lib/tools';
+import { SITE } from '../lib/site';
+const s = SECTIONS['app-makers'];
+---
+<Base title={s.title} description={s.intro}>
+  <div class="wrap page">
+    <Section name="app-makers" />
+    <section class="section">
+      <h2>Is your app listed here?</h2>
+      <p class="soft">You can show a small “Featured on {SITE.name}” badge on your own site. It is free and changes nothing about your listing.</p>
+      <p style="margin-top:18px"><a class="btn quiet" href="/badge">Get the badge</a></p>
+    </section>
+  </div>
+</Base>

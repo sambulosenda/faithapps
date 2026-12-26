@@ -1,0 +1,33 @@
+{
+  "name": "OpenLP",
+  "maker": "OpenLP",
+  "topic": "presentation",
+  "price": "Free",
+  "verdict": "Long-running free projection software for songs, Bible verses and slides, with a phone remote.",
+  "goodFor": "You have older computers or use Linux, and want something settled.",
+  "skipIf": "You want new features often. The last release was in February 2025, and version 4 is still being built.",
+  "cost": "Free to download, use and share.",
+  "warn": null,
+  "facts": [
+    [
+      "License",
+      "Open source"
+    ],
+    [
+      "Runs on",
+      "Windows, macOS, Linux and FreeBSD"
+    ],
+    [
+      "Phone remote",
+      "Android and iPhone"
+    ]
+  ],
+  "url": "https://openlp.org",
+  "sources": [
+    {
+      "label": "OpenLP",
+      "url": "https://openlp.org/",
+      "checked": "2026-12-26"
+    }
+  ]
+}

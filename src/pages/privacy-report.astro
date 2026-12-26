@@ -8,7 +8,7 @@ const apps = (await getCollection('apps')).sort((a, b) => b.data.apple.tracks.le
 const track = apps.filter((a) => a.data.apple.tracks.length);
 const clear = apps.filter((a) => !a.data.apple.tracks.length);
 const none = apps.filter((a) => !a.data.apple.linked.length && !a.data.apple.tracks.length);
-const open = apps.filter((a) => !a.data.play.encrypted);
+const open = apps.filter((a) => a.data.play.encrypted === false);
 const quiet = apps.filter((a) => !a.data.apple.tracks.length && a.data.play.shares);
 const names = (xs: typeof apps) => list(xs.map((a) => a.data.name));
 const dates = apps.flatMap((a) => [a.data.apple.checked, a.data.play.checked]).sort();
@@ -45,7 +45,7 @@ const title = `${track.length} of ${apps.length} Christian apps say they track y
             <td data-l="Tracks you" class:list={{ warn: d.apple.tracks.length }}>{d.apple.tracks.length ? lower(d.apple.tracks) : 'none declared'}</td>
             <td data-l="Linked to you">{d.apple.linked.length ? `${d.apple.linked.length} ${d.apple.linked.length === 1 ? 'kind' : 'kinds'}` : 'none'}</td>
             <td data-l="Shared">{d.play.shares ? d.play.shares[0].toLowerCase() + d.play.shares.slice(1) : 'none'}</td>
-            <td data-l="Encrypted" class:list={{ warn: !d.play.encrypted }}>{d.play.encrypted ? 'yes' : 'no'}</td>
+            <td data-l="Encrypted" class:list={{ warn: d.play.encrypted === false }}>{d.play.encrypted === null ? 'collects nothing' : d.play.encrypted ? 'yes' : 'no'}</td>
           </tr>
         ))}</tbody>
       </table>

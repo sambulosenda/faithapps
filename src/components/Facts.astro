@@ -4,10 +4,11 @@ interface Props { app: App }
 const d = Astro.props.app.data;
 const cap = (s: string) => s && s[0].toUpperCase() + s.slice(1);
 const ads = [d.apple.ads && 'App Store', d.play.ads && 'Google Play'].filter(Boolean).join(' and ');
-const yearly = d.cost.model !== 'subscription' ? 'Free' : d.cost.yearly === null ? 'Not stated' : `$${d.cost.yearly.toFixed(2)}`;
+const yearly = d.cost.model !== 'subscription' ? 'Free' : d.cost.yearly === null ? 'Not stated' : `$${d.cost.yearly.toFixed(2)}${d.cost.once ? ' once' : ''}`;
+const yes = (v: boolean | null, text = 'Yes') => (v === null ? 'Nothing collected' : v ? text : 'No');
 const groups: { title: string; note?: string; rows: [string, string, boolean?][] }[] = [
   { title: 'The app', rows: [
-    ['Yearly cost', yearly],
+    [d.cost.once ? 'Cost' : 'Yearly cost', yearly],
     ['Ads', ads ? `Yes, per ${ads}` : d.adsClaim ? 'Maker says none' : 'None listed'],
     ['Works offline', { yes: 'Yes', partial: 'Partly', unknown: 'Not stated' }[d.offline.status]],
     ['Language', languages(d)],
@@ -20,8 +21,8 @@ const groups: { title: string; note?: string; rows: [string, string, boolean?][]
   ] },
   { title: 'Privacy, told to Google', note: day(d.play.checked), rows: [
     ['Shared', d.play.shares ?? 'None declared'],
-    ['Encrypted in transit', d.play.encrypted ? 'Yes' : 'No', !d.play.encrypted],
-    ['Can be deleted', d.play.deletable ? 'Yes, on request' : 'No', !d.play.deletable],
+    ['Encrypted in transit', yes(d.play.encrypted), d.play.encrypted === false],
+    ['Can be deleted', yes(d.play.deletable, 'Yes, on request'), d.play.deletable === false],
   ] },
 ];
 ---
