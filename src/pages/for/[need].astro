@@ -1,0 +1,29 @@
+---
+import { getCollection, getEntry } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Row from '../../components/Row.astro';
+import { GUIDES } from '../../lib/guides';
+import type { Need } from '../../lib/site';
+import { byRatings } from '../../lib/format';
+
+export const getStaticPaths = () => Object.keys(GUIDES).map((need) => ({ params: { need } }));
+const need = Astro.params.need as Need;
+const g = GUIDES[need];
+const picks = await Promise.all(g.picks.map(async (p) => {
+  const app = await getEntry('apps', p.app);
+  if (!app) throw new Error(`Guide "${need}" names an app that is not listed: ${p.app}`);
+  return { ...p, app };
+}));
+const rest = (await getCollection('apps', (a) => a.data.needs.includes(need) && !g.picks.some((p) => p.app === a.id))).sort(byRatings);
+---
+<Base title={g.title} description={g.intro}>
+  <div class="wrap page">
+    <h1>{g.title}</h1>
+    <p class="lead">{g.intro}</p>
+    <ol class="picks">{picks.map((p) => (
+      <li><p class="when">{p.when}</p><div><a href={`/apps/${p.app.id}`}>{p.app.data.name}</a><p>{p.why}</p></div></li>
+    ))}</ol>
+    <p style="margin-top:18px"><a href={`/compare?apps=${picks.slice(0, 3).map((p) => p.app.id).join(',')}`}>Compare {picks.length > 2 ? 'the first three' : 'them'} side by side</a></p>
+    {rest.length > 0 && <section class="section"><h2>Also listed</h2><ul>{rest.map((app) => <Row app={app} compare={false} />)}</ul></section>}
+  </div>
+</Base>

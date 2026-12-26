@@ -1,0 +1,63 @@
+{
+  "name": "PrayerMate",
+  "maker": "Discipleship Tech",
+  "needs": [
+    "pray"
+  ],
+  "verdict": "Turns the people and causes you mean to pray for into a few cards each day.",
+  "goodFor": "You say “I’ll pray for you” and want help remembering to do it.",
+  "skipIf": "You use Android and guard your data closely. Google Play lists location, personal info and 5 other types as shared with third parties.",
+  "cost": {
+    "model": "optional",
+    "free": "all",
+    "yearly": 10.99,
+    "summary": "Free to use. An optional patron plan, $10.99 a year or $0.99 a month, adds colour schemes. Prayer books are sold one by one."
+  },
+  "offline": {
+    "status": "unknown",
+    "note": "The store pages do not say."
+  },
+  "account": null,
+  "tradition": null,
+  "adsClaim": null,
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Android",
+    "Mac",
+    "Apple Vision"
+  ],
+  "languages": [
+    "English"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/prayermate-christian-prayer/id434815549",
+    "checked": "2026-12-06",
+    "rating": 4.8,
+    "ratings": 424,
+    "age": "4+",
+    "minIos": 15.6,
+    "sizeMb": 102.8,
+    "tracks": [],
+    "linked": [
+      "Contact info",
+      "Identifiers"
+    ],
+    "marketing": false,
+    "ads": false
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=net.geero.prayermate",
+    "checked": "2026-12-26",
+    "rating": 4.4,
+    "ratings": 3160,
+    "installs": "100K+",
+    "updated": "2026-12-23",
+    "shares": "Location, personal info and 5 other types",
+    "collects": "Personal info, photos and videos and 5 other types",
+    "encrypted": true,
+    "deletable": true,
+    "ads": false
+  }
+}

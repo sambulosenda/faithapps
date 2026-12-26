@@ -1,0 +1,81 @@
+{
+  "name": "Pray.com",
+  "maker": "Pray, Inc.",
+  "needs": [
+    "pray",
+    "listen"
+  ],
+  "verdict": "Prayers and Bible stories in an app that declares more tracking than any other here.",
+  "goodFor": "You already know you like its audio Bible stories.",
+  "skipIf": "You care who learns about your prayer life. The maker tells Apple it may track you using eight kinds of data, including location, contact info and user content.",
+  "cost": {
+    "model": "subscription",
+    "free": "unclear",
+    "yearly": null,
+    "summary": "Purchases run from $1.99 to $109.99, but the App Store does not say what period each covers. A no-ads plan is listed at $14.99."
+  },
+  "offline": {
+    "status": "unknown",
+    "note": "The store pages do not say."
+  },
+  "account": null,
+  "tradition": null,
+  "adsClaim": null,
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Android",
+    "Mac",
+    "Apple Vision",
+    "Apple Watch"
+  ],
+  "languages": [
+    "English",
+    "Spanish"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/pray-com-bible-daily-prayer/id1161035371",
+    "checked": "2026-12-23",
+    "rating": 4.8,
+    "ratings": 193000,
+    "age": "13+",
+    "minIos": 16,
+    "sizeMb": 159.6,
+    "tracks": [
+      "Purchases",
+      "Location",
+      "Contact info",
+      "User content",
+      "Identifiers",
+      "Usage data",
+      "Diagnostics",
+      "Other data"
+    ],
+    "linked": [
+      "Purchases",
+      "Location",
+      "Contact info",
+      "User content",
+      "Identifiers",
+      "Usage data",
+      "Diagnostics",
+      "Other data"
+    ],
+    "marketing": true,
+    "ads": true
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.prayapp.client",
+    "checked": "2026-10-18",
+    "rating": 4.7,
+    "ratings": 41600,
+    "installs": "5M+",
+    "updated": "2026-10-12",
+    "shares": "Personal info, app info and performance, and device or other IDs",
+    "collects": "Location, personal info and 5 other types",
+    "encrypted": true,
+    "deletable": true,
+    "ads": false
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "name": "Glorify",
+  "maker": "Tupoe LTD",
+  "needs": [
+    "pray"
+  ],
+  "verdict": "A daily devotional with a large following, an unclear free tier and tracking for ads.",
+  "goodFor": "You want one guided devotional a day in English, Spanish or Portuguese.",
+  "skipIf": "You want to know the price first. The App Store lists two yearly prices and does not say what is free.",
+  "cost": {
+    "model": "subscription",
+    "free": "unclear",
+    "yearly": 41.99,
+    "summary": "The App Store lists Plus at both $41.99 and $69.99 a year, and at $6.99 and $9.99 a month. It does not say what is free."
+  },
+  "offline": {
+    "status": "unknown",
+    "note": "The store pages do not say."
+  },
+  "account": null,
+  "tradition": null,
+  "adsClaim": null,
+  "devices": [
+    "iPhone",
+    "Android",
+    "Apple Vision"
+  ],
+  "languages": [
+    "English",
+    "Portuguese",
+    "Spanish"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/glorify-devotional-prayer/id1490587079",
+    "checked": "2026-12-23",
+    "rating": 4.9,
+    "ratings": 102000,
+    "age": "4+",
+    "minIos": 17,
+    "sizeMb": 554.7,
+    "tracks": [
+      "Identifiers"
+    ],
+    "linked": [
+      "Purchases",
+      "Contact info",
+      "User content",
+      "Search history",
+      "Identifiers",
+      "Usage data",
+      "Diagnostics"
+    ],
+    "marketing": true,
+    "ads": false
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.glorify.app",
+    "checked": "2026-12-26",
+    "rating": 4.9,
+    "ratings": 1200000,
+    "installs": "10M+",
+    "updated": "2026-12-21",
+    "shares": "Personal info, financial info and 5 other types",
+    "collects": "Personal info, financial info and 7 other types",
+    "encrypted": true,
+    "deletable": true,
+    "ads": false
+  }
+}

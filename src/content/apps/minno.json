@@ -1,0 +1,64 @@
+{
+  "name": "Minno",
+  "maker": "Winsome Truth, Inc.",
+  "needs": [
+    "kids"
+  ],
+  "verdict": "A streaming service of Christian shows for children, on phones and the TV.",
+  "goodFor": "You want something to put on the TV in place of general streaming.",
+  "skipIf": "You use Android or want it free. It rates 3.6 on Google Play against 4.5 on the App Store, and costs $69.99 a year after a 7-day trial.",
+  "cost": {
+    "model": "subscription",
+    "free": "trial",
+    "yearly": 69.99,
+    "summary": "A 7-day trial, then $69.99 a year or $10.99 a month."
+  },
+  "offline": {
+    "status": "yes",
+    "note": "Shows download for offline viewing on iPhone and iPad."
+  },
+  "account": null,
+  "tradition": null,
+  "adsClaim": null,
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Android",
+    "Mac",
+    "Apple TV"
+  ],
+  "languages": [
+    "English"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/minno-kids-bible-videos/id705286113",
+    "checked": "2026-12-02",
+    "rating": 4.5,
+    "ratings": 1700,
+    "age": "4+",
+    "minIos": 18,
+    "sizeMb": 98.8,
+    "tracks": [],
+    "linked": [
+      "Contact info",
+      "Identifiers",
+      "Usage data"
+    ],
+    "marketing": true,
+    "ads": false
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.jellytelly",
+    "checked": "2026-12-26",
+    "rating": 3.6,
+    "ratings": 2420,
+    "installs": "500K+",
+    "updated": "2026-12-14",
+    "shares": null,
+    "collects": "Location, personal info and 3 other types",
+    "encrypted": true,
+    "deletable": true,
+    "ads": false
+  }
+}

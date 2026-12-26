@@ -1,0 +1,65 @@
+{
+  "name": "VerseLocker",
+  "maker": "Scripture Memory Fellowship",
+  "needs": [
+    "memorize"
+  ],
+  "verdict": "Five ways to practise a verse, audio on a loop and spaced review, all free from a nonprofit.",
+  "goodFor": "You want to memorize Scripture without paying or seeing ads.",
+  "skipIf": "You need another language. The App Store lists English only.",
+  "cost": {
+    "model": "free",
+    "free": "all",
+    "yearly": 0,
+    "summary": "Free. Neither store page lists a purchase."
+  },
+  "offline": {
+    "status": "yes",
+    "note": "The maker says it works offline."
+  },
+  "account": null,
+  "tradition": null,
+  "adsClaim": "The Google Play description says it has no ads.",
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Android",
+    "Mac",
+    "Apple Vision"
+  ],
+  "languages": [
+    "English"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/bible-memory-verselocker/id1544933853",
+    "checked": "2026-10-31",
+    "rating": 4.8,
+    "ratings": 709,
+    "age": "4+",
+    "minIos": 15,
+    "sizeMb": 18.1,
+    "tracks": [],
+    "linked": [
+      "Contact info",
+      "User content",
+      "Identifiers",
+      "Usage data"
+    ],
+    "marketing": true,
+    "ads": false
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.audioverse.smf.audioverse",
+    "checked": "2026-12-26",
+    "rating": 4.9,
+    "ratings": 1700,
+    "installs": "100K+",
+    "updated": "2026-12-01",
+    "shares": null,
+    "collects": "Location, personal info and 3 other types",
+    "encrypted": true,
+    "deletable": true,
+    "ads": false
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "name": "Olive Tree Bible",
+  "maker": "Gospel Technologies LLC",
+  "needs": [
+    "study"
+  ],
+  "verdict": "A Bible reader with free translations and a shop for study Bibles you can download and keep on the device.",
+  "goodFor": "You read offline and want to add study notes a piece at a time.",
+  "skipIf": "You dislike being sold to. Study packs run $7.99 a month each, on top of single purchases.",
+  "cost": {
+    "model": "subscription",
+    "free": "some",
+    "yearly": 35.88,
+    "summary": "Several translations are free. A starter pack is $2.99 a month, study packs are $7.99 a month, and books are sold one by one."
+  },
+  "offline": {
+    "status": "yes",
+    "note": "Bibles and study resources download to the device."
+  },
+  "account": null,
+  "tradition": null,
+  "adsClaim": "The Google Play description says “No Ads.”",
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Android",
+    "Apple Vision"
+  ],
+  "languages": [
+    "English",
+    "German",
+    "Portuguese",
+    "Spanish"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/bible-app-by-olive-tree/id332615624",
+    "checked": "2026-12-23",
+    "rating": 4.8,
+    "ratings": 328000,
+    "age": "4+",
+    "minIos": 18,
+    "sizeMb": 119.8,
+    "tracks": [],
+    "linked": [
+      "Purchases",
+      "Contact info",
+      "User content",
+      "Identifiers",
+      "Usage data",
+      "Diagnostics"
+    ],
+    "marketing": true,
+    "ads": false
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=biblereader.olivetree",
+    "checked": "2026-10-11",
+    "rating": 4.7,
+    "ratings": 132000,
+    "installs": "1M+",
+    "updated": "2026-09-30",
+    "shares": null,
+    "collects": "Personal info, app activity and 2 other types",
+    "encrypted": true,
+    "deletable": true,
+    "ads": false
+  }
+}

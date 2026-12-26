@@ -1,0 +1,63 @@
+{
+  "name": "Bible App for Kids",
+  "maker": "Life.Church",
+  "needs": [
+    "kids"
+  ],
+  "verdict": "Free Bible stories for young children, from the makers of YouVersion.",
+  "goodFor": "You have a child of about 6 to 8 and want something free on an older phone. It runs on iOS 13.",
+  "skipIf": "You want no data shared from a child’s device. Google Play lists personal info, app activity and 2 other types as shared.",
+  "cost": {
+    "model": "free",
+    "free": "all",
+    "yearly": 0,
+    "summary": "Free. The maker says it always will be."
+  },
+  "offline": {
+    "status": "unknown",
+    "note": "The store pages do not say."
+  },
+  "account": null,
+  "tradition": null,
+  "adsClaim": null,
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Android",
+    "Mac"
+  ],
+  "languages": [
+    "English"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/bible-app-for-kids/id668692393",
+    "checked": "2026-10-31",
+    "rating": 4.7,
+    "ratings": 9500,
+    "age": "4+",
+    "minIos": 13,
+    "sizeMb": 199.7,
+    "tracks": [],
+    "linked": [
+      "Contact info",
+      "User content",
+      "Identifiers"
+    ],
+    "marketing": true,
+    "ads": false
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.bible.kids",
+    "checked": "2026-10-02",
+    "rating": 4,
+    "ratings": 395000,
+    "installs": "100M+",
+    "updated": "2026-08-18",
+    "shares": "Personal info, app activity and 2 other types",
+    "collects": "Location, personal info and 3 other types",
+    "encrypted": true,
+    "deletable": true,
+    "ads": false
+  }
+}

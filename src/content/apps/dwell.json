@@ -1,0 +1,69 @@
+{
+  "name": "Dwell",
+  "maker": "Dwell App, LLC",
+  "needs": [
+    "listen"
+  ],
+  "verdict": "An audio Bible with nothing else in the way, for people willing to pay for it.",
+  "goodFor": "You want to hear Scripture on a commute or at night and will use it most days.",
+  "skipIf": "You want something free. There is a 7-day trial, then a subscription.",
+  "cost": {
+    "model": "subscription",
+    "free": "trial",
+    "yearly": 59.99,
+    "summary": "A 7-day trial, then $59.99 a year or $9.99 a month. A family plan is $109.99 a year."
+  },
+  "offline": {
+    "status": "yes",
+    "note": "Audio downloads for offline listening."
+  },
+  "account": null,
+  "tradition": null,
+  "adsClaim": null,
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Android",
+    "Mac",
+    "Apple Vision"
+  ],
+  "languages": [
+    "English"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/dwell-audio-bible/id1343917374",
+    "checked": "2026-12-18",
+    "rating": 4.9,
+    "ratings": 89000,
+    "age": "4+",
+    "minIos": 17,
+    "sizeMb": 271.6,
+    "tracks": [
+      "Identifiers"
+    ],
+    "linked": [
+      "Purchases",
+      "Contact info",
+      "User content",
+      "Identifiers",
+      "Usage data",
+      "Sensitive info"
+    ],
+    "marketing": true,
+    "ads": false
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.dwellapp.dwell",
+    "checked": "2026-10-24",
+    "rating": 4.7,
+    "ratings": 14900,
+    "installs": "1M+",
+    "updated": "2026-10-08",
+    "shares": null,
+    "collects": "Personal info, financial info and 3 other types",
+    "encrypted": false,
+    "deletable": true,
+    "ads": false
+  }
+}

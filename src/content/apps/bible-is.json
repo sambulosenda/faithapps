@@ -1,0 +1,95 @@
+{
+  "name": "Bible.is",
+  "maker": "Faith Comes By Hearing",
+  "needs": [
+    "listen"
+  ],
+  "verdict": "Free audio and video Bibles from a nonprofit, with 34 app languages and little data linked to you.",
+  "goodFor": "You want free audio Scripture, or you are choosing for someone who does not read English.",
+  "skipIf": "You want frequent updates. Both stores last showed one in late August 2026.",
+  "cost": {
+    "model": "free",
+    "free": "all",
+    "yearly": 0,
+    "summary": "Free. Neither store page mentions a paid version."
+  },
+  "offline": {
+    "status": "yes",
+    "note": "Release notes say downloaded audio and text work without internet."
+  },
+  "account": null,
+  "tradition": null,
+  "adsClaim": null,
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Android",
+    "Mac",
+    "Apple Vision"
+  ],
+  "languages": [
+    "English",
+    "Arabic",
+    "Azerbaijani",
+    "Bengali",
+    "Danish",
+    "Dutch",
+    "French",
+    "German",
+    "Greek",
+    "Hausa",
+    "Hebrew",
+    "Hindi",
+    "Igbo",
+    "Indonesian",
+    "Italian",
+    "Japanese",
+    "Javanese",
+    "Korean",
+    "Kurdish",
+    "Latin",
+    "Lithuanian",
+    "Malay",
+    "Portuguese",
+    "Romanian",
+    "Russian",
+    "Simplified Chinese",
+    "Spanish",
+    "Swedish",
+    "Telugu",
+    "Thai",
+    "Traditional Chinese",
+    "Turkish",
+    "Urdu",
+    "Vietnamese"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/bible-audio-video-bibles/id378075859",
+    "checked": "2026-12-22",
+    "rating": 4.8,
+    "ratings": 133000,
+    "age": "4+",
+    "minIos": 13.4,
+    "sizeMb": 83.1,
+    "tracks": [],
+    "linked": [
+      "User content"
+    ],
+    "marketing": false,
+    "ads": false
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.faithcomesbyhearing.android.bibleis",
+    "checked": "2026-12-26",
+    "rating": 4.6,
+    "ratings": 166000,
+    "installs": "5M+",
+    "updated": "2026-08-24",
+    "shares": "Personal info, app activity and 2 other types",
+    "collects": "Personal info and device or other IDs",
+    "encrypted": true,
+    "deletable": true,
+    "ads": false
+  }
+}

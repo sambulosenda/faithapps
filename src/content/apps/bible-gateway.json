@@ -1,0 +1,71 @@
+{
+  "name": "Bible Gateway",
+  "maker": "HarperCollins Christian Publishing",
+  "needs": [
+    "study",
+    "listen"
+  ],
+  "verdict": "More than 200 translations and audio Bibles for free, paid for by ads and tracking.",
+  "goodFor": "You compare many translations and do not mind ads.",
+  "skipIf": "You want a calm place to read. It has the lowest ratings in this directory on both stores.",
+  "cost": {
+    "model": "subscription",
+    "free": "some",
+    "yearly": 58.99,
+    "summary": "Translations and audio Bibles are free with ads. Plus removes ads and adds study tools. The App Store lists it at $6.99 a month and at both $58.99 and $69.99 a year."
+  },
+  "offline": {
+    "status": "partial",
+    "note": "Release notes mention offline Bible access. The description does not explain it."
+  },
+  "account": "Not needed to read. A free account adds highlights, notes and sync.",
+  "tradition": null,
+  "adsClaim": null,
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Android",
+    "Apple Vision"
+  ],
+  "languages": [
+    "English"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/bible-gateway/id506512797",
+    "checked": "2026-11-21",
+    "rating": 3.7,
+    "ratings": 10000,
+    "age": "9+",
+    "minIos": 17,
+    "sizeMb": 136.9,
+    "tracks": [
+      "User content",
+      "Identifiers",
+      "Usage data"
+    ],
+    "linked": [
+      "Purchases",
+      "Contact info",
+      "User content",
+      "Search history",
+      "Identifiers",
+      "Usage data"
+    ],
+    "marketing": true,
+    "ads": true
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.csnmedia.android.bg",
+    "checked": "2026-10-02",
+    "rating": 2.7,
+    "ratings": 40300,
+    "installs": "1M+",
+    "updated": "2026-09-23",
+    "shares": "Device or other IDs",
+    "collects": "Personal info, app activity, and app info and performance",
+    "encrypted": true,
+    "deletable": true,
+    "ads": true
+  }
+}

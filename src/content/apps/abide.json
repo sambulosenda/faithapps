@@ -1,0 +1,67 @@
+{
+  "name": "Abide",
+  "maker": "Guideposts",
+  "needs": [
+    "pray",
+    "listen"
+  ],
+  "verdict": "Bible-based meditations and more than 365 bedtime stories, with ads and a subscription.",
+  "goodFor": "You want Scripture to fall asleep to.",
+  "skipIf": "You want clear pricing. The App Store lists ten purchases from $4.99 to $44.99 without saying how long each lasts.",
+  "cost": {
+    "model": "subscription",
+    "free": "unclear",
+    "yearly": null,
+    "summary": "Purchases run from $4.99 to $44.99, but the App Store does not say what period each covers. It does say the app contains ads."
+  },
+  "offline": {
+    "status": "unknown",
+    "note": "The store pages do not say."
+  },
+  "account": null,
+  "tradition": null,
+  "adsClaim": null,
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Android",
+    "Mac",
+    "Apple Vision"
+  ],
+  "languages": [
+    "English",
+    "Spanish"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/abide-bible-prayer-meditation/id726031617",
+    "checked": "2026-12-23",
+    "rating": 4.9,
+    "ratings": 122000,
+    "age": "4+",
+    "minIos": 15,
+    "sizeMb": 658.4,
+    "tracks": [
+      "Identifiers"
+    ],
+    "linked": [
+      "Contact info",
+      "User content"
+    ],
+    "marketing": true,
+    "ads": true
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=is.abide",
+    "checked": "2026-10-15",
+    "rating": 4.3,
+    "ratings": 21700,
+    "installs": "1M+",
+    "updated": "2026-10-08",
+    "shares": "Location, personal info and 3 other types",
+    "collects": "Location, personal info and 3 other types",
+    "encrypted": true,
+    "deletable": true,
+    "ads": false
+  }
+}

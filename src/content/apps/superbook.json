@@ -1,0 +1,88 @@
+{
+  "name": "Superbook Kids Bible",
+  "maker": "The Christian Broadcasting Network",
+  "needs": [
+    "kids"
+  ],
+  "verdict": "A children’s Bible with games and all 68 Superbook episodes for free, in 23 app languages.",
+  "goodFor": "Your children like Superbook, or need the app in a language other than English.",
+  "skipIf": "You are careful about children’s data. It links seven kinds to the user, and Google Play says it is not encrypted in transit.",
+  "cost": {
+    "model": "free",
+    "free": "all",
+    "yearly": 0,
+    "summary": "Free, including all 68 episodes."
+  },
+  "offline": {
+    "status": "yes",
+    "note": "Release notes say episodes and games can be downloaded."
+  },
+  "account": null,
+  "tradition": null,
+  "adsClaim": null,
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Android"
+  ],
+  "languages": [
+    "English",
+    "Albanian",
+    "Arabic",
+    "Bengali",
+    "Bulgarian",
+    "French",
+    "German",
+    "Hindi",
+    "Indonesian",
+    "Japanese",
+    "Marathi",
+    "Persian",
+    "Portuguese",
+    "Punjabi",
+    "Romanian",
+    "Russian",
+    "Simplified Chinese",
+    "Spanish",
+    "Tamil",
+    "Telugu",
+    "Thai",
+    "Turkish",
+    "Ukrainian"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/superbook-kids-bible/id606378030",
+    "checked": "2026-11-30",
+    "rating": 4.8,
+    "ratings": 18000,
+    "age": "4+",
+    "minIos": 15.3,
+    "sizeMb": 213.1,
+    "tracks": [],
+    "linked": [
+      "Purchases",
+      "Location",
+      "Contact info",
+      "User content",
+      "Identifiers",
+      "Usage data",
+      "Sensitive info"
+    ],
+    "marketing": true,
+    "ads": false
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=air.cbn.superbook.bible.app.android",
+    "checked": "2026-12-26",
+    "rating": 4.7,
+    "ratings": 295000,
+    "installs": "10M+",
+    "updated": "2026-11-11",
+    "shares": "Device or other IDs",
+    "collects": "Location, personal info and 2 other types",
+    "encrypted": false,
+    "deletable": true,
+    "ads": false
+  }
+}

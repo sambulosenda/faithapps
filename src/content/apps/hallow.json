@@ -1,0 +1,77 @@
+{
+  "name": "Hallow",
+  "maker": "Hallow, Inc.",
+  "needs": [
+    "pray",
+    "listen"
+  ],
+  "verdict": "Guided audio prayer in the Catholic tradition, with most of the library behind a subscription.",
+  "goodFor": "You want to be led through prayer by voice, especially the rosary and other Catholic practices.",
+  "skipIf": "You would rather not be tracked. The maker tells Apple it uses purchases and identifiers to track you across other companies’ apps.",
+  "cost": {
+    "model": "subscription",
+    "free": "some",
+    "yearly": 69.99,
+    "summary": "Daily prayers, including the rosary, and a 9-day intro challenge are free. The rest costs $69.99 a year or $9.99 a month."
+  },
+  "offline": {
+    "status": "yes",
+    "note": "Sessions can be downloaded for offline listening."
+  },
+  "account": null,
+  "tradition": "Catholic",
+  "adsClaim": null,
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Android",
+    "Mac",
+    "Apple TV"
+  ],
+  "languages": [
+    "English",
+    "French",
+    "German",
+    "Italian",
+    "Polish",
+    "Portuguese",
+    "Spanish"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/hallow-prayer-meditation/id1405323394",
+    "checked": "2026-12-22",
+    "rating": 4.9,
+    "ratings": 395000,
+    "age": "4+",
+    "minIos": 16.4,
+    "sizeMb": 220.9,
+    "tracks": [
+      "Purchases",
+      "Identifiers"
+    ],
+    "linked": [
+      "Purchases",
+      "Contact info",
+      "User content",
+      "Identifiers",
+      "Usage data",
+      "Diagnostics"
+    ],
+    "marketing": true,
+    "ads": false
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=app.hallow.android",
+    "checked": "2026-10-23",
+    "rating": 4.5,
+    "ratings": 124000,
+    "installs": "10M+",
+    "updated": "2026-10-13",
+    "shares": "Personal info, financial info and 3 other types",
+    "collects": "Personal info, financial info and 4 other types",
+    "encrypted": true,
+    "deletable": true,
+    "ads": false
+  }
+}

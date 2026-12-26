@@ -1,0 +1,61 @@
+{
+  "name": "BibleProject",
+  "maker": "BibleProject",
+  "needs": [
+    "study"
+  ],
+  "verdict": "Free videos, podcasts and classes that explain how each part of the Bible fits together.",
+  "goodFor": "You learn by watching and want context before you read.",
+  "skipIf": "You need another language. The App Store lists English only.",
+  "cost": {
+    "model": "free",
+    "free": "all",
+    "yearly": 0,
+    "summary": "Free, with no paid subscription."
+  },
+  "offline": {
+    "status": "unknown",
+    "note": "The store pages do not say."
+  },
+  "account": null,
+  "tradition": "Says it does not take the stance of one tradition or denomination",
+  "adsClaim": null,
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Android",
+    "Apple Vision"
+  ],
+  "languages": [
+    "English"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/bibleproject/id1523687027",
+    "checked": "2026-10-31",
+    "rating": 4.9,
+    "ratings": 2800,
+    "age": "4+",
+    "minIos": 15.5,
+    "sizeMb": 83.2,
+    "tracks": [],
+    "linked": [
+      "Identifiers"
+    ],
+    "marketing": false,
+    "ads": false
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.bibleproject",
+    "checked": "2026-10-09",
+    "rating": 4.6,
+    "ratings": 4910,
+    "installs": "1M+",
+    "updated": "2026-08-25",
+    "shares": null,
+    "collects": null,
+    "encrypted": true,
+    "deletable": true,
+    "ads": false
+  }
+}

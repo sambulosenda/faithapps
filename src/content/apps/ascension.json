@@ -1,0 +1,69 @@
+{
+  "name": "Ascension",
+  "maker": "Ascension Publishing Group",
+  "needs": [
+    "study",
+    "pray"
+  ],
+  "verdict": "The full Bible, Catechism and daily Mass readings for free, made for Catholics.",
+  "goodFor": "You are Catholic and want Scripture and the Catechism side by side.",
+  "skipIf": "You would rather not be tracked. The maker tells Apple it uses identifiers to track you across other companies’ apps.",
+  "cost": {
+    "model": "subscription",
+    "free": "some",
+    "yearly": 59.99,
+    "summary": "The Bible, Catechism, Mass readings, rosary and most podcasts are free. Full access is $59.99 a year or $8.99 a month."
+  },
+  "offline": {
+    "status": "partial",
+    "note": "Release notes mention downloading Bible chapters for listening."
+  },
+  "account": null,
+  "tradition": "Catholic",
+  "adsClaim": null,
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Android",
+    "Apple Vision"
+  ],
+  "languages": [
+    "English"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/ascension-catholic-bible/id1660909501",
+    "checked": "2026-12-17",
+    "rating": 4.9,
+    "ratings": 94000,
+    "age": "4+",
+    "minIos": 16.4,
+    "sizeMb": 199.1,
+    "tracks": [
+      "Identifiers"
+    ],
+    "linked": [
+      "Purchases",
+      "Contact info",
+      "User content",
+      "Identifiers",
+      "Usage data",
+      "Diagnostics"
+    ],
+    "marketing": true,
+    "ads": false
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.ascension.app",
+    "checked": "2026-12-26",
+    "rating": 4.9,
+    "ratings": 23500,
+    "installs": "500K+",
+    "updated": "2026-11-18",
+    "shares": null,
+    "collects": "Personal info, financial info and 3 other types",
+    "encrypted": true,
+    "deletable": true,
+    "ads": false
+  }
+}

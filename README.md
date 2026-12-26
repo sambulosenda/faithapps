@@ -1,0 +1,30 @@
+# Berea
+
+A directory of Christian apps that shows what each one costs, what it collects and who it suits. Berea is a working name; change it in `src/lib/site.ts`.
+
+## Run it
+
+```
+npm install
+npm run dev            # http://localhost:4321
+npm test               # content rules
+npm run check          # types
+npm run build          # static site in dist/
+npm run check:stores   # compare App Store facts with Apple's lookup service
+```
+
+Set `SITE_URL` when building for a real domain. That turns on canonical links and the sitemap.
+
+## Add or change an app
+
+Each app is one JSON file in `src/content/apps`. The file name is its address. `src/content.config.ts` defines the fields, and the build fails if one is missing or wrong.
+
+1. Read the US App Store page and the Google Play page. Copy facts, not marketing claims.
+2. Put the date you read each page in `apple.checked` and `play.checked`.
+3. Write `verdict`, `goodFor` and `skipIf` from those facts. If you can't say who should skip it, don't list it yet.
+4. Leave unknowns as unknown: `null`, `"unclear"` or `"unknown"`.
+5. Fill in `handsOn` only after using the app.
+
+`tracks` is Apple's "Data Used to Track You". `linked` is "Data Linked to You". `play.shares` is Google's "Data shared with third parties", or `null` for none.
+
+Picks for each need are written by hand in `src/lib/guides.ts`.

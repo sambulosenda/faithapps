@@ -1,0 +1,74 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Label from '../../components/Label.astro';
+import Row from '../../components/Row.astro';
+import { GUIDES, others as otherTitle } from '../../lib/guides';
+import { byRatings, day, list, lower, type App } from '../../lib/format';
+
+export async function getStaticPaths() {
+  const apps = await getCollection('apps');
+  return apps.map((app) => ({
+    params: { slug: app.id },
+    props: {
+      app,
+      others: apps
+        .filter((o) => o.id !== app.id && o.data.needs[0] === app.data.needs[0])
+        .sort((a, b) => a.data.apple.tracks.length - b.data.apple.tracks.length || byRatings(a, b))
+        .slice(0, 3),
+    },
+  }));
+}
+const { app, others } = Astro.props as { app: App; others: App[] };
+const d = app.data;
+const { tracks, linked } = d.apple;
+const apple = [
+  tracks.length ? `${d.maker} tells Apple it may use ${lower(tracks)} to track you across other companies’ apps and websites.` : 'The App Store page declares no tracking.',
+  linked.length ? `It links ${lower(linked)} to your identity${d.apple.marketing ? ', and uses some of that for its own marketing' : ''}.` : 'It declares no data linked to your identity.',
+].join(' ');
+const google = [
+  d.play.shares ? `On Google Play the maker says it shares ${d.play.shares[0].toLowerCase() + d.play.shares.slice(1)} with third parties.` : 'On Google Play the maker says it shares nothing with third parties.',
+  !d.play.encrypted && 'It also says data is not encrypted in transit.',
+  !d.play.deletable && 'It also says data cannot be deleted.',
+].filter(Boolean).join(' ');
+const split = (!tracks.length && d.play.shares) || (tracks.length && !d.play.shares);
+const schema = {
+  '@context': 'https://schema.org', '@type': 'MobileApplication', name: d.name, description: d.verdict,
+  operatingSystem: `iOS ${d.apple.minIos} or later, Android`, applicationCategory: 'LifestyleApplication',
+  author: { '@type': 'Organization', name: d.maker }, sameAs: [d.apple.url, d.play.url],
+};
+---
+<Base title={`${d.name}: cost, privacy and who it suits`} description={d.verdict} schema={schema}>
+  <div class="wrap page app">
+    <div class="top">
+      <p class="crumb">{d.needs.map((n) => <a href={`/for/${n}`}>{GUIDES[n].title}</a>)}</p>
+      <h1>{d.name}</h1>
+      <p class="lead">{d.verdict}</p>
+      <div class="fit">
+        <div><h2>Choose it if</h2><p>{d.goodFor}</p></div>
+        <div><h2>Skip it if</h2><p>{d.skipIf}</p></div>
+      </div>
+    </div>
+    <Label app={app} />
+    <div class="more">
+      <div class="detail">
+        <section><h2>What you pay</h2><p>{d.cost.summary}</p></section>
+        <section><h2>What it knows about you</h2><p>{apple}</p><p style="margin-top:10px">{google}{split && ' The two stores ask different questions, so these answers can both be true.'}</p></section>
+        <section><h2>Without a connection</h2><p>{d.offline.note}</p></section>
+        {d.account && <section><h2>Account</h2><p>{d.account}</p></section>}
+        {d.tradition && <section><h2>Tradition</h2><p>{d.tradition}.</p></section>}
+        <section><h2>Where it runs</h2><p>{list(d.devices)}. On iPhone it needs iOS {d.apple.minIos} or later and takes {Math.round(d.apple.sizeMb)} MB. Apple rates it {d.apple.age}.</p></section>
+        <section><h2>App languages</h2><p>{list(d.languages)}. Bible texts inside the app may cover more.</p></section>
+        <section><h2>Our testing</h2><p>{d.handsOn ? `${d.handsOn.notes} (${day(d.handsOn.date)})` : 'We have not used this app ourselves yet. Everything here comes from its two store pages.'}</p></section>
+      </div>
+      <p class="stores"><a class="btn" href={d.apple.url} rel="noopener">App Store</a><a class="btn" href={d.play.url} rel="noopener">Google Play</a></p>
+    </div>
+  </div>
+  {others.length > 0 && (
+    <section class="wrap section">
+      <h2>{otherTitle(GUIDES[d.needs[0]].title)}</h2>
+      <ul>{others.map((o) => <Row app={o} compare={false} />)}</ul>
+      <p style="margin-top:18px"><a href={`/compare?apps=${[app, ...others].slice(0, 3).map((a) => a.id).join(',')}`}>Compare {list([app, ...others].slice(0, 3).map((a) => a.data.name))}</a></p>
+    </section>
+  )}
+</Base>

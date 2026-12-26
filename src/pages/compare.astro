@@ -1,0 +1,62 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { byRatings, count, day, list, lower, languages } from '../lib/format';
+
+const apps = (await getCollection('apps')).sort(byRatings);
+const cap = (s: string) => s[0].toUpperCase() + s.slice(1);
+const rows = ['In short', 'Cost', 'Tracks you', 'Data linked to you', 'Shared, per Google Play', 'Encrypted in transit', 'Works offline', 'App language', 'App Store rating', 'Google Play rating', 'Devices', 'Checked'];
+const data = Object.fromEntries(apps.map(({ id, data: d }) => [id, {
+  name: d.name,
+  cells: [
+    d.verdict, d.cost.summary,
+    d.apple.tracks.length ? cap(lower(d.apple.tracks)) : 'None declared',
+    d.apple.linked.length ? cap(lower(d.apple.linked)) : 'None declared',
+    d.play.shares ?? 'None declared', d.play.encrypted ? 'Yes' : 'No', d.offline.note, languages(d),
+    `${d.apple.rating} from ${count(d.apple.ratings)}`, `${d.play.rating} from ${count(d.play.ratings)}`,
+    list(d.devices), `App Store ${day(d.apple.checked)}, Google Play ${day(d.play.checked)}`,
+  ],
+  bad: [2, 5].filter((i) => (i === 2 ? d.apple.tracks.length : !d.play.encrypted)),
+}]));
+---
+<Base title="Compare apps" description="Put two or three Christian apps side by side on cost, privacy and languages." noindex>
+  <div class="wrap page">
+    <h1>Side by side</h1>
+    <div class="extras" id="choose">{[0, 1, 2].map((i) => (
+      <select aria-label={`App ${i + 1}`} data-i={i}><option value="">{i < 2 ? 'Choose an app' : 'Add a third'}</option>{apps.map((a) => <option value={a.id}>{a.data.name}</option>)}</select>
+    ))}</div>
+    <div class="scroll" id="out" style="margin-top:28px" tabindex="0" role="region" aria-label="Comparison"></div>
+  </div>
+  <script type="application/json" id="data" is:inline set:html={JSON.stringify({ rows, data }).replace(/</g, '\\u003c')} />
+  <script>
+    const { rows, data } = JSON.parse(document.getElementById('data')!.textContent!) as { rows: string[]; data: Record<string, { name: string; cells: string[]; bad: number[] }> };
+    const out = document.getElementById('out')!;
+    const selects = [...document.querySelectorAll<HTMLSelectElement>('#choose select')];
+    const el = (tag: string, text: string) => Object.assign(document.createElement(tag), { textContent: text });
+    function draw() {
+      const ids = selects.map((s) => s.value).filter((id, i, all) => id && all.indexOf(id) === i);
+      history.replaceState(null, '', ids.length ? `?apps=${ids.join(',')}` : location.pathname);
+      selects.forEach((s) => [...s.options].forEach((o) => (o.disabled = !!o.value && o.value !== s.value && ids.includes(o.value))));
+      if (ids.length < 2) return out.replaceChildren(el('p', 'Choose at least two apps.'));
+      const table = document.createElement('table');
+      table.className = 'compare';
+      const head = table.createTHead().insertRow();
+      head.append(el('td', ''));
+      ids.forEach((id) => { const th = el('th', ''); const a = el('a', data[id].name) as HTMLAnchorElement; a.href = `/apps/${id}`; th.append(a); head.append(th); });
+      const body = table.createTBody();
+      rows.forEach((name, i) => {
+        const tr = body.insertRow();
+        tr.append(el('th', name));
+        ids.forEach((id) => { const td = tr.insertCell(); td.textContent = data[id].cells[i]; if (data[id].bad.includes(i)) td.className = 'bad'; });
+      });
+      out.replaceChildren(table);
+    }
+    (new URLSearchParams(location.search).get('apps') ?? '').split(',').filter((id) => data[id]).slice(0, 3).forEach((id, i) => (selects[i].value = id));
+    selects.forEach((s) => s.addEventListener('change', draw));
+    draw();
+  </script>
+</Base>
+<style>
+  #choose { margin-top: 24px; gap: 12px; }
+  #choose select { min-height: 46px; border: 1px solid var(--soft); border-radius: 3px; background: var(--bg); padding: 6px 10px; font-size: 16px; max-width: 100%; }
+</style>

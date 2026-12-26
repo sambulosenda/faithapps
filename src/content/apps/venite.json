@@ -1,0 +1,64 @@
+{
+  "name": "Venite",
+  "maker": "Greg Johnston",
+  "needs": [
+    "pray",
+    "office"
+  ],
+  "verdict": "Episcopal daily prayer you can adjust service by service, with tools for making bulletins.",
+  "goodFor": "You pray with the Episcopal Church or plan its services.",
+  "skipIf": "You want prayers without a set liturgy.",
+  "cost": {
+    "model": "free",
+    "free": "all",
+    "yearly": 0,
+    "summary": "Free, with no paid version listed."
+  },
+  "offline": {
+    "status": "unknown",
+    "note": "The store pages do not say."
+  },
+  "account": null,
+  "tradition": "Anglican (Episcopal Church)",
+  "adsClaim": null,
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Android",
+    "Mac",
+    "Apple Vision"
+  ],
+  "languages": [
+    "English"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/venite-app/id1502034358",
+    "checked": "2026-11-10",
+    "rating": 4.8,
+    "ratings": 93,
+    "age": "4+",
+    "minIos": 15,
+    "sizeMb": 77,
+    "tracks": [],
+    "linked": [
+      "Contact info",
+      "Identifiers"
+    ],
+    "marketing": false,
+    "ads": false
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=app.venite",
+    "checked": "2026-12-26",
+    "rating": 4.8,
+    "ratings": 61,
+    "installs": "5K+",
+    "updated": "2026-12-17",
+    "shares": null,
+    "collects": "Personal info",
+    "encrypted": true,
+    "deletable": true,
+    "ads": false
+  }
+}

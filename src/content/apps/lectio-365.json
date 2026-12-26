@@ -1,0 +1,62 @@
+{
+  "name": "Lectio 365",
+  "maker": "24-7 Prayer",
+  "needs": [
+    "pray",
+    "listen"
+  ],
+  "verdict": "Short guided prayers for morning, noon and night. Free, and no data linked to you on iPhone.",
+  "goodFor": "You want a daily rhythm of prayer without choosing what to pray each time.",
+  "skipIf": "You pray on an iPad, or want to erase your data on Android. Google Play says it cannot be deleted.",
+  "cost": {
+    "model": "free",
+    "free": "all",
+    "yearly": 0,
+    "summary": "Free. The maker accepts donations."
+  },
+  "offline": {
+    "status": "yes",
+    "note": "Prayers can be downloaded a week ahead."
+  },
+  "account": null,
+  "tradition": "Interdenominational",
+  "adsClaim": null,
+  "devices": [
+    "iPhone",
+    "Android",
+    "Apple Vision"
+  ],
+  "languages": [
+    "English",
+    "Portuguese",
+    "Simplified Chinese",
+    "Spanish"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/lectio-365-daily-bible-prayer/id1483974820",
+    "checked": "2026-12-14",
+    "rating": 4.8,
+    "ratings": 1200,
+    "age": "4+",
+    "minIos": 16,
+    "sizeMb": 61.4,
+    "tracks": [],
+    "linked": [],
+    "marketing": false,
+    "ads": false
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.prayer247.lectio365",
+    "checked": "2026-12-26",
+    "rating": 4.7,
+    "ratings": 2210,
+    "installs": "500K+",
+    "updated": "2026-12-16",
+    "shares": "App activity, and app info and performance",
+    "collects": "Device or other IDs",
+    "encrypted": true,
+    "deletable": false,
+    "ads": false
+  }
+}

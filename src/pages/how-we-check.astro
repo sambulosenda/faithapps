@@ -1,0 +1,33 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+const apps = await getCollection('apps');
+const used = apps.filter((a) => a.data.handsOn).length;
+---
+<Base title="How we check apps" description="What it takes to be listed, where each fact comes from, and what we have not checked.">
+  <div class="wrap page">
+    <h1>How we check</h1>
+    <p class="lead">A short list you can rely on is more use than a long one you can’t. Here is what we do, and what we haven’t done yet.</p>
+    <div class="prose">
+      <h2>What gets an app listed</h2>
+      <ul>
+        <li>It is made for Christians, and is available on both iPhone and Android.</li>
+        <li>We could read its App Store and Google Play pages, and record the date of each.</li>
+        <li>We can say plainly who it suits and who should skip it. If we can’t, it waits.</li>
+      </ul>
+      <h2>Where the facts come from</h2>
+      <p>Prices, languages, ratings and privacy answers come from the US App Store and Google Play. We used software to read those pages, sometimes from a saved copy, and every app page shows the date of the copy. Makers write their own privacy answers. When we say an app tracks you, we mean its maker told Apple so.</p>
+      <p>“None declared” means the page listed nothing. “Not stated” means we looked and it didn’t say.</p>
+      <h2>How we work out a yearly cost</h2>
+      <p>We take the cheapest listed plan. If it is only sold monthly, we multiply by twelve. If a store lists prices without saying how long they last, we say the price is unclear. Single books and Bible translations are left out.</p>
+      <h2>What we haven’t done</h2>
+      <ul>
+        <li>{used === 0 ? 'We have not used these apps ourselves yet.' : `We have used ${used} of ${apps.length} apps ourselves.`} Each app page says so until we have.</li>
+        <li>We have not judged any app’s teaching. We name a tradition only when the maker states one.</li>
+        <li>We have not tested the privacy answers against what the apps really send.</li>
+      </ul>
+      <h2>Money</h2>
+      <p>No one can pay to be listed, to move up or to change a verdict. Links to the stores are plain links and earn us nothing.</p>
+    </div>
+  </div>
+</Base>

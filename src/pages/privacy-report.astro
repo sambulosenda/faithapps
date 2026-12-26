@@ -1,0 +1,49 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { byRatings, day, list, lower } from '../lib/format';
+
+const apps = (await getCollection('apps')).sort((a, b) => b.data.apple.tracks.length - a.data.apple.tracks.length || b.data.apple.linked.length - a.data.apple.linked.length || byRatings(a, b));
+const track = apps.filter((a) => a.data.apple.tracks.length);
+const none = apps.filter((a) => !a.data.apple.linked.length && !a.data.apple.tracks.length);
+const open = apps.filter((a) => !a.data.play.encrypted);
+const quiet = apps.filter((a) => !a.data.apple.tracks.length && a.data.play.shares);
+const names = (xs: typeof apps) => list(xs.map((a) => a.data.name));
+const dates = apps.flatMap((a) => [a.data.apple.checked, a.data.play.checked]).sort();
+const title = `${track.length} of ${apps.length} Christian apps say they track you`;
+---
+<Base title={title} description={`What the makers of ${apps.length} Bible and prayer apps told Apple and Google about your data.`}>
+  <div class="wrap page">
+    <h1>{title}</h1>
+    <p class="lead">App makers must tell Apple and Google what they do with your data. We read both answers for every app we list. Prayer requests and reading habits are about as personal as data gets, so the answers matter.</p>
+    <div class="count" style={`grid-template-columns:repeat(${apps.length},minmax(0,1fr))`} role="img" aria-label={`${track.length} of ${apps.length} apps declare tracking`}>{apps.map((a) => <i class:list={{ on: a.data.apple.tracks.length }} title={a.data.name} />)}</div>
+    <p class="key"><span><b>{track.length} declare tracking</b></span><span style="text-align:right">{apps.length - track.length} do not</span></p>
+
+    <div class="prose section">
+      <h2>What stood out</h2>
+      <ul>
+        <li><b>{names(track)}</b> tell Apple they use some data to track you across other companies’ apps and websites.</li>
+        <li><b>{names(none)}</b> tell Apple they neither track you nor link any data to you.</li>
+        <li><b>{names(open)}</b> tell Google their data is not encrypted in transit.</li>
+        <li><b>{quiet.length} apps</b> declare no tracking to Apple but tell Google they share some data with third parties. The stores define these differently, so both can be true. Read both.</li>
+      </ul>
+    </div>
+
+    <section class="section">
+      <h2>Every app, both answers</h2>
+      <table class="stack">
+        <caption>Read from the App Store and Google Play between {day(dates[0])} and {day(dates.at(-1)!)}. Makers fill these in themselves, and Apple says it does not verify them.</caption>
+        <thead><tr><th>App</th><th>Tracks you (Apple)</th><th>Linked to you (Apple)</th><th>Shared (Google)</th><th>Encrypted (Google)</th></tr></thead>
+        <tbody>{apps.map(({ id, data: d }) => (
+          <tr>
+            <th scope="row"><a href={`/apps/${id}`}>{d.name}</a></th>
+            <td data-l="Tracks you" class:list={{ bad: d.apple.tracks.length }}>{d.apple.tracks.length ? lower(d.apple.tracks) : 'none declared'}</td>
+            <td data-l="Linked to you">{d.apple.linked.length ? `${d.apple.linked.length} ${d.apple.linked.length === 1 ? 'kind' : 'kinds'}` : 'none'}</td>
+            <td data-l="Shared">{d.play.shares ? d.play.shares[0].toLowerCase() + d.play.shares.slice(1) : 'none'}</td>
+            <td data-l="Encrypted" class:list={{ bad: !d.play.encrypted }}>{d.play.encrypted ? 'yes' : 'no'}</td>
+          </tr>
+        ))}</tbody>
+      </table>
+    </section>
+  </div>
+</Base>

@@ -1,0 +1,81 @@
+{
+  "name": "The Bible Memory App",
+  "maker": "Millennial Apps, LLC",
+  "needs": [
+    "memorize"
+  ],
+  "verdict": "Type the first letter of each word, and it schedules reviews so the verse stays with you.",
+  "goodFor": "You want structure: a review schedule, memory groups and a partner to learn with.",
+  "skipIf": "You want every feature for free. The free Lite version leaves out several, and the paid tiers take some working out.",
+  "cost": {
+    "model": "subscription",
+    "free": "some",
+    "yearly": 23.88,
+    "summary": "A Lite version is free. PRO is $1.99 a month or $19.99 for life, and Unlimited is $49.99 a year."
+  },
+  "offline": {
+    "status": "yes",
+    "note": "Saved verses can be practised offline."
+  },
+  "account": null,
+  "tradition": null,
+  "adsClaim": null,
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Android",
+    "Mac",
+    "Apple Vision",
+    "Apple Watch"
+  ],
+  "languages": [
+    "English",
+    "Amharic",
+    "Arabic",
+    "Filipino",
+    "French",
+    "German",
+    "Hindi",
+    "Italian",
+    "Korean",
+    "Polish",
+    "Portuguese",
+    "Russian",
+    "Spanish",
+    "Swahili",
+    "Tamil",
+    "Turkish",
+    "Vietnamese"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/the-bible-memory-app/id496790833",
+    "checked": "2026-12-22",
+    "rating": 4.8,
+    "ratings": 34000,
+    "age": "4+",
+    "minIos": 15,
+    "sizeMb": 113.9,
+    "tracks": [],
+    "linked": [
+      "Contact info",
+      "User content",
+      "Identifiers"
+    ],
+    "marketing": false,
+    "ads": false
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.millennialsolutions.scripturetyper",
+    "checked": "2026-10-25",
+    "rating": 4.7,
+    "ratings": 6480,
+    "installs": "500K+",
+    "updated": "2026-09-16",
+    "shares": "Photos and videos, and app activity",
+    "collects": "Personal info, messages and 4 other types",
+    "encrypted": true,
+    "deletable": true,
+    "ads": false
+  }
+}

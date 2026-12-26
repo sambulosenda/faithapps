@@ -1,0 +1,61 @@
+{
+  "name": "The Daily Office",
+  "maker": "The Daily Office, LLC",
+  "needs": [
+    "pray",
+    "office"
+  ],
+  "verdict": "Morning and evening prayer from the 2019 Book of Common Prayer, with no account, ads or fees.",
+  "goodFor": "You pray the Anglican daily office and want the readings already in place.",
+  "skipIf": "You use a different prayer book. This one follows the Anglican Church in North America.",
+  "cost": {
+    "model": "free",
+    "free": "all",
+    "yearly": 0,
+    "summary": "Free, with no paid version."
+  },
+  "offline": {
+    "status": "yes",
+    "note": "Up to two months of services and readings download automatically."
+  },
+  "account": "None. Settings stay on the device.",
+  "tradition": "Anglican (ACNA)",
+  "adsClaim": "The maker says the app has no ads.",
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Android",
+    "Mac",
+    "Apple Vision"
+  ],
+  "languages": [
+    "English"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/the-daily-office/id1513851259",
+    "checked": "2026-11-17",
+    "rating": 4.9,
+    "ratings": 320,
+    "age": "4+",
+    "minIos": 15,
+    "sizeMb": 21.3,
+    "tracks": [],
+    "linked": [],
+    "marketing": false,
+    "ads": false
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.dailyoffice2019.app",
+    "checked": "2026-12-26",
+    "rating": 4.7,
+    "ratings": 118,
+    "installs": "10K+",
+    "updated": "2026-11-08",
+    "shares": "Location, and app info and performance",
+    "collects": "Personal info, app activity, and app info and performance",
+    "encrypted": true,
+    "deletable": true,
+    "ads": false
+  }
+}

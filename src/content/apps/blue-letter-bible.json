@@ -1,0 +1,60 @@
+{
+  "name": "Blue Letter Bible",
+  "maker": "Blue Letter Bible",
+  "needs": [
+    "study"
+  ],
+  "verdict": "Lexicons, concordances and commentaries for free, from a maker that links no data to you.",
+  "goodFor": "You want to look into the Hebrew and Greek behind a verse without paying for it.",
+  "skipIf": "You need menus in another language. It offers Bible texts in several, but the app itself is in English.",
+  "cost": {
+    "model": "free",
+    "free": "all",
+    "yearly": 0,
+    "summary": "Free. Some modern translations need a free download inside the app."
+  },
+  "offline": {
+    "status": "unknown",
+    "note": "The store pages do not say."
+  },
+  "account": null,
+  "tradition": null,
+  "adsClaim": null,
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Android",
+    "Mac",
+    "Apple Vision"
+  ],
+  "languages": [
+    "English"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/blue-letter-bible/id365547505",
+    "checked": "2026-12-16",
+    "rating": 4.9,
+    "ratings": 369000,
+    "age": "4+",
+    "minIos": 15.6,
+    "sizeMb": 97.1,
+    "tracks": [],
+    "linked": [],
+    "marketing": false,
+    "ads": false
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=org.blueletterbible.blb",
+    "checked": "2026-10-20",
+    "rating": 4.6,
+    "ratings": 19300,
+    "installs": "1M+",
+    "updated": "2026-10-15",
+    "shares": null,
+    "collects": null,
+    "encrypted": true,
+    "deletable": true,
+    "ads": false
+  }
+}
