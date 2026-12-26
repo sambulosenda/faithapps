@@ -1,5 +1,5 @@
 export const SITE = {
-  name: 'Berea',
+  name: 'FaithApps',
   description: 'What Christian apps and church software cost, what they collect and who they suit, with a source and date for every fact.',
 };
 

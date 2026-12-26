@@ -1,6 +1,6 @@
-# Berea
+# FaithApps
 
-A directory of Christian apps that shows what each one costs, what it collects and who it suits. Berea is a working name; change it in `src/lib/site.ts`.
+A directory of Christian apps that shows what each one costs, what it collects and who it suits.
 
 ## Run it
 
@@ -13,7 +13,7 @@ npm run build          # static site in dist/
 npm run check:stores   # compare App Store facts with Apple's lookup service
 ```
 
-Set `SITE_URL` when building for a real domain. That turns on canonical links and the sitemap.
+The live site is https://faithapps.pages.dev, a Cloudflare Pages project called `faithapps`. Build it with `SITE_URL=https://faithapps.pages.dev npm run build`, then upload `dist/` with `npx wrangler pages deploy dist --project-name faithapps`. `SITE_URL` turns on canonical links and the sitemap.
 
 ## Add or change an app
 

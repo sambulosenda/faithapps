@@ -1,7 +1,7 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 
-// Set SITE_URL when the domain is chosen. Without it, canonical links and the sitemap are left out.
+// The live site is built with SITE_URL=https://faithapps.pages.dev. Without it, canonical links and the sitemap are left out.
 const site = process.env.SITE_URL;
 
 export default defineConfig({
