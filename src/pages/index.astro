@@ -2,15 +2,24 @@
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Card from '../components/Card.astro';
-import { NEEDS } from '../lib/site';
+import { ALSO, NEEDS, WORDS } from '../lib/site';
 import { GUIDES } from '../lib/guides';
 import { byRatings } from '../lib/format';
 
 const apps = (await getCollection('apps')).sort(byRatings);
 const langs = [...new Set(apps.flatMap((a) => a.data.languages))].sort();
 const devices = ['iPhone', 'Android', 'iPad', 'Mac', 'Apple TV', 'Apple Watch', 'Apple Vision'];
+// What search looks through. "Skip it if" is left out, because it names what an app lacks.
+const words = Object.fromEntries(apps.map(({ id, data: d }) => {
+  const text = [
+  d.name, d.maker, d.verdict, d.goodFor, d.cost.summary, d.tradition, d.languages.join(' '), d.devices.join(' '),
+  ...d.needs.map((n) => WORDS[n]),
+  ...Object.values(GUIDES).flatMap((g) => g.picks.filter((p) => p.app === id).map((p) => `${g.title} ${p.when}`)),
+].join(' ');
+  return [id, [text, ...Object.entries(ALSO).filter(([ours]) => text.includes(ours)).map(([, theirs]) => theirs)].join(' ')];
+}));
 const index = apps.map(({ id, data: d }) => ({
-  id, name: d.name, needs: d.needs, langs: d.languages, devices: d.devices, free: d.cost.free, yearly: d.cost.yearly,
+  id, name: d.name, words: words[id], needs: d.needs, langs: d.languages, devices: d.devices, free: d.cost.free, yearly: d.cost.yearly,
   tracks: d.apple.tracks.length, linked: d.apple.linked.length, offline: d.offline.status,
   ios: [d.apple.rating, d.apple.ratings], play: [d.play.rating, d.play.ratings],
 }));
@@ -21,6 +30,10 @@ const guides = Object.fromEntries(Object.entries(GUIDES).map(([k, g]) => [k, g.t
     <form id="finder" class="intro">
       <h1>Find the right Christian app</h1>
       <p class="lead">What {apps.length} apps cost, what they do with your data, and who each one suits.</p>
+      <label class="search">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.75" /><path d="M13 13l4.5 4.5" /></svg>
+        <input type="search" id="q" aria-label="Search apps" placeholder="Search by name, or try “rosary”" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="search" />
+      </label>
       <fieldset class="tabs">
         <legend hidden>What you want to do</legend>
         <label><input type="radio" name="need" value="" checked /><span>All</span></label>
@@ -41,7 +54,7 @@ const guides = Object.fromEntries(Object.entries(GUIDES).map(([k, g]) => [k, g.t
     </form>
 
     <ul class="cards" id="list" data-choosing="false">{apps.map((app, i) => <Card app={app} compare lazy={i > 5} />)}</ul>
-    <p class="none" id="none" hidden>Nothing here fits all of that yet. <span id="hint"></span></p>
+    <p class="none" id="none" hidden><span id="why"></span> <span id="hint"></span></p>
 
     <div class="tray" id="tray" hidden><div class="in"><p id="picked"></p><div><button class="plain" type="button" id="clear">Clear</button><a class="btn" id="go" href="/compare">Compare</a></div></div></div>
 

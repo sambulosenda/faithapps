@@ -28,4 +28,4 @@ Each app is one JSON file in `src/content/apps`. The file name is its address. `
 
 `tracks` is Apple's "Data Used to Track You". `linked` is "Data Linked to You". `play.shares` is Google's "Data shared with third parties", or `null` for none.
 
-Picks for each need are written by hand in `src/lib/guides.ts`.
+Picks for each need, and for groups such as new believers, are written by hand in `src/lib/guides.ts`. Extra search words for each need are in `src/lib/site.ts`.

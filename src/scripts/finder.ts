@@ -1,5 +1,5 @@
 type Item = {
-  id: string; name: string; needs: string[]; langs: string[]; devices: string[]; free: string;
+  id: string; name: string; words: string; needs: string[]; langs: string[]; devices: string[]; free: string;
   yearly: number | null; tracks: number; linked: number; offline: string; ios: number[]; play: number[];
 };
 const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
@@ -12,7 +12,16 @@ const checks = ['notrack', 'offline'];
 const val = (id: string) => (id === 'need' ? needs.find((n) => n.checked)!.value : $<HTMLSelectElement>(id).value);
 const on = (id: string) => $<HTMLInputElement>(id).checked;
 
+// Lower case, no accents, plural "s" dropped, so "Prayers" finds "prayer".
+const split = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f’']/g, '').toLowerCase().match(/[a-z0-9]+/g) ?? [];
+const stem = (w: string) => (w.length > 3 ? w.replace(/s$/, '') : w);
+const filler = new Set(['a', 'an', 'and', 'app', 'apps', 'for', 'i', 'in', 'my', 'of', 'the', 'to', 'with']);
+const bag = new Map(items.map((a) => [a.id, split(a.words)]));
+const asked = () => { const all = split($<HTMLInputElement>('q').value); const kept = all.filter((w) => !filler.has(w)); return (kept.length ? kept : all).map(stem); };
+const named = (a: Item) => { const n = split(a.name); return asked().every((w) => n.some((x) => x.startsWith(w))); };
+
 const tests: Record<string, (a: Item) => boolean> = {
+  q: (a) => asked().every((w) => bag.get(a.id)!.some((x) => x.startsWith(w))),
   need: (a) => !val('need') || a.needs.includes(val('need')),
   device: (a) => !val('device') || a.devices.includes(val('device')),
   lang: (a) => !val('lang') || a.langs.includes(val('lang')),
@@ -21,7 +30,7 @@ const tests: Record<string, (a: Item) => boolean> = {
   offline: (a) => !on('offline') || a.offline === 'yes',
 };
 const wording: Record<string, string> = {
-  need: 'what you want to do', device: 'the device', lang: 'the language', pay: 'the budget', notrack: 'the tracking filter', offline: 'the offline filter',
+  q: 'the search', need: 'what you want to do', device: 'the device', lang: 'the language', pay: 'the budget', notrack: 'the tracking filter', offline: 'the offline filter',
 };
 // A plan with no stated period sorts after every known price.
 const price = (a: Item) => (a.free === 'all' ? 0 : a.yearly ?? Infinity);
@@ -37,7 +46,7 @@ function draw() {
   };
   const found = items
     .filter((a) => Object.values(tests).every((t) => t(a)))
-    .sort((a, b) => order[val('sort')](a, b) || store(b)[1] - store(a)[1]);
+    .sort((a, b) => (asked().length ? +named(b) - +named(a) : 0) || order[val('sort')](a, b) || store(b)[1] - store(a)[1]);
   rows.forEach((r) => (r.hidden = true));
   for (const a of found) {
     const r = rows.get(a.id)!;
@@ -50,22 +59,27 @@ function draw() {
   if (val('need')) guide.href = `/for/${val('need')}`;
   guide.textContent = val('need') ? `See our ${/^(Bible|Scripture)/.test(guides[val('need')]) ? guides[val('need')] : guides[val('need')].toLowerCase().replace('bible', 'Bible')} guide` : '';
   $('none').hidden = found.length > 0;
-  $('reset').hidden = !(val('need') || val('device') || val('lang') || val('pay') || on('notrack') || on('offline'));
+  $('reset').hidden = !($<HTMLInputElement>('q').value || val('need') || val('device') || val('lang') || val('pay') || on('notrack') || on('offline'));
   if (!found.length) {
+    const typed = $<HTMLInputElement>('q').value.trim();
+    const unknown = typed && !items.some(tests.q);
+    $('why').textContent = unknown ? `We don’t list anything for “${typed}” yet.` : 'Nothing here fits all of that yet.';
     const active = Object.keys(tests);
     const fix = active.find((k) => items.some((a) => active.every((j) => j === k || tests[j](a))));
-    $('hint').textContent = fix ? `Changing ${wording[fix]} would bring some back.` : 'Try loosening two or more choices.';
+    $('hint').textContent = unknown ? 'Try a simpler word, or browse the topics above.' : fix ? `Changing ${wording[fix]} would bring some back.` : 'Try loosening two or more choices.';
   }
 }
 
 function save() {
   const q = new URLSearchParams();
+  if ($<HTMLInputElement>('q').value.trim()) q.set('q', $<HTMLInputElement>('q').value.trim());
   selects.forEach((k) => val(k) && val(k) !== 'popular' && q.set(k, val(k)));
   checks.forEach((k) => on(k) && q.set(k, '1'));
   history.replaceState(null, '', q.size ? `?${q}` : location.pathname);
 }
 
 const q = new URLSearchParams(location.search);
+$<HTMLInputElement>('q').value = q.get('q') ?? '';
 needs.forEach((n) => (n.checked = n.value === (q.get('need') ?? '')));
 if (!needs.some((n) => n.checked)) needs[0].checked = true;
 selects.slice(1).forEach((k) => {
@@ -75,6 +89,7 @@ selects.slice(1).forEach((k) => {
 checks.forEach((k) => ($<HTMLInputElement>(k).checked = q.get(k) === '1'));
 
 [...needs, ...[...selects.slice(1), ...checks].map($)].forEach((el) => el.addEventListener('change', () => { draw(); save(); }));
+$('q').addEventListener('input', () => { draw(); save(); });
 $('finder').addEventListener('submit', (e) => e.preventDefault());
 $('finder').addEventListener('reset', () => setTimeout(() => { draw(); save(); }));
 

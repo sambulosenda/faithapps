@@ -1,10 +1,18 @@
+import type { App } from './format';
 import type { Need } from './site';
 
 /** Hand-written picks. Each reason must rest on a fact in that app's JSON file. */
 /** "Prayer apps" becomes "Other prayer apps"; proper names keep their capital. */
 export const others = (title: string) => `Other ${/^(Bible|Scripture)/.test(title) ? title : title[0].toLowerCase() + title.slice(1)}`;
 
-export const GUIDES: Record<Need, { title: string; intro: string; picks: { when: string; app: string; why: string }[] }> = {
+interface Guide {
+  title: string;
+  intro: string;
+  picks: { when: string; app: string; why: string }[];
+  /** Which other apps to list under the picks. Guides named after a need list the rest of that need. */
+  also?: (app: App['data']) => boolean;
+}
+export const GUIDES: Record<Need | 'new-believers' | 'catholics' | 'spanish', Guide> = {
   study: {
     title: 'Bible study apps',
     intro: 'You can do serious study without paying. Money buys bigger libraries and AI features, not access to the text.',
@@ -58,5 +66,34 @@ export const GUIDES: Record<Need, { title: string; intro: string; picks: { when:
       { when: 'You use the 2019 prayer book', app: 'the-daily-office', why: 'It follows the Anglican Church in North America and works offline.' },
       { when: 'You use the 1979 book', app: 'venite', why: 'It covers Rite I, Rite II and Enriching Our Worship, and exports services to Word.' },
     ],
+  },
+  'new-believers': {
+    title: 'Apps for new believers',
+    intro: 'Start with one app for reading and add another only when you miss something. All three of these are free.',
+    picks: [
+      { when: 'You want one app to start with', app: 'youversion', why: 'Reading, audio and reading plans sit in one place, and you can use it without an account.' },
+      { when: 'The Bible feels hard to follow', app: 'bibleproject', why: 'Its videos explain how each part fits together, so you can watch one before you read.' },
+      { when: 'You don’t know what to say when you pray', app: 'lectio-365', why: 'It leads you through a short prayer in the morning, at noon and at night.' },
+    ],
+  },
+  catholics: {
+    title: 'Apps for Catholics',
+    intro: 'Both of these have a useful free part. Both also tell Apple they track you, so weigh that first.',
+    picks: [
+      { when: 'You want the Bible and Catechism', app: 'ascension', why: 'Both are free, along with the daily Mass readings and the rosary.' },
+      { when: 'You want prayer read aloud', app: 'hallow', why: 'Daily prayers and the rosary are free. Most of the library costs $69.99 a year.' },
+    ],
+    also: (d) => d.tradition === 'Catholic',
+  },
+  spanish: {
+    title: 'Apps in Spanish',
+    intro: 'The menus of these apps are in Spanish, not only the Bible text. All four are free.',
+    picks: [
+      { when: 'You want to read', app: 'youversion', why: 'It has reading, audio and plans in one app.' },
+      { when: 'You want to listen', app: 'bible-is', why: 'Its audio Bibles are free and can be downloaded.' },
+      { when: 'You want to be led in prayer', app: 'lectio-365', why: 'Prayers for morning, noon and night can be downloaded a week ahead.' },
+      { when: 'It is for your children', app: 'superbook', why: 'All 68 episodes are free. It links seven kinds of data, and Google Play says data is not encrypted in transit.' },
+    ],
+    also: (d) => d.languages.includes('Spanish'),
   },
 };

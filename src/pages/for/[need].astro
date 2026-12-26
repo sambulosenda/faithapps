@@ -4,18 +4,17 @@ import Base from '../../layouts/Base.astro';
 import Card from '../../components/Card.astro';
 import Icon from '../../components/Icon.astro';
 import { GUIDES } from '../../lib/guides';
-import type { Need } from '../../lib/site';
 import { byRatings } from '../../lib/format';
 
 export const getStaticPaths = () => Object.keys(GUIDES).map((need) => ({ params: { need } }));
-const need = Astro.params.need as Need;
+const need = Astro.params.need as keyof typeof GUIDES;
 const g = GUIDES[need];
 const picks = await Promise.all(g.picks.map(async (p) => {
   const app = await getEntry('apps', p.app);
   if (!app) throw new Error(`Guide "${need}" names an app that is not listed: ${p.app}`);
   return { ...p, app };
 }));
-const rest = (await getCollection('apps', (a) => a.data.needs.includes(need) && !g.picks.some((p) => p.app === a.id))).sort(byRatings);
+const rest = (await getCollection('apps', (a) => (g.also ? g.also(a.data) : (a.data.needs as string[]).includes(need)) && !g.picks.some((p) => p.app === a.id))).sort(byRatings);
 ---
 <Base title={g.title} description={g.intro}>
   <div class="wrap page">
