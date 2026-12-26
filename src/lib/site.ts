@@ -27,7 +27,7 @@ export const WORDS: Record<keyof typeof NEEDS, string> = {
   teens: 'teens teenager youth students young people',
   marriage: 'marriage married couples husband wife intimacy',
   recover: 'recovery porn pornography accountability addiction filter blocker lust purity',
-  office: 'daily office liturgy anglican episcopal prayer book bcp',
+  office: 'daily office liturgy hours breviary anglican episcopal catholic prayer book bcp',
 };
 /** What people type, and the word our own text uses for it. */
 export const ALSO: Record<string, string> = {

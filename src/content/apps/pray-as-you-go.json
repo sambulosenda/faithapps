@@ -1,0 +1,63 @@
+{
+  "name": "Pray As You Go",
+  "maker": "Jesuits in Britain",
+  "needs": [
+    "pray",
+    "devotion"
+  ],
+  "verdict": "A 10 to 13 minute audio prayer each day with music, a reading and questions. Free, and no data on Android.",
+  "goodFor": "You want to pray with headphones on, in the Ignatian tradition.",
+  "skipIf": "You want something short. Sessions run 10 to 13 minutes.",
+  "cost": {
+    "model": "free",
+    "free": "all",
+    "yearly": 0,
+    "summary": "Free. The maker says it always will be."
+  },
+  "offline": {
+    "status": "unknown",
+    "note": "The store pages do not say."
+  },
+  "account": null,
+  "tradition": "Catholic",
+  "adsClaim": null,
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Android",
+    "Mac",
+    "Apple Vision"
+  ],
+  "languages": [
+    "English",
+    "Simplified Chinese",
+    "Traditional Chinese"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/pray-as-you-go-daily-prayer/id865934048",
+    "checked": "2026-12-12",
+    "rating": 4.5,
+    "ratings": 761,
+    "age": "4+",
+    "minIos": 16.4,
+    "sizeMb": 58.6,
+    "tracks": [],
+    "linked": [],
+    "marketing": false,
+    "ads": false
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=pl.foxcode.prayasyougo",
+    "checked": "2026-12-26",
+    "rating": 4.8,
+    "ratings": 2240,
+    "installs": "100K+",
+    "updated": "2026-12-17",
+    "shares": null,
+    "collects": null,
+    "encrypted": null,
+    "deletable": null,
+    "ads": false
+  }
+}

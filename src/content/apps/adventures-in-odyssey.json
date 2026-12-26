@@ -1,0 +1,65 @@
+{
+  "name": "Adventures in Odyssey Club",
+  "maker": "Focus on the Family",
+  "needs": [
+    "kids"
+  ],
+  "verdict": "Over 1,000 episodes of the long-running radio drama for ages 8 to 12, to stream or download. Needs a membership.",
+  "goodFor": "Your children are past picture-book Bible apps and like a story in the car.",
+  "skipIf": "You want something free, or to delete the account data later. Google Play says it cannot be deleted.",
+  "cost": {
+    "model": "subscription",
+    "free": "unclear",
+    "yearly": null,
+    "summary": "You need a Club membership. The store page mentions three payment options and gives no prices. The maker’s page for gift memberships listed $9.99 a month or $107.88 for 12 months, plus tax."
+  },
+  "offline": {
+    "status": "yes",
+    "note": "Episodes can be downloaded."
+  },
+  "account": null,
+  "tradition": null,
+  "adsClaim": null,
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Android",
+    "Mac"
+  ],
+  "languages": [
+    "English"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/adventures-in-odyssey-club/id776170924",
+    "checked": "2026-12-25",
+    "rating": 4.7,
+    "ratings": 8400,
+    "age": "4+",
+    "minIos": 12,
+    "sizeMb": 92.9,
+    "tracks": [],
+    "linked": [
+      "Identifiers"
+    ],
+    "marketing": false,
+    "ads": false
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.fotf.odysseyadventureclub",
+    "checked": "2026-10-18",
+    "rating": 4.6,
+    "ratings": 3990,
+    "installs": "100K+",
+    "updated": "2026-06-24",
+    "shares": "Personal info and financial info",
+    "collects": "Personal info, financial info and 3 other types",
+    "encrypted": true,
+    "deletable": false,
+    "ads": false
+  },
+  "site": {
+    "url": "https://www.adventuresinodyssey.com/?p=19143",
+    "checked": "2026-12-26"
+  }
+}

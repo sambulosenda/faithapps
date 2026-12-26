@@ -1,0 +1,79 @@
+{
+  "name": "Laudate",
+  "maker": "Aycka Soft",
+  "needs": [
+    "pray",
+    "office"
+  ],
+  "verdict": "Mass readings, the Liturgy of the Hours, the rosary and the Catechism in one free app that collects no data.",
+  "goodFor": "You want Catholic prayers and readings in one place, and nothing collected about you.",
+  "skipIf": "You go by ratings and use an iPhone. It rates 4.0 on the App Store against 4.7 on Google Play.",
+  "cost": {
+    "model": "free",
+    "free": "all",
+    "yearly": 0,
+    "summary": "Free. Neither store page lists a purchase."
+  },
+  "offline": {
+    "status": "partial",
+    "note": "The Douay-Rheims Bible works offline. The store page does not promise it for the daily readings."
+  },
+  "account": null,
+  "tradition": "Catholic",
+  "adsClaim": null,
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Android",
+    "Mac",
+    "Apple Vision"
+  ],
+  "languages": [
+    "English",
+    "Croatian",
+    "Dutch",
+    "Filipino",
+    "French",
+    "German",
+    "Hungarian",
+    "Indonesian",
+    "Irish",
+    "Italian",
+    "Polish",
+    "Portuguese",
+    "Romanian",
+    "Simplified Chinese",
+    "Slovak",
+    "Slovenian",
+    "Spanish",
+    "Traditional Chinese",
+    "Vietnamese"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/laudate-1-catholic-app/id499428207",
+    "checked": "2026-12-23",
+    "rating": 4.0,
+    "ratings": 3800,
+    "age": "4+",
+    "minIos": 15.6,
+    "sizeMb": 66.1,
+    "tracks": [],
+    "linked": [],
+    "marketing": false,
+    "ads": false
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.aycka.apps.MassReadings",
+    "checked": "2026-12-26",
+    "rating": 4.7,
+    "ratings": 31400,
+    "installs": "1M+",
+    "updated": "2026-12-08",
+    "shares": null,
+    "collects": null,
+    "encrypted": null,
+    "deletable": null,
+    "ads": false
+  }
+}

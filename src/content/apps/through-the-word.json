@@ -1,0 +1,66 @@
+{
+  "name": "Through the Word",
+  "maker": "Through the Word",
+  "needs": [
+    "listen",
+    "study"
+  ],
+  "verdict": "An audio guide of about 10 minutes for each of the Bible’s 1,189 chapters. The maker says it is free forever.",
+  "goodFor": "You want someone to explain a chapter while you drive or walk.",
+  "skipIf": "You want no tracking. The maker tells Apple it uses identifiers to track you.",
+  "cost": {
+    "model": "free",
+    "free": "all",
+    "yearly": 0,
+    "summary": "Free. The maker says it is “free forever” and has no ads."
+  },
+  "offline": {
+    "status": "yes",
+    "note": "The maker says it works offline."
+  },
+  "account": null,
+  "tradition": null,
+  "adsClaim": null,
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Android",
+    "Mac",
+    "Apple Vision"
+  ],
+  "languages": [
+    "English"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/through-the-word-bible-guide/id1324825712",
+    "checked": "2026-12-21",
+    "rating": 4.8,
+    "ratings": 5300,
+    "age": "4+",
+    "minIos": 15.1,
+    "sizeMb": 88,
+    "tracks": [
+      "Identifiers"
+    ],
+    "linked": [
+      "Contact info",
+      "Identifiers"
+    ],
+    "marketing": true,
+    "ads": false
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.throughtheword.v2",
+    "checked": "2026-12-26",
+    "rating": 4.9,
+    "ratings": 6700,
+    "installs": "1M+",
+    "updated": "2026-12-11",
+    "shares": "App activity, app info and performance, and device or other IDs",
+    "collects": "Personal info, photos and videos and 4 other types",
+    "encrypted": true,
+    "deletable": true,
+    "ads": false
+  }
+}

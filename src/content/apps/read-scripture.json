@@ -1,0 +1,60 @@
+{
+  "name": "Read Scripture",
+  "maker": "Crazy Love Ministries",
+  "needs": [
+    "study"
+  ],
+  "verdict": "A one-year plan through the whole Bible in the ESV, with BibleProject videos along the way. Free.",
+  "goodFor": "You want to read the whole Bible in a year with short videos to explain it.",
+  "skipIf": "You want your own pace or another translation. It is one plan, in the ESV.",
+  "cost": {
+    "model": "free",
+    "free": "all",
+    "yearly": 0,
+    "summary": "Free. Neither store page lists a purchase."
+  },
+  "offline": {
+    "status": "partial",
+    "note": "The Bible text works offline. The videos need a connection."
+  },
+  "account": "Optional. You need one only to sync between devices.",
+  "tradition": null,
+  "adsClaim": null,
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Android",
+    "Mac",
+    "Apple Vision"
+  ],
+  "languages": [
+    "English"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/read-scripture/id1067865974",
+    "checked": "2026-10-28",
+    "rating": 4.8,
+    "ratings": 1800,
+    "age": "4+",
+    "minIos": 16.4,
+    "sizeMb": 107.7,
+    "tracks": [],
+    "linked": [],
+    "marketing": false,
+    "ads": false
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.youmeforever.readscripture",
+    "checked": "2026-12-26",
+    "rating": 4.6,
+    "ratings": 4920,
+    "installs": "500K+",
+    "updated": "2026-12-20",
+    "shares": null,
+    "collects": "App info and performance",
+    "encrypted": true,
+    "deletable": null,
+    "ads": false
+  }
+}

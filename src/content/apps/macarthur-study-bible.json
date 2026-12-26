@@ -1,0 +1,65 @@
+{
+  "name": "The MacArthur Study Bible",
+  "maker": "Grace to You",
+  "needs": [
+    "study"
+  ],
+  "verdict": "John MacArthur’s study Bible with 25,000 notes beside the text, free from the ministry he founded.",
+  "goodFor": "You want a full study Bible at no cost, and want MacArthur’s explanation of the text.",
+  "skipIf": "You want several viewpoints side by side. Every note comes from one teacher.",
+  "cost": {
+    "model": "free",
+    "free": "all",
+    "yearly": 0,
+    "summary": "Free. The notes open once you make a free account."
+  },
+  "offline": {
+    "status": "unknown",
+    "note": "The store pages do not say."
+  },
+  "account": "You need a free account to open the study notes.",
+  "tradition": null,
+  "adsClaim": null,
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Android",
+    "Mac",
+    "Apple Vision"
+  ],
+  "languages": [
+    "English"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/the-macarthur-study-bible/id992237916",
+    "checked": "2026-11-29",
+    "rating": 4.9,
+    "ratings": 18000,
+    "age": "4+",
+    "minIos": 15.1,
+    "sizeMb": 117.6,
+    "tracks": [],
+    "linked": [
+      "Purchases",
+      "Contact info",
+      "User content",
+      "Identifiers"
+    ],
+    "marketing": true,
+    "ads": false
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.gty.macarthurstudybible",
+    "checked": "2026-12-26",
+    "rating": 4.7,
+    "ratings": 36000,
+    "installs": "1M+",
+    "updated": "2026-08-11",
+    "shares": null,
+    "collects": "Personal info",
+    "encrypted": true,
+    "deletable": true,
+    "ads": false
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "name": "Pause",
+  "maker": "Wild at Heart",
+  "needs": [
+    "pray"
+  ],
+  "verdict": "Short guided pauses of 1, 3, 5 or 10 minutes to stop and turn back to God in the day. Free, with no purchases.",
+  "goodFor": "You never find half an hour to pray, but could stop for one to ten minutes.",
+  "skipIf": "You want to choose what you pray about. These are set pauses that lead you through.",
+  "cost": {
+    "model": "free",
+    "free": "all",
+    "yearly": 0,
+    "summary": "Free. Neither store page lists a purchase."
+  },
+  "offline": {
+    "status": "yes",
+    "note": "Pauses you mark as favorites can be downloaded."
+  },
+  "account": "You need an account only for the longer Resilient program.",
+  "tradition": null,
+  "adsClaim": null,
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Android",
+    "Mac",
+    "Apple Vision"
+  ],
+  "languages": [
+    "English",
+    "Spanish"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/pause-prayer-meditation/id1471913620",
+    "checked": "2026-11-10",
+    "rating": 4.9,
+    "ratings": 5900,
+    "age": "4+",
+    "minIos": 16.4,
+    "sizeMb": 63.7,
+    "tracks": [],
+    "linked": [
+      "Contact info",
+      "Identifiers",
+      "Usage data"
+    ],
+    "marketing": true,
+    "ads": false
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.ransomedheart.pause",
+    "checked": "2026-12-26",
+    "rating": 4.9,
+    "ratings": 3010,
+    "installs": "100K+",
+    "updated": "2026-12-03",
+    "shares": null,
+    "collects": "Location, and device or other IDs",
+    "encrypted": true,
+    "deletable": true,
+    "ads": false
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "name": "Yippee TV",
+  "maker": "Yippee Entertainment, Inc.",
+  "needs": [
+    "kids"
+  ],
+  "verdict": "Streams VeggieTales, Bibleman and hundreds of other family shows without ads. Paid, and it tracks you.",
+  "goodFor": "You want something to put on in place of YouTube, on a phone or an Apple TV.",
+  "skipIf": "You do not want a children’s app to track. The maker tells Apple it uses location and four other kinds of data to do so.",
+  "cost": {
+    "model": "subscription",
+    "free": "trial",
+    "yearly": 48.99,
+    "summary": "$48.99 a year or $7.99 a month. The description mentions a free trial without giving its length."
+  },
+  "offline": {
+    "status": "unknown",
+    "note": "The store pages do not say."
+  },
+  "account": null,
+  "tradition": null,
+  "adsClaim": null,
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Android",
+    "Apple TV",
+    "Apple Vision"
+  ],
+  "languages": [
+    "English"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/yippee-tv-christian-streaming/id1488781371",
+    "checked": "2026-11-24",
+    "rating": 4.7,
+    "ratings": 3100,
+    "age": "4+",
+    "minIos": 16.6,
+    "sizeMb": 88.3,
+    "tracks": [
+      "Purchases",
+      "Location",
+      "Contact info",
+      "Identifiers",
+      "Usage data"
+    ],
+    "linked": [
+      "Purchases",
+      "Location",
+      "Contact info",
+      "User content",
+      "Identifiers",
+      "Usage data"
+    ],
+    "marketing": true,
+    "ads": false
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.yippeeentertainment",
+    "checked": "2026-12-26",
+    "rating": 4.1,
+    "ratings": 2540,
+    "installs": "500K+",
+    "updated": "2026-12-17",
+    "shares": "Personal info, financial info, and device or other IDs",
+    "collects": "Location, personal info and 5 other types",
+    "encrypted": true,
+    "deletable": true,
+    "ads": false
+  }
+}

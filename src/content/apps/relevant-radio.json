@@ -1,0 +1,60 @@
+{
+  "name": "Relevant Radio",
+  "maker": "Relevant Radio, Inc.",
+  "needs": [
+    "pray"
+  ],
+  "verdict": "A free Catholic radio station in an app, with the rosary, the Divine Mercy chaplet and the daily Mass readings.",
+  "goodFor": "You like to pray the rosary along with others, or want Catholic talk radio on your phone.",
+  "skipIf": "You want quiet or no ads. Both stores say it contains ads, and Google Play says data cannot be deleted.",
+  "cost": {
+    "model": "free",
+    "free": "all",
+    "yearly": 0,
+    "summary": "Free. Neither store page lists a purchase. Both say it contains ads."
+  },
+  "offline": {
+    "status": "unknown",
+    "note": "The store pages do not say."
+  },
+  "account": null,
+  "tradition": "Catholic",
+  "adsClaim": null,
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Android",
+    "Mac",
+    "Apple Vision"
+  ],
+  "languages": [
+    "English"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/relevant-radio-catholic-rosary/id597930318",
+    "checked": "2026-12-22",
+    "rating": 4.9,
+    "ratings": 58000,
+    "age": "4+",
+    "minIos": 15,
+    "sizeMb": 60.5,
+    "tracks": [],
+    "linked": [],
+    "marketing": false,
+    "ads": true
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.jacobsmedia.relevantradio",
+    "checked": "2026-12-26",
+    "rating": 4.8,
+    "ratings": 6590,
+    "installs": "1M+",
+    "updated": "2026-12-11",
+    "shares": null,
+    "collects": "Personal info, financial info, and device or other IDs",
+    "encrypted": true,
+    "deletable": false,
+    "ads": true
+  }
+}

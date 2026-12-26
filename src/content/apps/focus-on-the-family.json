@@ -1,0 +1,63 @@
+{
+  "name": "Focus on the Family",
+  "maker": "Focus on the Family",
+  "needs": [
+    "marriage"
+  ],
+  "verdict": "Free shows on marriage and parenting to play on your phone. It gives you something to hear, not activities to do.",
+  "goodFor": "You want practical talk about marriage or raising children, to play on the way to work.",
+  "skipIf": "You want prompts or activities for the two of you, or worry about data. Google Play lists 6 types it may share.",
+  "cost": {
+    "model": "free",
+    "free": "all",
+    "yearly": 0,
+    "summary": "Free. Neither store page lists a purchase."
+  },
+  "offline": {
+    "status": "unknown",
+    "note": "The store pages do not say."
+  },
+  "account": null,
+  "tradition": null,
+  "adsClaim": null,
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Android",
+    "Apple Vision"
+  ],
+  "languages": [
+    "English",
+    "French",
+    "Portuguese",
+    "Simplified Chinese",
+    "Spanish"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/focus-on-the-family-app/id373261246",
+    "checked": "2026-10-31",
+    "rating": 4.2,
+    "ratings": 260,
+    "age": "4+",
+    "minIos": 15.1,
+    "sizeMb": 54.6,
+    "tracks": [],
+    "linked": [],
+    "marketing": false,
+    "ads": false
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.focusonthefamily.android.focusdaily",
+    "checked": "2026-12-26",
+    "rating": 4.7,
+    "ratings": 1440,
+    "installs": "100K+",
+    "updated": "2026-10-17",
+    "shares": "Personal info, messages and 4 other types",
+    "collects": "Personal info, messages and 6 other types",
+    "encrypted": true,
+    "deletable": true,
+    "ads": false
+  }
+}

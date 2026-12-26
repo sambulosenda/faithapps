@@ -1,0 +1,59 @@
+{
+  "name": "The Freedom Fight",
+  "maker": "The Freedom Fight",
+  "needs": [
+    "recover"
+  ],
+  "verdict": "A video program for quitting porn, with a free 30-day challenge, partners and groups. It teaches and does not mention blocking.",
+  "goodFor": "You want to work through the habit with lessons and a partner or group beside you.",
+  "skipIf": "You want sites blocked or someone alerted. The store pages describe neither, so pair it with an app that does.",
+  "cost": {
+    "model": "subscription",
+    "free": "some",
+    "yearly": null,
+    "summary": "The 30 Day Challenge is free. The App Store lists purchases at $12.00, $19.99, $60.00 and $99.00 without saying what period each one covers."
+  },
+  "offline": {
+    "status": "unknown",
+    "note": "The store pages do not say."
+  },
+  "account": null,
+  "tradition": null,
+  "adsClaim": null,
+  "devices": [
+    "iPhone",
+    "Android",
+    "Mac",
+    "Apple Vision"
+  ],
+  "languages": [
+    "English"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/the-freedom-fight/id1374665706",
+    "checked": "2026-11-15",
+    "rating": 4.8,
+    "ratings": 804,
+    "age": "9+",
+    "minIos": 15.6,
+    "sizeMb": 21,
+    "tracks": [],
+    "linked": [],
+    "marketing": false,
+    "ads": false
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.ffoapp",
+    "checked": "2026-12-26",
+    "rating": 4.8,
+    "ratings": 475,
+    "installs": "10K+",
+    "updated": "2026-12-09",
+    "shares": null,
+    "collects": "Personal info",
+    "encrypted": true,
+    "deletable": true,
+    "ads": false
+  }
+}

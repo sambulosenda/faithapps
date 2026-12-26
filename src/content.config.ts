@@ -47,7 +47,7 @@ const apps = defineCollection({
     play: z.object({
       url: z.url(), checked: day, rating: z.number(), ratings: z.number(), installs: z.string(),
       updated: day, shares: z.string().nullable(), collects: z.string().nullable(),
-      /** null when the maker says it collects nothing, so Google does not ask. */
+      /** Both null when the maker says it collects nothing, so Google does not ask. `deletable` alone is null when the page does not say. */
       encrypted: z.boolean().nullable(), deletable: z.boolean().nullable(), ads: z.boolean(),
     }),
   }),

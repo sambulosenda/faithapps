@@ -22,7 +22,7 @@ const groups: { title: string; note?: string; rows: [string, string, boolean?][]
   { title: 'Privacy, told to Google', note: day(d.play.checked), rows: [
     ['Shared', d.play.shares ?? 'None declared'],
     ['Encrypted in transit', yes(d.play.encrypted), d.play.encrypted === false],
-    ['Can be deleted', yes(d.play.deletable, 'Yes, on request'), d.play.deletable === false],
+    ['Can be deleted', d.play.deletable === null && d.play.encrypted !== null ? 'Not stated' : yes(d.play.deletable, 'Yes, on request'), d.play.deletable === false],
   ] },
 ];
 ---

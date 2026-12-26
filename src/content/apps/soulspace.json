@@ -1,0 +1,64 @@
+{
+  "name": "Soulspace",
+  "maker": "Soulspace",
+  "needs": [
+    "devotion",
+    "pray"
+  ],
+  "verdict": "A five-minute spoken meditation on Scripture each day for free. Longer sessions are part of a paid plan.",
+  "goodFor": "You want to be led through a short passage, and will do five minutes a day.",
+  "skipIf": "You want teaching or a full library for free. The free part is one meditation a day.",
+  "cost": {
+    "model": "subscription",
+    "free": "some",
+    "yearly": 47.88,
+    "summary": "One meditation a day is free. The App Store lists Plus at $3.99 a month, which is $47.88 over a year, and at $57.00 a year. It also lists lifetime access at $89.99 and $149. The maker’s own description gives $37 a year, so check the price before you pay."
+  },
+  "offline": {
+    "status": "unknown",
+    "note": "The store pages do not say."
+  },
+  "account": null,
+  "tradition": null,
+  "adsClaim": null,
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Android",
+    "Mac",
+    "Apple Vision"
+  ],
+  "languages": [
+    "English",
+    "Portuguese"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/soulspace-bible-meditation/id1474323716",
+    "checked": "2026-12-26",
+    "rating": 4.9,
+    "ratings": 4900,
+    "age": "9+",
+    "minIos": 15,
+    "sizeMb": 74.6,
+    "tracks": [],
+    "linked": [
+      "Contact info"
+    ],
+    "marketing": true,
+    "ads": false
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.chois.soulspace",
+    "checked": "2026-12-26",
+    "rating": 4.9,
+    "ratings": 6200,
+    "installs": "100K+",
+    "updated": "2026-11-16",
+    "shares": null,
+    "collects": "Personal info, messages and 3 other types",
+    "encrypted": true,
+    "deletable": true,
+    "ads": false
+  }
+}

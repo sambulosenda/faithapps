@@ -1,0 +1,61 @@
+{
+  "name": "Divine Office",
+  "maker": "Surgeworks",
+  "needs": [
+    "office",
+    "pray"
+  ],
+  "verdict": "The Catholic Liturgy of the Hours as text and audio, in the translation approved for the United States. Free.",
+  "goodFor": "You pray the Hours and want to hear them prayed as well as read them.",
+  "skipIf": "You want your data deleted on request. Google Play says it cannot be, and that location may be shared.",
+  "cost": {
+    "model": "free",
+    "free": "all",
+    "yearly": 0,
+    "summary": "Free. Neither store page lists a purchase."
+  },
+  "offline": {
+    "status": "yes",
+    "note": "Each day can be downloaded ahead."
+  },
+  "account": null,
+  "tradition": "Catholic",
+  "adsClaim": null,
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Android",
+    "Mac",
+    "Apple Vision"
+  ],
+  "languages": [
+    "English"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/divine-office/id914635909",
+    "checked": "2026-12-25",
+    "rating": 4.9,
+    "ratings": 8500,
+    "age": "4+",
+    "minIos": 16.6,
+    "sizeMb": 28.8,
+    "tracks": [],
+    "linked": [],
+    "marketing": false,
+    "ads": false
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.surgeworks.divineoffice",
+    "checked": "2026-10-21",
+    "rating": 4.7,
+    "ratings": 1810,
+    "installs": "100K+",
+    "updated": "2026-10-15",
+    "shares": "Location",
+    "collects": "Location, app info and performance",
+    "encrypted": true,
+    "deletable": false,
+    "ads": false
+  }
+}

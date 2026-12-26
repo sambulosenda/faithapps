@@ -1,0 +1,86 @@
+{
+  "name": "Bible Memory (Remember Me)",
+  "maker": "Poimena",
+  "needs": [
+    "memorize"
+  ],
+  "verdict": "Flashcards, typing and fill-in-the-blank practice in over 300 translations, all free from a Swiss nonprofit.",
+  "goodFor": "You want every feature free, or you memorize in a language other than English.",
+  "skipIf": "You want nothing tied to your name. On iPhone it links five kinds of data to you.",
+  "cost": {
+    "model": "free",
+    "free": "all",
+    "yearly": 0,
+    "summary": "Free. The maker says there is no paid version, and that the code is open source."
+  },
+  "offline": {
+    "status": "yes",
+    "note": "The maker says you can memorize offline and it syncs when you reconnect."
+  },
+  "account": null,
+  "tradition": null,
+  "adsClaim": null,
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Android"
+  ],
+  "languages": [
+    "Arabic",
+    "Bulgarian",
+    "Czech",
+    "Dutch",
+    "English",
+    "French",
+    "German",
+    "Hebrew",
+    "Hungarian",
+    "Italian",
+    "Japanese",
+    "Korean",
+    "Norwegian",
+    "Polish",
+    "Portuguese",
+    "Romanian",
+    "Russian",
+    "Simplified Chinese",
+    "Spanish",
+    "Swedish",
+    "Traditional Chinese",
+    "Ukrainian",
+    "Urdu"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/bible-memory/id1600128209",
+    "checked": "2026-11-22",
+    "rating": 4.7,
+    "ratings": 338,
+    "age": "4+",
+    "minIos": 15,
+    "sizeMb": 58.5,
+    "tracks": [],
+    "linked": [
+      "Contact info",
+      "User content",
+      "Identifiers",
+      "Usage data",
+      "Diagnostics"
+    ],
+    "marketing": false,
+    "ads": false
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=org.bible.remember_me",
+    "checked": "2026-10-25",
+    "rating": 4.8,
+    "ratings": 21800,
+    "installs": "1M+",
+    "updated": "2026-10-19",
+    "shares": null,
+    "collects": "Personal info, app activity and 2 other types",
+    "encrypted": true,
+    "deletable": true,
+    "ads": false
+  }
+}

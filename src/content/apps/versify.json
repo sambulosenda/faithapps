@@ -1,0 +1,60 @@
+{
+  "name": "Versify",
+  "maker": "Versify",
+  "needs": [
+    "memorize"
+  ],
+  "verdict": "Turns memorizing verses into short games, with 8 translations. Free, but it needs iOS 18 on an iPhone.",
+  "goodFor": "Flashcards bore you and you would rather play your way through a verse.",
+  "skipIf": "You have an older iPhone, or mind sharing. Google Play says it may share location, app activity and 2 other types.",
+  "cost": {
+    "model": "free",
+    "free": "all",
+    "yearly": 0,
+    "summary": "Free. Neither store page lists a purchase."
+  },
+  "offline": {
+    "status": "unknown",
+    "note": "The store pages do not say."
+  },
+  "account": "An account is optional.",
+  "tradition": null,
+  "adsClaim": null,
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Android",
+    "Mac",
+    "Apple Vision"
+  ],
+  "languages": [
+    "English"
+  ],
+  "handsOn": null,
+  "apple": {
+    "url": "https://apps.apple.com/us/app/versify-app/id1597230197",
+    "checked": "2026-12-16",
+    "rating": 4.9,
+    "ratings": 16000,
+    "age": "4+",
+    "minIos": 18,
+    "sizeMb": 28.4,
+    "tracks": [],
+    "linked": [],
+    "marketing": false,
+    "ads": false
+  },
+  "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.tarkowr.versify",
+    "checked": "2026-12-26",
+    "rating": 4.9,
+    "ratings": 4020,
+    "installs": "50K+",
+    "updated": "2026-11-23",
+    "shares": "Location, app activity and 2 other types",
+    "collects": "Location, app activity and 2 other types",
+    "encrypted": true,
+    "deletable": null,
+    "ads": false
+  }
+}
