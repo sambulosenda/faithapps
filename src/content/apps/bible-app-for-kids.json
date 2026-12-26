@@ -5,7 +5,7 @@
     "kids"
   ],
   "verdict": "Free Bible stories for young children, from the makers of YouVersion.",
-  "goodFor": "You have a child of about 6 to 8 and want something free on an older phone. It runs on iOS 13.",
+  "goodFor": "You have a child of about 6 to 8 and want Bible stories without a subscription.",
   "skipIf": "You want no data shared from a child’s device. Google Play lists personal info, app activity and 2 other types as shared.",
   "cost": {
     "model": "free",
@@ -36,7 +36,7 @@
     "rating": 4.7,
     "ratings": 9500,
     "age": "4+",
-    "minIos": 13,
+    "minIos": 15,
     "sizeMb": 199.7,
     "tracks": [],
     "linked": [

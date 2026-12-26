@@ -1,6 +1,7 @@
 // Compares App Store facts in src/content/apps with Apple's public lookup service.
 // It only reports. A person decides what to change, then updates the "checked" date.
 // Privacy answers and Google Play facts are not in this service and need reading by hand.
+// Neither are current age ratings: it still returns Apple's older age bands.
 import fs from 'node:fs';
 
 const dir = new URL('../src/content/apps/', import.meta.url);
@@ -20,8 +21,9 @@ for (const a of apps) {
     if (r.price !== 0) notes.push(`now costs ${r.formattedPrice} to download`);
     if (Math.abs(r.averageUserRating - a.apple.rating) >= 0.1) notes.push(`rating ${a.apple.rating} is now ${r.averageUserRating.toFixed(1)}`);
     if (parseFloat(r.minimumOsVersion) !== a.apple.minIos) notes.push(`needs iOS ${a.apple.minIos}, now ${r.minimumOsVersion}`);
-    if (r.languageCodesISO2A.length !== a.languages.length) notes.push(`${a.languages.length} languages, now ${r.languageCodesISO2A.length}`);
-    if (r.contentAdvisoryRating !== a.apple.age) notes.push(`age ${a.apple.age}, now ${r.contentAdvisoryRating}`);
+    // The service uses two-letter codes and leaves out Filipino, which has none.
+    const ours = a.languages.filter((l) => l !== 'Filipino').length;
+    if (r.languageCodesISO2A.length !== ours) notes.push(`${ours} languages, now ${r.languageCodesISO2A.length}`);
   }
   const oldest = [a.apple.checked, a.play.checked].sort()[0];
   const age = Math.floor((Date.now() - Date.parse(oldest)) / 864e5);
