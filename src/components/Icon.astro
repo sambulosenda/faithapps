@@ -1,0 +1,5 @@
+---
+interface Props { id: string; size?: number; lazy?: boolean }
+const { id, size = 60, lazy = true } = Astro.props;
+---
+<img class="icon" src={`/icons/${id}.webp`} width={size} height={size} alt="" loading={lazy ? 'lazy' : 'eager'} />

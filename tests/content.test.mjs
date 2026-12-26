@@ -10,6 +10,7 @@ for (const a of apps) {
   test(a.id, () => {
     assert.match(a.apple.url, /^https:\/\/apps\.apple\.com\/us\/app\/[\w-]+\/id\d+$/);
     assert.match(a.play.url, /^https:\/\/play\.google\.com\/store\/apps\/details\?id=[\w.]+$/);
+    assert.ok(fs.existsSync(new URL(`../public/icons/${a.id}.webp`, import.meta.url)), 'missing icon');
     const today = new Date().toISOString().slice(0, 10);
     assert.ok(a.apple.checked <= today && a.play.checked <= today, 'checked date is in the future');
     assert.ok(a.play.updated <= a.play.checked, 'Play update is later than the check');

@@ -1,0 +1,16 @@
+---
+import Icon from './Icon.astro';
+import { price, type App } from '../lib/format';
+interface Props { app: App; compare?: boolean; lazy?: boolean }
+const { app, compare = false, lazy } = Astro.props;
+const d = app.data;
+---
+<li class="card" data-app={app.id}>
+  <Icon id={app.id} lazy={lazy} />
+  <div>
+    <h3><a href={`/apps/${app.id}`}>{d.name}</a></h3>
+    <p class="verdict">{d.verdict}</p>
+    <p class="meta"><span>{price(d)}</span><span class:list={{ warn: d.apple.tracks.length }}>{d.apple.tracks.length ? 'Declares tracking' : 'No tracking declared'}</span></p>
+  </div>
+  {compare && <label class="pick"><input type="checkbox" value={app.id} aria-label={`Compare ${d.name}`} />Compare</label>}
+</li>

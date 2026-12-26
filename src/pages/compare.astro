@@ -7,7 +7,7 @@ const apps = (await getCollection('apps')).sort(byRatings);
 const cap = (s: string) => s[0].toUpperCase() + s.slice(1);
 const rows = ['In short', 'Cost', 'Tracks you', 'Data linked to you', 'Shared, per Google Play', 'Encrypted in transit', 'Works offline', 'App language', 'App Store rating', 'Google Play rating', 'Devices', 'Checked'];
 const data = Object.fromEntries(apps.map(({ id, data: d }) => [id, {
-  name: d.name,
+  name: d.name, icon: `/icons/${id}.webp`,
   cells: [
     d.verdict, d.cost.summary,
     d.apple.tracks.length ? cap(lower(d.apple.tracks)) : 'None declared',
@@ -22,14 +22,14 @@ const data = Object.fromEntries(apps.map(({ id, data: d }) => [id, {
 <Base title="Compare apps" description="Put two or three Christian apps side by side on cost, privacy and languages." noindex>
   <div class="wrap page">
     <h1>Side by side</h1>
-    <div class="extras" id="choose">{[0, 1, 2].map((i) => (
-      <select aria-label={`App ${i + 1}`} data-i={i}><option value="">{i < 2 ? 'Choose an app' : 'Add a third'}</option>{apps.map((a) => <option value={a.id}>{a.data.name}</option>)}</select>
+    <div class="filters" id="choose">{[0, 1, 2].map((i) => (
+      <select class="pickone" aria-label={`App ${i + 1}`} data-i={i}><option value="">{i < 2 ? 'Choose an app' : 'Add a third'}</option>{apps.map((a) => <option value={a.id}>{a.data.name}</option>)}</select>
     ))}</div>
     <div class="scroll" id="out" style="margin-top:28px" tabindex="0" role="region" aria-label="Comparison"></div>
   </div>
   <script type="application/json" id="data" is:inline set:html={JSON.stringify({ rows, data }).replace(/</g, '\\u003c')} />
   <script>
-    const { rows, data } = JSON.parse(document.getElementById('data')!.textContent!) as { rows: string[]; data: Record<string, { name: string; cells: string[]; bad: number[] }> };
+    const { rows, data } = JSON.parse(document.getElementById('data')!.textContent!) as { rows: string[]; data: Record<string, { name: string; icon: string; cells: string[]; bad: number[] }> };
     const out = document.getElementById('out')!;
     const selects = [...document.querySelectorAll<HTMLSelectElement>('#choose select')];
     const el = (tag: string, text: string) => Object.assign(document.createElement(tag), { textContent: text });
@@ -42,12 +42,12 @@ const data = Object.fromEntries(apps.map(({ id, data: d }) => [id, {
       table.className = 'compare';
       const head = table.createTHead().insertRow();
       head.append(el('td', ''));
-      ids.forEach((id) => { const th = el('th', ''); const a = el('a', data[id].name) as HTMLAnchorElement; a.href = `/apps/${id}`; th.append(a); head.append(th); });
+      ids.forEach((id) => { const th = el('th', ''); const a = el('a', data[id].name) as HTMLAnchorElement; a.href = `/apps/${id}`; th.append(Object.assign(document.createElement('img'), { className: 'icon', src: data[id].icon, alt: '' }), a); head.append(th); });
       const body = table.createTBody();
       rows.forEach((name, i) => {
         const tr = body.insertRow();
         tr.append(el('th', name));
-        ids.forEach((id) => { const td = tr.insertCell(); td.textContent = data[id].cells[i]; if (data[id].bad.includes(i)) td.className = 'bad'; });
+        ids.forEach((id) => { const td = tr.insertCell(); td.textContent = data[id].cells[i]; if (data[id].bad.includes(i)) td.className = 'warn'; });
       });
       out.replaceChildren(table);
     }
@@ -56,7 +56,3 @@ const data = Object.fromEntries(apps.map(({ id, data: d }) => [id, {
     draw();
   </script>
 </Base>
-<style>
-  #choose { margin-top: 24px; gap: 12px; }
-  #choose select { min-height: 46px; border: 1px solid var(--soft); border-radius: 3px; background: var(--bg); padding: 6px 10px; font-size: 16px; max-width: 100%; }
-</style>

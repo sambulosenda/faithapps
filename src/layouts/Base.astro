@@ -1,5 +1,5 @@
 ---
-import '@fontsource-variable/libre-franklin';
+import '@fontsource-variable/figtree';
 import '../styles/site.css';
 import { SITE } from '../lib/site';
 interface Props { title?: string; description?: string; schema?: object; noindex?: boolean }
@@ -7,7 +7,7 @@ const { title, description = SITE.description, schema, noindex } = Astro.props;
 const full = title ? `${title} | ${SITE.name}` : `${SITE.name}: compare Christian apps`;
 const canonical = Astro.site && new URL(Astro.url.pathname.replace(/\.html$/, '').replace(/^\/index$/, '/'), Astro.site).href;
 const here = Astro.url.pathname.replace(/\.html$/, '');
-const nav = [['/', 'Find an app'], ['/privacy-report', 'Privacy report'], ['/how-we-check', 'How we check']];
+const nav = [['/', 'Apps'], ['/privacy-report', 'Privacy report'], ['/how-we-check', 'How we check']];
 ---
 <!doctype html>
 <html lang="en">
@@ -23,7 +23,8 @@ const nav = [['/', 'Find an app'], ['/privacy-report', 'Privacy report'], ['/how
     {canonical && <link rel="canonical" href={canonical} />}
     {canonical && <meta property="og:url" content={canonical} />}
     {noindex && <meta name="robots" content="noindex" />}
-    <meta name="theme-color" content="#b80f2a" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#161617" media="(prefers-color-scheme: dark)" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     {schema && <script type="application/ld+json" is:inline set:html={JSON.stringify(schema).replace(/</g, '\\u003c')} />}
   </head>
@@ -38,7 +39,7 @@ const nav = [['/', 'Find an app'], ['/privacy-report', 'Privacy report'], ['/how
     <main id="main"><slot /></main>
     <footer class="site">
       <div class="wrap">
-        <p><b>{SITE.name}</b> is named for the Bereans, who checked what they were told (Acts 17:11).</p>
+        <p>{SITE.name} is named for the Bereans, who checked what they were told (Acts 17:11).</p>
         <p>No app maker can pay for a listing, a verdict or a higher place. App names belong to their owners, who have not endorsed this site.</p>
       </div>
     </footer>

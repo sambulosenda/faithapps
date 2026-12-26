@@ -1,0 +1,35 @@
+---
+import { count, day, lower, languages, type App } from '../lib/format';
+interface Props { app: App }
+const d = Astro.props.app.data;
+const cap = (s: string) => s && s[0].toUpperCase() + s.slice(1);
+const ads = [d.apple.ads && 'App Store', d.play.ads && 'Google Play'].filter(Boolean).join(' and ');
+const yearly = d.cost.model !== 'subscription' ? 'Free' : d.cost.yearly === null ? 'Not stated' : `$${d.cost.yearly.toFixed(2)}`;
+const groups: { title: string; note?: string; rows: [string, string, boolean?][] }[] = [
+  { title: 'The app', rows: [
+    ['Yearly cost', yearly],
+    ['Ads', ads ? `Yes, per ${ads}` : d.adsClaim ? 'Maker says none' : 'None listed'],
+    ['Works offline', { yes: 'Yes', partial: 'Partly', unknown: 'Not stated' }[d.offline.status]],
+    ['Language', languages(d)],
+    ['App Store', `${d.apple.rating} from ${count(d.apple.ratings)}`],
+    ['Google Play', `${d.play.rating} from ${count(d.play.ratings)}`],
+  ] },
+  { title: 'Privacy, told to Apple', note: day(d.apple.checked), rows: [
+    ['Tracks you', d.apple.tracks.length ? cap(lower(d.apple.tracks)) : 'None declared', d.apple.tracks.length > 0],
+    ['Linked to you', d.apple.linked.length ? cap(lower(d.apple.linked)) : 'None declared'],
+  ] },
+  { title: 'Privacy, told to Google', note: day(d.play.checked), rows: [
+    ['Shared', d.play.shares ?? 'None declared'],
+    ['Encrypted in transit', d.play.encrypted ? 'Yes' : 'No', !d.play.encrypted],
+    ['Can be deleted', d.play.deletable ? 'Yes, on request' : 'No', !d.play.deletable],
+  ] },
+];
+---
+<aside class="facts" aria-label="Facts">
+  {groups.map((g, i) => (
+    <Fragment>
+      {i === 0 ? <h2>{g.title}</h2> : <h3>{g.title} <span>{g.note}</span></h3>}
+      <dl>{g.rows.map(([k, v, bad]) => <div><dt>{k}</dt><dd class:list={{ warn: bad }}>{v}</dd></div>)}</dl>
+    </Fragment>
+  ))}
+</aside>

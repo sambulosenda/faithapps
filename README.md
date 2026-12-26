@@ -23,7 +23,8 @@ Each app is one JSON file in `src/content/apps`. The file name is its address. `
 2. Put the date you read each page in `apple.checked` and `play.checked`.
 3. Write `verdict`, `goodFor` and `skipIf` from those facts. If you can't say who should skip it, don't list it yet.
 4. Leave unknowns as unknown: `null`, `"unclear"` or `"unknown"`.
-5. Fill in `handsOn` only after using the app.
+5. Save the app's store icon as `public/icons/<file name>.webp`, 192 pixels square.
+6. Fill in `handsOn` only after using the app.
 
 `tracks` is Apple's "Data Used to Track You". `linked` is "Data Linked to You". `play.shares` is Google's "Data shared with third parties", or `null` for none.
 

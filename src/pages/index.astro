@@ -1,64 +1,56 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
-import Row from '../components/Row.astro';
-import Label from '../components/Label.astro';
+import Card from '../components/Card.astro';
 import { NEEDS } from '../lib/site';
 import { GUIDES } from '../lib/guides';
-import { byRatings, count } from '../lib/format';
+import { byRatings } from '../lib/format';
 
 const apps = (await getCollection('apps')).sort(byRatings);
 const langs = [...new Set(apps.flatMap((a) => a.data.languages))].sort();
 const devices = ['iPhone', 'Android', 'iPad', 'Mac', 'Apple TV', 'Apple Watch', 'Apple Vision'];
 const index = apps.map(({ id, data: d }) => ({
-  id, name: d.name, needs: d.needs, langs: d.languages, devices: d.devices,
-  free: d.cost.free, model: d.cost.model, yearly: d.cost.yearly,
+  id, name: d.name, needs: d.needs, langs: d.languages, devices: d.devices, free: d.cost.free, yearly: d.cost.yearly,
   tracks: d.apple.tracks.length, linked: d.apple.linked.length, offline: d.offline.status,
   ios: [d.apple.rating, d.apple.ratings], play: [d.play.rating, d.play.ratings],
-  iosText: `${d.apple.rating} from ${count(d.apple.ratings)}`, playText: `${d.play.rating} from ${count(d.play.ratings)}`,
 }));
+const guides = Object.fromEntries(Object.entries(GUIDES).map(([k, g]) => [k, g.title]));
 ---
 <Base>
-  <form class="finder" id="finder">
-    <div class="wrap">
-      <h1 class="sr" hidden>Compare Christian apps</h1>
-      <p class="sentence">
-        I want to{' '}
-        <select id="need" aria-label="What you want to do"><option value="">do anything</option>{Object.entries(NEEDS).map(([k, v]) => <option value={k}>{v.verb}</option>)}</select>{' '}
-        on{' '}<select id="device" aria-label="Device"><option value="">any device</option>{devices.map((d) => <option>{d}</option>)}</select>{' '}
-        in{' '}<select id="lang" aria-label="App language"><option value="">any language</option>{langs.map((l) => <option>{l}</option>)}</select>{' '}
-        and pay{' '}<select id="pay" aria-label="Budget"><option value="">whatever it costs</option><option value="none">nothing, ever</option><option value="start">nothing to start</option></select>
-      </p>
-      <div class="extras">
-        <label class="check"><input type="checkbox" id="notrack" />Leave out apps that track me</label>
-        <label class="check"><input type="checkbox" id="offline" />Must work offline</label>
-        <button class="plain" type="reset">Start again</button>
+  <div class="wrap">
+    <form id="finder" class="intro">
+      <h1>Find the right Christian app</h1>
+      <p class="lead">What {apps.length} apps cost, what they do with your data, and who each one suits.</p>
+      <fieldset class="tabs">
+        <legend hidden>What you want to do</legend>
+        <label><input type="radio" name="need" value="" checked /><span>All</span></label>
+        {Object.entries(NEEDS).map(([k, v]) => <label><input type="radio" name="need" value={k} /><span>{v.short}</span></label>)}
+      </fieldset>
+      <div class="filters">
+        <select class="pickone" id="device" aria-label="Device"><option value="">Any device</option>{devices.map((d) => <option>{d}</option>)}</select>
+        <select class="pickone" id="lang" aria-label="App language"><option value="">Any language</option>{langs.map((l) => <option>{l}</option>)}</select>
+        <select class="pickone" id="pay" aria-label="Cost"><option value="">Any cost</option><option value="start">Free to start</option><option value="none">Completely free</option></select>
+        <label class="check"><input type="checkbox" id="notrack" />No tracking declared</label>
+        <label class="check"><input type="checkbox" id="offline" />Works offline</label>
+        <button class="plain" type="reset" id="reset" hidden>Clear</button>
       </div>
-    </div>
-  </form>
-
-  <div class="wrap results">
-    <section aria-label="Results">
       <div class="bar">
-        <p><span id="count" role="status">{apps.length} apps</span> <a id="guide" hidden></a></p>
-        <label>Sort by <select id="sort"><option value="popular">most ratings</option><option value="cost">lowest cost</option><option value="data">least data</option><option value="rating">highest rated</option></select></label>
+        <p><span id="count" role="status">{apps.length} apps</span><a id="guide" hidden></a></p>
+        <div class="tools"><button class="plain" type="button" id="choosing" aria-pressed="false">Compare apps</button><select class="pickone" id="sort" aria-label="Sort by"><option value="popular">Most ratings first</option><option value="rating">Highest rated first</option><option value="cost">Lowest cost first</option><option value="data">Least data first</option></select></div>
       </div>
-      <ul id="list">{apps.map((app) => <Row app={app} />)}</ul>
-      <p class="none" id="none" hidden>Nothing here fits all of that yet. <span id="hint"></span></p>
+    </form>
+
+    <ul class="cards" id="list" data-choosing="false">{apps.map((app, i) => <Card app={app} compare lazy={i > 5} />)}</ul>
+    <p class="none" id="none" hidden>Nothing here fits all of that yet. <span id="hint"></span></p>
+
+    <div class="tray" id="tray" hidden><div class="in"><p id="picked"></p><div><button class="plain" type="button" id="clear">Clear</button><a class="btn" id="go" href="/compare">Compare</a></div></div></div>
+
+    <section class="section">
+      <h2>Our picks</h2>
+      <p class="links">{Object.entries(GUIDES).map(([k, g]) => <a class="btn quiet" href={`/for/${k}`}>{g.title}</a>)}</p>
     </section>
-    <aside class="preview" aria-hidden="true">{apps.map((app, i) => <div data-label={app.id} hidden={i > 0} inert><Label app={app} heading="h3" /></div>)}</aside>
   </div>
-
-  <section class="wrap section">
-    <h2>Not sure where to start?</h2>
-    <p class="guides">{Object.entries(GUIDES).map(([k, g]) => <a href={`/for/${k}`}>{g.title}</a>)}</p>
-  </section>
-
-  <div class="tray" id="tray" hidden><div class="wrap"><p id="picked"></p><div><button class="plain" type="button" id="clear">Clear</button><a class="btn" id="go" href="/compare">Compare</a></div></div></div>
   <script type="application/json" id="index" is:inline set:html={JSON.stringify(index)} />
-  <script type="application/json" id="guides" is:inline set:html={JSON.stringify(Object.fromEntries(Object.entries(GUIDES).map(([k, g]) => [k, g.title])))} />
+  <script type="application/json" id="guides" is:inline set:html={JSON.stringify(guides)} />
   <script src="../scripts/finder.ts"></script>
 </Base>
-<style>
-  .sr[hidden] { display: block; position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-</style>

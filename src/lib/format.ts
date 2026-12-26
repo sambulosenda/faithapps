@@ -13,18 +13,13 @@ export const list = (xs: string[]) =>
 
 export const lower = (xs: string[]) => list(xs.map((x) => x.toLowerCase()));
 
-/** Two-part cost line for lists: the figure and what it means. */
-export function cost(d: Data): [string, string] {
-  if (d.cost.model === 'free') return ['Free', 'no paid version'];
-  if (d.cost.model === 'optional') return ['Free', 'optional support plan'];
-  const figure = d.cost.yearly === null ? 'Price unclear' : `$${d.cost.yearly.toFixed(2)} a year`;
-  return [figure, { some: 'with a free version', trial: 'after a free trial', unclear: 'free part not stated', all: '' }[d.cost.free]];
+/** One short cost line for lists. */
+export function price({ cost: c }: Data): string {
+  if (c.model !== 'subscription') return 'Free';
+  if (c.yearly === null) return 'Price not stated';
+  const year = `$${c.yearly.toFixed(2)} a year`;
+  return { some: `Free, or ${year} for more`, trial: `${year} after a trial`, unclear: `${year}`, all: 'Free' }[c.free];
 }
-
-export const tracking = (d: Data): [string, string] => [
-  d.apple.tracks.length ? 'Declares tracking' : 'Declares no tracking',
-  d.apple.linked.length ? `${d.apple.linked.length} ${d.apple.linked.length === 1 ? 'kind' : 'kinds'} of data linked` : 'no data linked to you',
-];
 
 export const languages = (d: Data) => (d.languages.length === 1 ? `${d.languages[0]} only` : `${d.languages.length} languages`);
 
