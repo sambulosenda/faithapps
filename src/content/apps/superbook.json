@@ -53,9 +53,9 @@
   "handsOn": null,
   "apple": {
     "url": "https://apps.apple.com/us/app/superbook-kids-bible/id606378030",
-    "checked": "2026-11-30",
+    "checked": "2026-12-26",
     "rating": 4.8,
-    "ratings": 18000,
+    "ratings": 18355,
     "age": "4+",
     "minIos": 15.3,
     "sizeMb": 213.1,
@@ -75,12 +75,12 @@
   "play": {
     "url": "https://play.google.com/store/apps/details?id=air.cbn.superbook.bible.app.android",
     "checked": "2026-12-26",
-    "rating": 4.7,
+    "rating": 4.8,
     "ratings": 295000,
     "installs": "10M+",
     "updated": "2026-11-11",
     "shares": "Device or other IDs",
-    "collects": "Location, personal info and 2 other types",
+    "collects": "Personal info, location, app activity, and app info and performance",
     "encrypted": false,
     "deletable": true,
     "ads": false

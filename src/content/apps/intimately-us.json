@@ -33,9 +33,9 @@
   "handsOn": null,
   "apple": {
     "url": "https://apps.apple.com/us/app/intimately-us-couples-games/id1498275746",
-    "checked": "2026-12-23",
+    "checked": "2026-12-26",
     "rating": 4.9,
-    "ratings": 3600,
+    "ratings": 3551,
     "age": "18+",
     "minIos": 15,
     "sizeMb": 45.2,
@@ -56,9 +56,9 @@
     "rating": 4.6,
     "ratings": 697,
     "installs": "100K+",
-    "updated": "2026-11-23",
+    "updated": "2026-11-22",
     "shares": null,
-    "collects": "Location, personal info and 3 others",
+    "collects": "Personal info, financial info, location, photos and videos, and device or other IDs",
     "encrypted": true,
     "deletable": true,
     "ads": true

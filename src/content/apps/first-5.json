@@ -34,12 +34,12 @@
   "handsOn": null,
   "apple": {
     "url": "https://apps.apple.com/us/app/first-5/id997457664",
-    "checked": "2026-11-20",
+    "checked": "2026-12-26",
     "rating": 4.5,
-    "ratings": 894,
+    "ratings": 897,
     "age": "4+",
     "minIos": 14,
-    "sizeMb": 42,
+    "sizeMb": 42.0,
     "tracks": [
       "Identifiers",
       "Usage data"
@@ -54,12 +54,12 @@
   "play": {
     "url": "https://play.google.com/store/apps/details?id=com.crowdhub.first5",
     "checked": "2026-12-26",
-    "rating": 4.3,
+    "rating": 4.2,
     "ratings": 3680,
     "installs": "500K+",
     "updated": "2026-04-22",
     "shares": null,
-    "collects": "Location, personal info and 2 others",
+    "collects": "Personal info, location, app activity, and device or other IDs",
     "encrypted": false,
     "deletable": true,
     "ads": false

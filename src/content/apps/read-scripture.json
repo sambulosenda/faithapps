@@ -6,7 +6,7 @@
   ],
   "verdict": "A one-year plan through the whole Bible in the ESV, with BibleProject videos along the way. Free.",
   "goodFor": "You want to read the whole Bible in a year with short videos to explain it.",
-  "skipIf": "You want your own pace or another translation. It is one plan, in the ESV.",
+  "skipIf": "You want your own pace or another translation. It is one plan, in the ESV, and it links contact info and usage data to you.",
   "cost": {
     "model": "free",
     "free": "all",
@@ -33,21 +33,25 @@
   "handsOn": null,
   "apple": {
     "url": "https://apps.apple.com/us/app/read-scripture/id1067865974",
-    "checked": "2026-10-28",
+    "checked": "2026-12-26",
     "rating": 4.8,
-    "ratings": 1800,
+    "ratings": 1771,
     "age": "4+",
     "minIos": 16.4,
-    "sizeMb": 107.7,
+    "sizeMb": 137.5,
     "tracks": [],
-    "linked": [],
-    "marketing": false,
+    "linked": [
+      "Contact info",
+      "Usage data",
+      "Identifiers"
+    ],
+    "marketing": true,
     "ads": false
   },
   "play": {
     "url": "https://play.google.com/store/apps/details?id=com.youmeforever.readscripture",
     "checked": "2026-12-26",
-    "rating": 4.6,
+    "rating": 4.5,
     "ratings": 4920,
     "installs": "500K+",
     "updated": "2026-12-20",

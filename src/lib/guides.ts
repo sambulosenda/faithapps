@@ -99,7 +99,7 @@ export const GUIDES: Record<Need | 'new-believers' | 'catholics' | 'spanish', Gu
     title: 'Apps for quitting porn',
     intro: 'Two of these let someone you trust see what you look at. The third teaches. For the first two, choose that person before you choose the app.',
     picks: [
-      { when: 'You want blocking and screenshots', app: 'victory-shield', why: 'One plan covers up to 10 people. Sign up on the website, because Apple’s price is $65.99 a year higher.' },
+      { when: 'You want blocking and screenshots', app: 'victory-shield', why: 'One plan covers up to 10 people. Check the website before you sign up, because Apple lists it at up to $274.99 a year against $209 there.' },
       { when: 'Your trouble is inside other apps', app: 'ever-accountable', why: 'It looks inside social apps as well as the browser. It needs iOS 18.' },
       { when: 'You want lessons and a group', app: 'freedom-fight', why: 'It starts with a free 30-day challenge. It does not mention blocking anything.' },
     ],

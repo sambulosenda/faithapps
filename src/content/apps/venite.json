@@ -34,12 +34,12 @@
   "handsOn": null,
   "apple": {
     "url": "https://apps.apple.com/us/app/venite-app/id1502034358",
-    "checked": "2026-11-10",
+    "checked": "2026-12-26",
     "rating": 4.8,
     "ratings": 93,
     "age": "4+",
     "minIos": 15,
-    "sizeMb": 77,
+    "sizeMb": 69.5,
     "tracks": [],
     "linked": [
       "Contact info",
@@ -51,7 +51,7 @@
   "play": {
     "url": "https://play.google.com/store/apps/details?id=app.venite",
     "checked": "2026-12-26",
-    "rating": 4.8,
+    "rating": 4.7,
     "ratings": 61,
     "installs": "5K+",
     "updated": "2026-12-17",

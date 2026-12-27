@@ -34,9 +34,9 @@
   "handsOn": null,
   "apple": {
     "url": "https://apps.apple.com/us/app/glorify-devotional-prayer/id1490587079",
-    "checked": "2026-12-23",
+    "checked": "2026-12-26",
     "rating": 4.9,
-    "ratings": 102000,
+    "ratings": 102441,
     "age": "4+",
     "minIos": 17,
     "sizeMb": 554.7,
@@ -58,12 +58,12 @@
   "play": {
     "url": "https://play.google.com/store/apps/details?id=com.glorify.app",
     "checked": "2026-12-26",
-    "rating": 4.9,
+    "rating": 4.8,
     "ratings": 1200000,
     "installs": "10M+",
     "updated": "2026-12-21",
-    "shares": "Personal info, financial info and 5 other types",
-    "collects": "Personal info, financial info and 7 other types",
+    "shares": "Personal info, financial info, messages, audio, app activity, app info and performance, and device or other IDs",
+    "collects": "Personal info, financial info, messages, contacts, photos and videos, audio, app activity, app info and performance, and device or other IDs",
     "encrypted": true,
     "deletable": true,
     "ads": false

@@ -66,9 +66,9 @@
   "handsOn": null,
   "apple": {
     "url": "https://apps.apple.com/us/app/bible-audio-video-bibles/id378075859",
-    "checked": "2026-12-22",
+    "checked": "2026-12-26",
     "rating": 4.8,
-    "ratings": 133000,
+    "ratings": 132560,
     "age": "4+",
     "minIos": 13.4,
     "sizeMb": 83.1,
@@ -86,8 +86,8 @@
     "ratings": 166000,
     "installs": "5M+",
     "updated": "2026-08-24",
-    "shares": "Personal info, app activity and 2 other types",
-    "collects": "Personal info and device or other IDs",
+    "shares": "Personal info, app activity, app info and performance, and device or other IDs",
+    "collects": "Personal info, and device or other IDs",
     "encrypted": true,
     "deletable": true,
     "ads": false

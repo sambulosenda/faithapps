@@ -6,7 +6,7 @@
   ],
   "verdict": "A streaming service of Christian shows for children, on phones and the TV.",
   "goodFor": "You want something to put on the TV in place of general streaming.",
-  "skipIf": "You use Android or want it free. It rates 3.6 on Google Play against 4.5 on the App Store, and costs $69.99 a year after a 7-day trial.",
+  "skipIf": "You use Android or want it free. It rates 4.0 on Google Play against 4.5 on the App Store, and costs $69.99 a year after a 7-day trial.",
   "cost": {
     "model": "subscription",
     "free": "trial",
@@ -33,12 +33,12 @@
   "handsOn": null,
   "apple": {
     "url": "https://apps.apple.com/us/app/minno-kids-bible-videos/id705286113",
-    "checked": "2026-12-02",
+    "checked": "2026-12-26",
     "rating": 4.5,
-    "ratings": 1700,
+    "ratings": 1753,
     "age": "4+",
     "minIos": 18,
-    "sizeMb": 98.8,
+    "sizeMb": 100.5,
     "tracks": [],
     "linked": [
       "Contact info",
@@ -51,12 +51,12 @@
   "play": {
     "url": "https://play.google.com/store/apps/details?id=com.jellytelly",
     "checked": "2026-12-26",
-    "rating": 3.6,
+    "rating": 4,
     "ratings": 2420,
     "installs": "500K+",
     "updated": "2026-12-14",
     "shares": null,
-    "collects": "Location, personal info and 3 other types",
+    "collects": "Personal info, location, app activity, app info and performance, and device or other IDs",
     "encrypted": true,
     "deletable": true,
     "ads": false

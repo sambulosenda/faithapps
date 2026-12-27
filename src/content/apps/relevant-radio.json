@@ -33,9 +33,9 @@
   "handsOn": null,
   "apple": {
     "url": "https://apps.apple.com/us/app/relevant-radio-catholic-rosary/id597930318",
-    "checked": "2026-12-22",
+    "checked": "2026-12-26",
     "rating": 4.9,
-    "ratings": 58000,
+    "ratings": 58620,
     "age": "4+",
     "minIos": 15,
     "sizeMb": 60.5,
@@ -47,7 +47,7 @@
   "play": {
     "url": "https://play.google.com/store/apps/details?id=com.jacobsmedia.relevantradio",
     "checked": "2026-12-26",
-    "rating": 4.8,
+    "rating": 4.9,
     "ratings": 6590,
     "installs": "1M+",
     "updated": "2026-12-11",

@@ -7,7 +7,7 @@
   ],
   "verdict": "A short reading, a question and a prayer each day, free and in 20 languages. Apple users rate it lower than Android users.",
   "goodFor": "You want a few minutes a day from a long-running ministry, or need it in a language other than English.",
-  "skipIf": "You use an iPhone and want a polished app. It rates 3.9 on the App Store against 4.5 on Google Play.",
+  "skipIf": "You use an iPhone and want a polished app. It rates 3.9 on the App Store against 4.6 on Google Play.",
   "cost": {
     "model": "free",
     "free": "all",
@@ -51,9 +51,9 @@
   "handsOn": null,
   "apple": {
     "url": "https://apps.apple.com/us/app/our-daily-bread/id437496538",
-    "checked": "2026-10-31",
+    "checked": "2026-12-26",
     "rating": 3.9,
-    "ratings": 2600,
+    "ratings": 2611,
     "age": "4+",
     "minIos": 15.1,
     "sizeMb": 55.6,
@@ -65,7 +65,7 @@
   "play": {
     "url": "https://play.google.com/store/apps/details?id=org.rbc.odb",
     "checked": "2026-12-26",
-    "rating": 4.5,
+    "rating": 4.6,
     "ratings": 54100,
     "installs": "5M+",
     "updated": "2026-11-04",

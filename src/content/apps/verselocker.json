@@ -33,12 +33,12 @@
   "handsOn": null,
   "apple": {
     "url": "https://apps.apple.com/us/app/bible-memory-verselocker/id1544933853",
-    "checked": "2026-10-31",
+    "checked": "2026-12-26",
     "rating": 4.8,
-    "ratings": 709,
+    "ratings": 845,
     "age": "4+",
     "minIos": 15,
-    "sizeMb": 18.1,
+    "sizeMb": 18.2,
     "tracks": [],
     "linked": [
       "Contact info",
@@ -57,7 +57,7 @@
     "installs": "100K+",
     "updated": "2026-12-01",
     "shares": null,
-    "collects": "Location, personal info and 3 other types",
+    "collects": "Personal info, location, app activity, app info and performance, and device or other IDs",
     "encrypted": true,
     "deletable": true,
     "ads": false

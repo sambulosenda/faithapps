@@ -23,7 +23,9 @@
   "devices": [
     "iPhone",
     "iPad",
-    "Android"
+    "Android",
+    "Mac",
+    "Apple Vision"
   ],
   "languages": [
     "Arabic",
@@ -53,12 +55,12 @@
   "handsOn": null,
   "apple": {
     "url": "https://apps.apple.com/us/app/bible-memory/id1600128209",
-    "checked": "2026-11-22",
+    "checked": "2026-12-26",
     "rating": 4.7,
-    "ratings": 338,
+    "ratings": 404,
     "age": "4+",
     "minIos": 15,
-    "sizeMb": 58.5,
+    "sizeMb": 59.0,
     "tracks": [],
     "linked": [
       "Contact info",
@@ -72,13 +74,13 @@
   },
   "play": {
     "url": "https://play.google.com/store/apps/details?id=org.bible.remember_me",
-    "checked": "2026-10-25",
+    "checked": "2026-12-26",
     "rating": 4.8,
-    "ratings": 21800,
+    "ratings": 21900,
     "installs": "1M+",
-    "updated": "2026-10-19",
+    "updated": "2026-12-16",
     "shares": null,
-    "collects": "Personal info, app activity and 2 other types",
+    "collects": "Personal info, app activity, app info and performance, and device or other IDs",
     "encrypted": true,
     "deletable": true,
     "ads": false

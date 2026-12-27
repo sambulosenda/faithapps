@@ -33,9 +33,9 @@
   "handsOn": null,
   "apple": {
     "url": "https://apps.apple.com/us/app/ascension-catholic-bible/id1660909501",
-    "checked": "2026-12-17",
+    "checked": "2026-12-26",
     "rating": 4.9,
-    "ratings": 94000,
+    "ratings": 94422,
     "age": "4+",
     "minIos": 16.4,
     "sizeMb": 199.1,
@@ -61,7 +61,7 @@
     "installs": "500K+",
     "updated": "2026-11-18",
     "shares": null,
-    "collects": "Personal info, financial info and 3 other types",
+    "collects": "Personal info, financial info, app activity, app info and performance, and device or other IDs",
     "encrypted": true,
     "deletable": true,
     "ads": false

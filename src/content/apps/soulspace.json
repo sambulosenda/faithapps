@@ -12,7 +12,7 @@
     "model": "subscription",
     "free": "some",
     "yearly": 47.88,
-    "summary": "One meditation a day is free. The App Store lists Plus at $3.99 a month, which is $47.88 over a year, and at $57.00 a year. It also lists lifetime access at $89.99 and $149. The maker’s own description gives $37 a year, so check the price before you pay."
+    "summary": "One meditation a day is free. The App Store lists Plus at $3.99 a month, which is $47.88 over a year, and at $57.00 a year. It also lists another yearly plan at $18.99 without saying what it includes, and lifetime access at $89.99 and $149. The maker’s own description gives $37 a year, so check the price before you pay."
   },
   "offline": {
     "status": "unknown",
@@ -37,7 +37,7 @@
     "url": "https://apps.apple.com/us/app/soulspace-bible-meditation/id1474323716",
     "checked": "2026-12-26",
     "rating": 4.9,
-    "ratings": 4900,
+    "ratings": 4851,
     "age": "9+",
     "minIos": 15,
     "sizeMb": 74.6,
@@ -56,7 +56,7 @@
     "installs": "100K+",
     "updated": "2026-11-16",
     "shares": null,
-    "collects": "Personal info, messages and 3 other types",
+    "collects": "Personal info, messages, app activity, app info and performance, and device or other IDs",
     "encrypted": true,
     "deletable": true,
     "ads": false

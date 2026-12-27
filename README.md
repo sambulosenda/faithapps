@@ -10,7 +10,7 @@ npm run dev            # http://localhost:4321
 npm test               # content rules
 npm run check          # types
 npm run build          # static site in dist/
-npm run check:stores   # compare App Store facts with Apple's lookup service
+npm run check:stores   # compare every app with today's store pages; add -- --write to save
 ```
 
 The live site is https://faithapps.pages.dev, a Cloudflare Pages project called `faithapps`. Build it with `SITE_URL=https://faithapps.pages.dev npm run build`, then upload `dist/` with `npx wrangler pages deploy dist --project-name faithapps`. `SITE_URL` turns on canonical links and the sitemap.

@@ -7,7 +7,7 @@
   ],
   "verdict": "Daily devotions for teens to read or hear, with a Bible and podcasts in the same app. Free.",
   "goodFor": "You are a teenager, or are choosing for one, and want something to read or listen to each day.",
-  "skipIf": "You look at data first. Google Play says it may share personal info, messages and 4 other types.",
+  "skipIf": "You look at data first. Google Play says it may share six types, including messages, photos and audio.",
   "cost": {
     "model": "free",
     "free": "all",
@@ -51,12 +51,12 @@
   "play": {
     "url": "https://play.google.com/store/apps/details?id=com.subsplashconsulting.s_3S254M",
     "checked": "2026-12-26",
-    "rating": 4.4,
+    "rating": 4.3,
     "ratings": 91,
     "installs": "10K+",
     "updated": "2026-09-27",
-    "shares": "Personal info, messages and 4 others",
-    "collects": "Personal info, messages and 6 others",
+    "shares": "Personal info, messages, photos and videos, audio, files and docs, and app info and performance",
+    "collects": "Personal info, messages, photos and videos, audio, files and docs, app activity, app info and performance, and device or other IDs",
     "encrypted": true,
     "deletable": true,
     "ads": false

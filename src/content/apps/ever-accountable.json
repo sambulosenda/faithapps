@@ -11,7 +11,7 @@
     "model": "subscription",
     "free": "trial",
     "yearly": 88.99,
-    "summary": "A 14-day trial, then a subscription. The App Store lists yearly plans for one person from $88.99 to $128.99 without saying who gets which. The maker’s website charges $129 for the first year and $179 after that."
+    "summary": "A 14-day trial, then a subscription. The App Store lists yearly plans for one person from $88.99 to $179.00 without saying who gets which. The maker’s website charges $129 for the first year and $179 after that."
   },
   "offline": {
     "status": "unknown",
@@ -54,12 +54,12 @@
   "handsOn": null,
   "apple": {
     "url": "https://apps.apple.com/us/app/ever-accountable-full-safety/id1074047778",
-    "checked": "2026-12-02",
+    "checked": "2026-12-26",
     "rating": 4.1,
-    "ratings": 1000,
+    "ratings": 1022,
     "age": "9+",
     "minIos": 18,
-    "sizeMb": 132.5,
+    "sizeMb": 135.4,
     "tracks": [],
     "linked": [
       "Contact info",
@@ -71,13 +71,13 @@
   },
   "play": {
     "url": "https://play.google.com/store/apps/details?id=com.everaccountable.android",
-    "checked": "2026-10-05",
-    "rating": 4.6,
-    "ratings": 5600,
+    "checked": "2026-12-26",
+    "rating": 4.5,
+    "ratings": 5680,
     "installs": "100K+",
-    "updated": "2026-10-02",
+    "updated": "2026-12-21",
     "shares": null,
-    "collects": "Location, personal info and 6 others",
+    "collects": "Personal info, financial info, location, messages, web browsing, app activity, app info and performance, and device or other IDs",
     "encrypted": true,
     "deletable": true,
     "ads": false

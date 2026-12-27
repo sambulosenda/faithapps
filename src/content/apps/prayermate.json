@@ -33,12 +33,12 @@
   "handsOn": null,
   "apple": {
     "url": "https://apps.apple.com/us/app/prayermate-christian-prayer/id434815549",
-    "checked": "2026-12-06",
+    "checked": "2026-12-26",
     "rating": 4.8,
-    "ratings": 424,
+    "ratings": 427,
     "age": "4+",
     "minIos": 15.6,
-    "sizeMb": 102.8,
+    "sizeMb": 103.5,
     "tracks": [],
     "linked": [
       "Contact info",
@@ -54,8 +54,8 @@
     "ratings": 3160,
     "installs": "100K+",
     "updated": "2026-12-23",
-    "shares": "Location, personal info and 5 other types",
-    "collects": "Personal info, photos and videos and 5 other types",
+    "shares": "Personal info, location, photos and videos, files and docs, app activity, app info and performance, and device or other IDs",
+    "collects": "Personal info, contacts, photos and videos, files and docs, app activity, app info and performance, and device or other IDs",
     "encrypted": true,
     "deletable": true,
     "ads": false

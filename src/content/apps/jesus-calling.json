@@ -10,8 +10,8 @@
   "cost": {
     "model": "subscription",
     "free": "some",
-    "yearly": 39.99,
-    "summary": "Release notes say the first seven days of each devotional are free. The App Store lists Premium at both $39.99 and $49.99 a year, and at $4.99 a month. Single titles start at $2.99."
+    "yearly": 49.99,
+    "summary": "Release notes say the first seven days of each devotional are free. Premium is $49.99 a year or $4.99 a month. Single titles start at $2.99."
   },
   "offline": {
     "status": "unknown",
@@ -32,12 +32,12 @@
   "handsOn": null,
   "apple": {
     "url": "https://apps.apple.com/us/app/jesus-calling-devotional/id444553118",
-    "checked": "2026-11-20",
+    "checked": "2026-12-26",
     "rating": 4.9,
-    "ratings": 57000,
+    "ratings": 57385,
     "age": "4+",
     "minIos": 16.4,
-    "sizeMb": 91.1,
+    "sizeMb": 95.1,
     "tracks": [
       "Usage data"
     ],

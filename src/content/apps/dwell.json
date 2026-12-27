@@ -11,7 +11,7 @@
     "model": "subscription",
     "free": "trial",
     "yearly": 59.99,
-    "summary": "A 7-day trial, then $59.99 a year or $9.99 a month. A family plan is $109.99 a year."
+    "summary": "A 7-day trial, then $59.99 a year or $9.99 a month. The App Store also lists a yearly plan at $69.99, and a family plan at $17.99 without saying how long it lasts."
   },
   "offline": {
     "status": "yes",
@@ -33,12 +33,12 @@
   "handsOn": null,
   "apple": {
     "url": "https://apps.apple.com/us/app/dwell-audio-bible/id1343917374",
-    "checked": "2026-12-18",
+    "checked": "2026-12-26",
     "rating": 4.9,
-    "ratings": 89000,
+    "ratings": 89663,
     "age": "4+",
     "minIos": 17,
-    "sizeMb": 271.6,
+    "sizeMb": 274.5,
     "tracks": [
       "Identifiers"
     ],
@@ -55,13 +55,13 @@
   },
   "play": {
     "url": "https://play.google.com/store/apps/details?id=com.dwellapp.dwell",
-    "checked": "2026-10-24",
-    "rating": 4.7,
-    "ratings": 14900,
+    "checked": "2026-12-26",
+    "rating": 4.8,
+    "ratings": 15300,
     "installs": "1M+",
-    "updated": "2026-10-08",
+    "updated": "2026-12-24",
     "shares": null,
-    "collects": "Personal info, financial info and 3 other types",
+    "collects": "Personal info, financial info, app activity, app info and performance, and device or other IDs",
     "encrypted": false,
     "deletable": true,
     "ads": false
