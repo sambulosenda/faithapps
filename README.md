@@ -31,3 +31,7 @@ Each app is one JSON file in `src/content/apps`. The file name is its address. `
 Church software and tools for app makers live in `src/content/tools`, one JSON file each, with the pages you read listed in `sources`. Topics and section text are in `src/lib/tools.ts`. Add `fees` to put a giving service in the cost table.
 
 Picks for each need, and for groups such as new believers, are written by hand in `src/lib/guides.ts`. Extra search words for each need are in `src/lib/site.ts`.
+
+## Messages from visitors
+
+`/suggest` posts to `public/_worker.js`, which saves to a Cloudflare D1 database bound to the Pages project as `DB`. Create the table with `db/schema.sql`. Without the binding the form says the message did not send.

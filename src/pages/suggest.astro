@@ -1,0 +1,42 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+const names = [...await getCollection('apps'), ...await getCollection('tools')].map((a) => ({ id: a.id, name: a.data.name })).sort((a, b) => a.name.localeCompare(b.name));
+---
+<Base title="Suggest an app or report a mistake" description="Tell us about an app we should list, or a fact we have wrong.">
+  <div class="wrap page">
+    <h1>Suggest or correct an app</h1>
+    <p class="lead">Suggest an app we should list, or point out a fact we have wrong. We check every message against the store pages before we change anything.</p>
+    <p class="note warn" id="problem" role="alert" hidden></p>
+    <form class="write" method="post" action="/api/suggest">
+      <fieldset class="tabs">
+        <legend hidden>What is it about?</legend>
+        <label><input type="radio" name="kind" value="suggest" checked /><span>Suggest an app</span></label>
+        <label><input type="radio" name="kind" value="mistake" /><span>Report a mistake</span></label>
+      </fieldset>
+      <label>App name or store link
+        <input name="app" required maxlength="300" list="names" autocomplete="off" />
+      </label>
+      <datalist id="names">{names.map((n) => <option value={n.name} />)}</datalist>
+      <label>What should we know?
+        <textarea name="message" required minlength="5" maxlength="2000" rows="5"></textarea>
+      </label>
+      <label>Your email, if you’d like a reply (optional)
+        <input name="email" type="email" maxlength="200" autocomplete="email" />
+      </label>
+      <label class="trap" aria-hidden="true">Leave this empty<input name="website" tabindex="-1" autocomplete="off" /></label>
+      <p><button class="btn" type="submit">Send</button></p>
+      <p class="soft small">We store what you type here and nothing else about you. If you leave an email, we use it only to answer this message. Makers can’t pay to be added or moved up.</p>
+    </form>
+  </div>
+  <script define:vars={{ names }}>
+    const q = new URLSearchParams(location.search);
+    const known = names.find((n) => n.id === q.get('app'));
+    if (known) {
+      document.querySelector('[name=app]').value = known.name;
+      document.querySelector('[name=kind][value=mistake]').checked = true;
+    }
+    const problem = { missing: 'Please fill in the app and the message.', busy: 'We can’t take more messages today. Please try again tomorrow.', failed: 'That didn’t send, and nothing was saved. Please try again.' }[q.get('error')];
+    if (problem) { const p = document.getElementById('problem'); p.textContent = problem; p.hidden = false; }
+  </script>
+</Base>

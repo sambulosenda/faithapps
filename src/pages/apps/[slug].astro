@@ -61,7 +61,7 @@ const schema = {
         {d.tradition && <section><h2>Tradition</h2><p>{d.tradition}.</p></section>}
         <section><h2>Where it runs</h2><p>{list(d.devices)}. On iPhone it needs iOS {d.apple.minIos} or later and takes {Math.round(d.apple.sizeMb)} MB. Apple rates it {d.apple.age}.</p></section>
         <section><h2>App languages</h2><p>{list(d.languages)}. Bible texts inside the app may cover more.</p></section>
-        <section><h2>Our testing</h2><p>{d.handsOn ? `${d.handsOn.notes} (${day(d.handsOn.date)})` : 'We have not used this app ourselves yet. Everything here comes from its two store pages'}{!d.handsOn && (d.site ? <> and <a href={d.site.url} rel="noopener">its own website</a>, read {day(d.site.checked)}.</> : '.')}</p></section>
+        <section><h2>Our testing</h2><p>{d.handsOn ? `${d.handsOn.notes} (${day(d.handsOn.date)})` : 'We have not used this app ourselves yet. Everything here comes from its two store pages'}{!d.handsOn && (d.site ? <> and <a href={d.site.url} rel="noopener">its own website</a>, read {day(d.site.checked)}.</> : '.')} <a href={`/suggest?app=${app.id}`}>Report a mistake</a></p></section>
       </div>
     </div>
     <Facts app={app} />
